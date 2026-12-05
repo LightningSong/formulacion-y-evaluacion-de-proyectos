@@ -1,6 +1,6 @@
 # TALLER KAISEN — BIBLIA MAESTRA AUDITADA Y CONCILIADA
 
-> Archivo histórico. Para continuar el proyecto, seguir el [README](readme.md) y consultar las entregas y sus controles vigentes.
+> Archivo histórico. Para continuar el proyecto, seguir el [README](../../readme.md) y consultar las entregas y sus controles vigentes.
 
 **Versión 4.0 — cierre interno del escenario académico (12 de noviembre de 2026)**
 

@@ -7,6 +7,7 @@ import json
 import re
 import sys
 import unicodedata
+from decimal import Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -65,7 +66,7 @@ def main() -> int:
         "712.43", "30,242.35", "30,531.05", "20,362.01", "1,087.57",
         "10.0000", "8.7963", "8.4821", "1,122 minutos", "1,178 minutos", "1,148 minutos-persona",
         "57.14", "1,500.00", "1,623.00", "15,784.00", "548.00", "109.10",
-        "-35,306.17", "+S/ 62,217.48", "organigrama_kaisen.png",
+        "-S/ 35,306.17", "+S/ 62,217.48", "organigrama_kaisen.png",
         "**Figura 1", "**Figura 2", "**Figura 3", "**Figura 4", "**Figura 5", "**Figura 6",
     ]
     for tok in key_tokens:
@@ -75,13 +76,14 @@ def main() -> int:
     # 4. Cifras exactas de montecarlo_proy_resultados.json
     esc = mc["escenarios"]
     alt = mc["alternativa_recomendada_deterministica"]["con_plan_mix_base"]
-    cob = mc["cobertura_arranque"]
+    # La brecha se comunica como diferencia entre los dos importes publicados.
+    p90_plan = Decimal(f"{esc['con_plan_12']['inv_p90']:.2f}")
+    inv_plan = Decimal(f"{alt['inv_inicial']:.2f}")
     mc_checks = [
         f"{alt['inv_inicial']:,.2f}",
         f"{alt['van']:,.2f}",
         f"{alt['ir']:.2f}",
-        f"{cob['corridas_sobre_158298_66']:,}",
-        f"{cob['brecha_p90_vs_158298_66']:,.2f}",
+        f"{p90_plan - inv_plan:,.2f}",
         f"{esc['sin_plan_12']['van_mean']:,.2f}",
         f"{esc['con_plan_12']['van_mean']:,.2f}",
         f"{esc['sin_plan_15']['van_mean']:,.2f}",
@@ -154,7 +156,9 @@ def main() -> int:
         for e in errors:
             print(f"  - {e}")
         return 1
-    print("OK: Todos los controles estructurales, numericos, de enlaces y presupuesto aprobaron sin observaciones.")
+    print("OK: Controles estructurales, numericos y de enlaces.")
+    if est_pages > 20:
+        print("AVISO: La estimacion excede 20 paginas. Verificar la extension real al exportar.")
     return 0
 
 

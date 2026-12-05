@@ -2,7 +2,7 @@
 
 **Documento auditado:** [`entregables/APF2_Avance_Proyecto_Final_2.md`](../entregables/APF2_Avance_Proyecto_Final_2.md)  
 **Fecha de elaboración y verificación:** 13 de noviembre de 2026  
-**Guía de cotejo interno utilizada:** [`BIBLIA_MAESTRA_KAISEN_AUDITADA.md`](../BIBLIA_MAESTRA_KAISEN_AUDITADA.md) (edición auditada v4.0)  
+**Guía utilizada en el cotejo histórico:** [Biblia Maestra auditada v4.0](respaldo/BIBLIA_MAESTRA_KAISEN_AUDITADA.md)
 **Rúbrica y guía académica:** [`clases/semana 10/APF2_Indicaciones_y_Rubrica.md`](../clases/semana%2010/APF2_Indicaciones_y_Rubrica.md) y [`clases/semana 10/Guia_Desarrollo_APF2.md`](../clases/semana%2010/Guia_Desarrollo_APF2.md)
 
 ---

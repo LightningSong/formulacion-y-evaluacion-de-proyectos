@@ -4,7 +4,7 @@ Revisión del 12 de noviembre de 2026. Trabajo en Markdown, conciliado con la Bi
 
 ## Documentos vigentes
 
-- [Biblia Maestra auditada v4.0](../BIBLIA_MAESTRA_KAISEN_AUDITADA.md), fuente canónica.
+- [Biblia Maestra auditada v4.0](respaldo/BIBLIA_MAESTRA_KAISEN_AUDITADA.md), fuente utilizada en esa revisión y conservada en el archivo histórico.
 - [APF1 corregido](../entregables/APF1_Avance_Proyecto_Final_1.md), documento académico vigente.
 - [Guía de sustentación](GUIA_SUSTENTACION_APF1.md), actualizada con equilibrio y capacidad de la v4.0.
 - [Instrucciones para agentes](../AGENTS.md), con la fuente y el estado de trabajo actualizados.

@@ -1,12 +1,31 @@
 # Control de Creación y Verificación — Proyecto Final (`PROY`)
 
 **Fecha de creación:** 4 de diciembre de 2026  
-**Última revisión:** 5 de diciembre de 2026 (conciliación integral en Markdown de 6 observaciones técnicas)  
-**Documento auditado:** [PROY_Proyecto_Final.md](../entregables/PROY_Proyecto_Final.md)  
-**Actividad y plazo UTP+class:** `AC-S18-PROY` (`40 %` del curso `100000TV19` – Sección `37263`), cierre el **miércoles 9 de diciembre de 2026 a las 13:00 p.m.**  
-**Estado de entrega:** Markdown corregido y verificado (`v2`), pendiente de conversión a `.docx` y `.pdf` tras autorización expresa (*«mandar los cambios a producción»*). El límite de `20` páginas en Arial 11 se comprobará directamente sobre el PDF exportado al autorizarse dicha conversión.
+**Última revisión:** 5 de diciembre de 2026
 
----
+**Actividad:** AC-S18-PROY (40 % del curso 100000TV19, sección 37263)
+
+**Estado:** Informe final verificado en [Markdown](../entregables/PROY_Proyecto_Final.md), [Word](../entregables/PROY_Proyecto_Final.docx) y [PDF](../entregables/PROY_Proyecto_Final.pdf). El PDF tiene 18 páginas A4 en Arial 11. La entrega en plataforma y la defensa siguen el calendario del curso.
+
+## Cierre de la entrega final
+
+- Carátula con el nombre de grupo confirmado, Equipo Taller KAISEN. El mercado usa modelos y precios de APF1, una captación quinquenal explícita y cuatro decisiones de marketing. El alcance comercial conserva la necesidad de validar pedidos.
+- Los diagramas DOP, DAP, plano y organigrama se cotejaron con el Word de APF2. El informe explica la diferencia entre capacidad del cuello de botella y horas-persona. El PMA distingue 333.0 kg/mes valorizables en base y 248.90 kg/mes previstos después de aplicar las plantillas.
+- La tabla de inversión separa intangibles y preoperativos en los tres escenarios. La tabla de flujos muestra ingresos, egresos, impuesto, inversiones, recuperación y financiamiento. Se reprodujeron VAN y TIR base (S/ 441,834.96 y 69.44 %) y de la alternativa recomendada (S/ 474,570.42 y 73.59 % con la precisión del motor). El cálculo con flujos publicados a dos decimales da S/ 474,570.41. Para el diferencial del crédito de 18 %, la reproducción con cuotas publicadas difiere en S/ 0.01 del diferencial de S/ 1,438.10 de APF3.
+- El ranking compara cuatro decisiones. Pondera VAN (50 %), resistencia del flujo económico al 15 % (30 %) y proporción de aporte propio (20 %). Sin plan, las tres decisiones comparten el indicador de riesgo operativo. El aporte propio con plan obtiene 9.92/10. La recomendación distingue el desembolso determinístico de S/ 157,273.14 y la cobertura de S/ 168,063.26 para el P90. La brecha de S/ 10,790.12 se calcula sobre los importes publicados a dos decimales.
+- Se reprodujeron las seis variantes con 10,000 corridas pareadas, semilla 20261209 y supuestos originales. El porcentaje con VAN no negativo al 12 % es 60.46 % sin plan, 84.06 % con el plan sin B2B y 98.44 % con B2B. Las condiciones de apertura quedan en la sección 9 y las de operación en la sección 7.3.
+- El auditor academic-humanizer reportó CV de 0.58 y cero clichés y coloquialismos detectados. El validador estructural aprobó. Se revisaron las páginas renderizadas, las tablas nativas, el índice automático y las siete figuras incrustadas. El [generador de Word y PDF](validacion_docx/producir_proy.py) usa los recursos vigentes.
+
+| Criterio de la guía de semana 18 | Inicio en PDF | Evidencia principal |
+| --- | ---: | --- |
+| 1. Definición | 3 | Nombre, problema, justificación y alcance |
+| 2. Mercado | 4 | Oferta documentada, proyección de captación, 4P, tamaño y localización |
+| 3. Ingeniería y organización | 5 | Capacidad, organigrama, marco legal, PMA y costos, con diagramas en páginas 16 a 18 |
+| 4. Análisis económico y financiero | 8 | Inversión por rubro y conciliación FCE y FCF |
+| 5. Criterios de evaluación | 9 | VAN, TIR, C/B, PRI, sensibilidad y ranking |
+| 6. Riesgos | 10 | Matriz, simulación, responsables, umbrales y corridas del anexo en página 18 |
+
+## Registro histórico de la revisión de Gemini
 
 ## 1. Registro de correcciones aplicadas (5 de diciembre de 2026)
 

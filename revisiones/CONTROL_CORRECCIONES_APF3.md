@@ -2,7 +2,7 @@
 
 **Documento evaluado:** [APF3 vigente](../entregables/APF3_Avance_Proyecto_Final_3.md)  
 **Rúbrica rectora:** [Indicaciones y Rúbrica APF3 (`TV19-APF3-2026A`)](<../clases/semana 15/APF3_Indicaciones_y_Rubrica.md>) e integración de [Sesión 29](<../clases/semana 15/S15_S29_Preparacion_Avance_03.md>)  
-**Guía interna de cotejo inicial:** [Biblia Maestra auditada v4.0](../BIBLIA_MAESTRA_KAISEN_AUDITADA.md) *(uso interno exclusivo; omitida íntegramente del documento académico)*  
+**Guía utilizada en el cotejo histórico:** [Biblia Maestra auditada v4.0](respaldo/BIBLIA_MAESTRA_KAISEN_AUDITADA.md)
 **Fecha de creación y verificación:** 13 de noviembre de 2026  
 
 ---
