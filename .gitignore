@@ -1,0 +1,15 @@
+# Dependencias y caches locales
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Temporales de Office y sistema operativo
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno y credenciales locales
+.env
+.env.*

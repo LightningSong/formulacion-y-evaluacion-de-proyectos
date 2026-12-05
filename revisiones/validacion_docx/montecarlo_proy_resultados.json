@@ -1,0 +1,377 @@
+{
+  "seed": 20261209,
+  "iteraciones": 10000,
+  "verificacion_apf3": {
+    "base": {
+      "inv_inicial": 156798.65610000002,
+      "cap_trabajo": 65863.85,
+      "fce": [
+        -156798.66,
+        28769.7,
+        133168.92,
+        221235.06,
+        216735.06,
+        302374.03
+      ],
+      "van": 441834.9601339739,
+      "tir": 0.6943568544523584,
+      "cb": 1.1500096122857035
+    },
+    "adverso": {
+      "inv_inicial": 182162.2216,
+      "cap_trabajo": 70543.56,
+      "fce": [
+        -182162.22,
+        -74868.55,
+        11606.4,
+        105415.68,
+        100915.68,
+        191521.96
+      ],
+      "van": -16257.554270516266,
+      "tir": 0.12948792800173992,
+      "cb": 0.9935754196142166
+    },
+    "mitigado": {
+      "inv_inicial": 182089.53209999998,
+      "cap_trabajo": 68741.06,
+      "fce": [
+        -182089.53,
+        -29236.33,
+        72111.84,
+        160936.91,
+        147081.08,
+        235884.85
+      ],
+      "van": 154203.66021100202,
+      "tir": 0.3463665351377291,
+      "cb": 1.0581436608036032
+    }
+  },
+  "escenarios": {
+    "sin_plan_12": {
+      "n": 10000,
+      "cok": 0.12,
+      "con_plan": false,
+      "van_mean": 32161.377288468808,
+      "van_std": 156898.27535247666,
+      "van_min": -486036.9945873714,
+      "van_max": 506256.3191221254,
+      "van_percentiles": {
+        "P1": -336434.9222955935,
+        "P5": -240426.5510317909,
+        "P10": -184062.2666208807,
+        "P25": -75958.41574195866,
+        "P50": 45023.477280970736,
+        "P75": 142543.9310593989,
+        "P90": 229137.2193524612,
+        "P95": 279720.60617939493,
+        "P99": 359600.5009933827
+      },
+      "prob_van_neg": 39.54,
+      "prob_van_pos": 60.46,
+      "prob_tir_ge_cok": 60.46,
+      "tir_mean": 0.18370023574095884,
+      "tir_p50": 0.18853212683654352,
+      "cb_mean": 1.009224538498981,
+      "inv_mean": 176727.5072030557,
+      "inv_p90": 186279.0100532868,
+      "inv_percentiles": {
+        "P5": 166257.9010436378,
+        "P50": 176310.5325336858,
+        "P90": 186279.0100532868,
+        "P95": 188619.49413748927
+      }
+    },
+    "con_plan_12": {
+      "n": 10000,
+      "cok": 0.12,
+      "con_plan": true,
+      "van_mean": 293599.75526536175,
+      "van_std": 134139.377124974,
+      "van_min": -155308.9597490084,
+      "van_max": 687926.2347628266,
+      "van_percentiles": {
+        "P1": -22322.102868775113,
+        "P5": 62900.62112222281,
+        "P10": 109811.80652545838,
+        "P25": 200542.92099289675,
+        "P50": 302537.659643639,
+        "P75": 391658.76832514466,
+        "P90": 462263.12180960365,
+        "P95": 503725.08141733403,
+        "P99": 570519.022291747
+      },
+      "prob_van_neg": 1.5599999999999998,
+      "prob_van_pos": 98.44000000000001,
+      "prob_tir_ge_cok": 98.44000000000001,
+      "tir_mean": 0.4897279394502984,
+      "tir_p50": 0.5020414651193894,
+      "cb_mean": 1.1015304236478782,
+      "inv_mean": 164638.7895106684,
+      "inv_p90": 168063.2551539939,
+      "inv_percentiles": {
+        "P5": 160597.44476887715,
+        "P50": 164519.9255492516,
+        "P90": 168063.2551539939,
+        "P95": 169011.31264415605
+      }
+    },
+    "sin_plan_15": {
+      "n": 10000,
+      "cok": 0.15,
+      "con_plan": false,
+      "van_mean": 6960.567770119166,
+      "van_std": 145545.09281917763,
+      "van_min": -473092.02486447943,
+      "van_max": 447735.8762871816,
+      "van_percentiles": {
+        "P1": -334534.6084178094,
+        "P5": -245258.37979516888,
+        "P10": -193520.37064323644,
+        "P25": -93422.69815543859,
+        "P50": 18615.974720668943,
+        "P75": 109505.51663778647,
+        "P90": 189719.06060190662,
+        "P95": 237304.7948171551,
+        "P99": 311467.6537143464
+      },
+      "prob_van_neg": 45.25,
+      "prob_van_pos": 54.75,
+      "prob_tir_ge_cok": 54.75,
+      "tir_mean": 0.18370023574095884,
+      "tir_p50": 0.18853212683654352,
+      "cb_mean": 1.0002133186398185,
+      "inv_mean": 176727.5072030557,
+      "inv_p90": 186279.0100532868,
+      "inv_percentiles": {
+        "P5": 166257.9010436378,
+        "P50": 176310.5325336858,
+        "P90": 186279.0100532868,
+        "P95": 188619.49413748927
+      }
+    },
+    "con_plan_15": {
+      "n": 10000,
+      "cok": 0.15,
+      "con_plan": true,
+      "van_mean": 250500.93064540773,
+      "van_std": 124532.3912568813,
+      "van_min": -166185.54768449173,
+      "van_max": 616410.0699460151,
+      "van_percentiles": {
+        "P1": -43151.794751632784,
+        "P5": 35975.84550229543,
+        "P10": 79963.91882259471,
+        "P25": 164122.04512585295,
+        "P50": 258986.65033014736,
+        "P75": 341535.48338815634,
+        "P90": 406845.7121815942,
+        "P95": 445567.8425068767,
+        "P99": 507328.843738671
+      },
+      "prob_van_neg": 2.53,
+      "prob_van_pos": 97.47,
+      "prob_tir_ge_cok": 97.47,
+      "tir_mean": 0.4897279394502984,
+      "tir_p50": 0.5020414651193894,
+      "cb_mean": 1.092936042794157,
+      "inv_mean": 164638.7895106684,
+      "inv_p90": 168063.2551539939,
+      "inv_percentiles": {
+        "P5": 160597.44476887715,
+        "P50": 164519.9255492516,
+        "P90": 168063.2551539939,
+        "P95": 169011.31264415605
+      }
+    }
+  },
+  "sensibilidad": {
+    "van_modal_sin_plan": 93567.07,
+    "tornado": [
+      {
+        "variable": "Demanda comercial B2C",
+        "van_modal": 93567.07,
+        "van_p5_var": -177308.0,
+        "van_p95_var": 284392.12,
+        "van_low": -177308.0,
+        "van_high": 284392.12,
+        "amplitud": 461700.12,
+        "spearman_sin_plan": 0.8713,
+        "spearman_con_plan": 0.9159
+      },
+      {
+        "variable": "Precio unitario promedio",
+        "van_modal": 93567.07,
+        "van_p5_var": -42896.65,
+        "van_p95_var": 162253.33,
+        "van_low": -42896.65,
+        "van_high": 162253.33,
+        "amplitud": 205149.98,
+        "spearman_sin_plan": 0.3856,
+        "spearman_con_plan": 0.2741
+      },
+      {
+        "variable": "Costo de materiales directos",
+        "van_modal": 93567.07,
+        "van_p5_var": 141098.8,
+        "van_p95_var": 16236.36,
+        "van_low": 16236.36,
+        "van_high": 141098.8,
+        "amplitud": 124862.43,
+        "spearman_sin_plan": -0.2496,
+        "spearman_con_plan": -0.2553
+      },
+      {
+        "variable": "Retraso en marcha blanca",
+        "van_modal": 93567.07,
+        "van_p5_var": 100365.43,
+        "van_p95_var": 78899.35,
+        "van_low": 78899.35,
+        "van_high": 100365.43,
+        "amplitud": 21466.08,
+        "spearman_sin_plan": -0.0348,
+        "spearman_con_plan": -0.006
+      },
+      {
+        "variable": "Tarifa electrica y energia",
+        "van_modal": 93567.07,
+        "van_p5_var": 94822.5,
+        "van_p95_var": 91203.4,
+        "van_low": 91203.4,
+        "van_high": 94822.5,
+        "amplitud": 3619.1,
+        "spearman_sin_plan": -0.0027,
+        "spearman_con_plan": 0.0029
+      },
+      {
+        "variable": "Sobrecosto CAPEX y permisos",
+        "van_modal": 93567.07,
+        "van_p5_var": 94681.35,
+        "van_p95_var": 91727.9,
+        "van_low": 91727.9,
+        "van_high": 94681.35,
+        "amplitud": 2953.44,
+        "spearman_sin_plan": -0.0137,
+        "spearman_con_plan": -0.0123
+      }
+    ],
+    "muestras_auditables": [
+      {
+        "iteracion": 1,
+        "sin_plan": {
+          "factor_demanda": 0.9031,
+          "precio_b2c": 1711.7,
+          "factor_materiales": 1.0717,
+          "factor_capex": 1.0691,
+          "meses_marcha_blanca": 1.35,
+          "factor_energia": 1.0158,
+          "inv_inicial": 171738.4,
+          "van_12": 114383.76
+        },
+        "con_plan": {
+          "factor_demanda": 0.9014,
+          "precio_b2c": 1753.0,
+          "factor_materiales": 1.0478,
+          "factor_capex": 1.0262,
+          "meses_marcha_blanca": 1.093,
+          "factor_energia": 1.0088,
+          "inv_inicial": 162380.81,
+          "van_12": 375264.85
+        }
+      },
+      {
+        "iteracion": 2500,
+        "sin_plan": {
+          "factor_demanda": 0.8137,
+          "precio_b2c": 1809.86,
+          "factor_materiales": 1.1623,
+          "factor_capex": 1.1255,
+          "meses_marcha_blanca": 1.462,
+          "factor_energia": 1.0075,
+          "inv_inicial": 179560.92,
+          "van_12": 38404.88
+        },
+        "con_plan": {
+          "factor_demanda": 0.8186,
+          "precio_b2c": 1821.55,
+          "factor_materiales": 1.1289,
+          "factor_capex": 1.0532,
+          "meses_marcha_blanca": 1.129,
+          "factor_energia": 1.0042,
+          "inv_inicial": 166786.81,
+          "van_12": 272130.01
+        }
+      },
+      {
+        "iteracion": 5000,
+        "sin_plan": {
+          "factor_demanda": 0.7992,
+          "precio_b2c": 1715.46,
+          "factor_materiales": 1.1216,
+          "factor_capex": 1.151,
+          "meses_marcha_blanca": 1.595,
+          "factor_energia": 1.0949,
+          "inv_inicial": 183065.84,
+          "van_12": -93129.78
+        },
+        "con_plan": {
+          "factor_demanda": 0.8037,
+          "precio_b2c": 1755.58,
+          "factor_materiales": 1.0928,
+          "factor_capex": 1.0669,
+          "meses_marcha_blanca": 1.171,
+          "factor_energia": 1.057,
+          "inv_inicial": 167319.33,
+          "van_12": 197243.01
+        }
+      },
+      {
+        "iteracion": 7500,
+        "sin_plan": {
+          "factor_demanda": 0.8391,
+          "precio_b2c": 1805.64,
+          "factor_materiales": 1.0495,
+          "factor_capex": 1.1212,
+          "meses_marcha_blanca": 1.168,
+          "factor_energia": 1.0761,
+          "inv_inicial": 166546.0,
+          "van_12": 158654.74
+        },
+        "con_plan": {
+          "factor_demanda": 0.8447,
+          "precio_b2c": 1818.56,
+          "factor_materiales": 1.0265,
+          "factor_capex": 1.0509,
+          "meses_marcha_blanca": 1.044,
+          "factor_energia": 1.0445,
+          "inv_inicial": 160742.26,
+          "van_12": 386431.06
+        }
+      },
+      {
+        "iteracion": 10000,
+        "sin_plan": {
+          "factor_demanda": 0.8811,
+          "precio_b2c": 1790.19,
+          "factor_materiales": 1.1112,
+          "factor_capex": 1.1144,
+          "meses_marcha_blanca": 1.263,
+          "factor_energia": 1.1375,
+          "inv_inicial": 171623.48,
+          "van_12": 149427.75
+        },
+        "con_plan": {
+          "factor_demanda": 0.8837,
+          "precio_b2c": 1807.61,
+          "factor_materiales": 1.0835,
+          "factor_capex": 1.0472,
+          "meses_marcha_blanca": 1.069,
+          "factor_energia": 1.0851,
+          "inv_inicial": 163423.76,
+          "van_12": 384598.59
+        }
+      }
+    ]
+  }
+}

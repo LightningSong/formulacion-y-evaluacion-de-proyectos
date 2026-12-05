@@ -1,0 +1,363 @@
+{
+  "fecha": "2026-11-15",
+  "respaldo": "revisiones/respaldo/APF3_Avance_Proyecto_Final_3_pre_edicion_20261115.docx",
+  "sha256_respaldo": "77bdf9b552acfe6b118f0af40d4c9e6fa65b89bbf0490f38abf9a4208b233dc0",
+  "sha256_markdown": "c1428dd2acfaedcc2c5aecc0f26bf8d76a800d8ea19cfefe6f78dd27eaf0aa9d",
+  "resumen_ejecutivo": [
+    "KAISEN propone un taller de sofás cama en Villa El Salvador con una inversión inicial de S/ 156,798.66, incluidos S/ 65,863.85 de capital de trabajo. La evaluación a cinco años proyecta 30 sofás mensuales en el primer año, 40 en el segundo y 50 en los tres siguientes.",
+    "Con un COK académico del 12%, el escenario base obtiene un VAN de S/ 441,834.96, una TIR de 69.44% y una relación beneficio/costo de 1.1500. La inversión se recupera en 1.96 años en términos simples y en 2.16 años descontados. Se recomienda financiar con capital propio disponible. El préstamo evaluado reduce el VAN en unos S/ 1,438.",
+    "La recomendación depende de alcanzar las ventas y costos proyectados. Con 30 sofás mensuales constantes durante cinco años, el VAN cae a −S/ 27,897.08. Las cotizaciones, la demanda y la compatibilidad del predio requieren validación. Los impuestos se agrupan por año y su efecto mensual queda pendiente de cuantificar."
+  ],
+  "palabras_resumen": 154,
+  "reemplazos": [
+    {
+      "original": "1. Desarrollo de la Inversión y Capital de Trabajo (Bloque 1 — Sesiones 21 y 22)",
+      "revisado": "1. Inversión y capital de trabajo"
+    },
+    {
+      "original": "1.1 Inversión fija tangible, depreciación y recuperación al cierre (Sesión 21)",
+      "revisado": "1.1 Activos tangibles, depreciación y recuperación"
+    },
+    {
+      "original": "1.2 Activos intangibles y gastos preoperativos por categorías funcionales (Sesión 22)",
+      "revisado": "1.2 Activos intangibles y gastos preoperativos"
+    },
+    {
+      "original": "1.3 Capital de trabajo y prueba de liquidez ante cobros tardíos y ventas bajas",
+      "revisado": "1.3 Capital de trabajo y liquidez inicial"
+    },
+    {
+      "original": "Requerimiento incremental ante crecimiento (Escenario Favorable 50 → 55 sofás/mes)",
+      "revisado": "Capital adicional para producir 55 sofás al mes"
+    },
+    {
+      "original": "Prueba de estrés de liquidez de los primeros 6 meses (cobros tardíos y ventas bajas)",
+      "revisado": "Prueba de liquidez de seis meses"
+    },
+    {
+      "original": "2. Estudio Económico: Ingresos, Egresos y Régimen Tributario (Bloque 2 — Sesiones 23 y 24)",
+      "revisado": "2. Ingresos, egresos e impuestos"
+    },
+    {
+      "original": "2.1 Clasificación de ingresos y egresos de inversión vs. operación (Sesión 23)",
+      "revisado": "2.1 Ingresos y egresos de operación e inversión"
+    },
+    {
+      "original": "2.2 Proyección económica a cinco años e Impuesto a la Renta RMT (Sesión 24)",
+      "revisado": "2.2 Proyección económica e Impuesto a la Renta"
+    },
+    {
+      "original": "2.3 Casos hipotéticos de desviación por eventos externos no controlables",
+      "revisado": "2.3 Cambios en costos y plazos de cobro"
+    },
+    {
+      "original": "3. Origen del Capital, Flujos de Caja y Tasa de Descuento (Bloque 3 — Sesiones 25 y 26)",
+      "revisado": "3. Financiamiento, flujos de caja y tasa de descuento"
+    },
+    {
+      "original": "3.1 Origen del capital: aporte 100 % propio vs. alternativa mixta con deuda (Sesión 25)",
+      "revisado": "3.1 Capital propio y alternativa con préstamo"
+    },
+    {
+      "original": "Tasa Nominal vs. Tasa Efectiva y cronograma del crédito (Supuesto académico)",
+      "revisado": "Tasas y cuotas del préstamo académico"
+    },
+    {
+      "original": "3.2 Flujo de Caja Económico, Flujo de Financiamiento Neto y Flujo Financiero",
+      "revisado": "3.2 Flujos económico, de financiamiento y financiero"
+    },
+    {
+      "original": "3.3 Tasa de descuento (COK y WACC) y ajuste por fechas mensuales de cuota (Sesión 26)",
+      "revisado": "3.3 Tasa de descuento y fechas de pago"
+    },
+    {
+      "original": "4. Criterios de Evaluación, Escenarios e Integración Gerencial (Bloque 4 — Sesiones 27, 28 y 29)",
+      "revisado": "4. Evaluación y decisión de inversión"
+    },
+    {
+      "original": "4.1 Hipótesis de escenarios proyectados a cinco años (Sesión 27)",
+      "revisado": "4.1 Escenarios de ventas"
+    },
+    {
+      "original": "4.2 Evaluación mediante VAN, TIR, relación Beneficio/Costo y PRI (Sesiones 27 y 28)",
+      "revisado": "4.2 VAN, TIR, beneficio/costo y recuperación"
+    },
+    {
+      "original": "Precisiones clave para la interpretación del Escenario Desfavorable (30 sofás/mes) y el umbral de 31 sofás/mes",
+      "revisado": "Interpretación de los escenarios de 30 y 31 sofás al mes"
+    },
+    {
+      "original": "4.3 Lectura integrada para la toma de decisiones (Sesión 29)",
+      "revisado": "4.3 Decisión de inversión y condiciones"
+    },
+    {
+      "original": "5. Conclusiones Técnicas de la Unidad 3",
+      "revisado": "5. Conclusiones"
+    },
+    {
+      "original": "6. Referencias Bibliográficas y Normativas",
+      "revisado": "6. Referencias bibliográficas y normativas"
+    },
+    {
+      "original": "El presente avance consolida la evaluación económica y financiera a cinco años del taller de diseño y fabricación de sofás cama multifuncionales de KAISEN S.A.C. en Villa El Salvador, partiendo directamente de la configuración técnica, organizacional, ambiental y de costos validada en los avances previos: una inversión inicial total de S/ 156,798.66, capacidad nominal máxima de 57 sofás cama al mes, precio neto de venta de S/ 1,800.00 por unidad (sin IGV), costo variable unitario de S/ 712.43, costos fijos mensuales de S/ 30,242.35 en efectivo (S/ 30,531.05 contables incluyendo depreciación) y punto de equilibrio contable de 29 unidades mensuales.",
+      "revisado": "KAISEN S.A.C. propone implementar un taller de sofás cama multifuncionales en Villa El Salvador. Este informe evalúa su inversión, operación, financiamiento y rentabilidad a cinco años con los métodos de las sesiones 21 a 29 del curso (Universidad Tecnológica del Perú, 2026a, 2026b)."
+    },
+    {
+      "original": "Arquitectura metodológica de la Unidad 3: Todo el cálculo financiero se formula en soles constantes de noviembre de 2026 y sin IGV (excepto el crédito fiscal inicial de S/ 6,632.70 recuperado íntegramente en el Año 1). Los supuestos de tasa bancaria (18.00% TNA), escenarios de demanda y cobros tardíos constituyen parámetros académicos de planificación para evaluar la robustez del proyecto ante condiciones fuera del control de la empresa.",
+      "revisado": "La evaluación emplea soles constantes de noviembre de 2026 y valores sin IGV, con el crédito fiscal inicial modelado por separado. Las ventas, los costos y las tasas son supuestos de planificación que requieren contraste con evidencia comercial y cotizaciones."
+    },
+    {
+      "original": "La inversión fija tangible de Taller KAISEN asciende a S/ 27,251.17 (sin IGV), compuesta por maquinaria de carpintería, tapicería y corte, muebles y estantería, equipos de cómputo e infraestructura ambiental y de acondicionamiento eléctrico definida en ingeniería y manejo ambiental. A diferencia del consumo diario de materias primas, estos bienes permanecen en la planta durante varios períodos, generan depreciación tributaria anual (escudo fiscal sin salida de caja) y conservan un valor remanente recuperable al concluir el horizonte de evaluación de cinco años.",
+      "revisado": "Los activos tangibles suman S/ 27,251.17 sin IGV. Incluyen maquinaria, mesas, racks, mobiliario, equipos informáticos y acondicionamiento eléctrico y ambiental. Su costo se distribuye mediante depreciación durante la vida útil prevista. El valor recuperable al cierre se incorpora al flujo del quinto año."
+    },
+    {
+      "original": "Para los cálculos contables se conserva íntegramente la vida útil lineal y el valor residual del 10% adoptados en el avance previo (8 años para maquinaria, mesas y racks; 10 años para mobiliario e instalaciones; y 4 años para equipos informáticos), lo que arroja una depreciación contable total de S/ 3,464.35/año (S/ 288.70/mes). Sin embargo, para fines del Impuesto a la Renta, el Art. 22 del Reglamento de la Ley del Impuesto a la Renta (Ministerio de Economía y Finanzas, 1994, D.S. N.° 122-94-EF; 2004, TUO D.S. N.° 179-2004-EF) establece dos reglas acumulativas: la depreciación deducible debe estar contabilizada en el ejercicio y no puede exceder el porcentaje máximo anual sobre el costo de adquisición (10% para maquinaria, equipo industrial, mobiliario e instalaciones; 25% para equipos de procesamiento de datos).",
+      "revisado": "Se adopta depreciación lineal con valor residual del 10%. Las vidas útiles son de 8 años para maquinaria, mesas y racks, 10 para mobiliario e instalaciones y 4 para informática. La depreciación contable resulta en S/ 3,464.35 anuales, equivalentes a S/ 288.70 mensuales. Para calcular el impuesto se aplican los límites de depreciación deducible del artículo 22 del Reglamento de la Ley del Impuesto a la Renta (Ministerio de Economía y Finanzas, 1994, 2004)."
+    },
+    {
+      "original": "En particular, para el bloque de maquinaria de producción, 6 mesas y 2 racks (S/ 17,966.62), la depreciación contable a 8 años con 10% de valor residual asciende a S/ 2,021.24/año —equivalente al 11.25% de su base—, superando el límite tributario del 10.00% (S/ 1,796.66/año). En consecuencia, únicamente S/ 1,796.66/año son deducibles, originando una adición tributaria anual de S/ 224.58 sobre la utilidad contable (2,021.24 − 1,796.66). Los tres bloques restantes presentan tasas contables iguales o inferiores a su tope legal (9.00% ≤ 10% en mobiliario e instalaciones; 22.50% ≤ 25% en cómputo), por lo que se deduce exactamente lo contabilizado. De este modo, la depreciación deducible tributariamente suma S/ 3,239.77/año.",
+      "revisado": "En maquinaria, mesas y racks, la depreciación contable de S/ 2,021.24 anuales equivale al 11.25% de S/ 17,966.62. El límite del 10% permite deducir S/ 1,796.66, por lo que se añaden S/ 224.58 a la utilidad contable para determinar la renta imponible. Los demás activos respetan sus límites del 10% o 25%, según corresponda. La depreciación deducible total es S/ 3,239.77 anuales."
+    },
+    {
+      "original": "*Nota sobre reposición y valor terminal: Para sostener la continuidad operativa, al cierre del Año 4 se ejecuta la reposición informática de S/ 4,500.00 (manteniendo la base de depreciación en el Año 5). Al cierre del Año 5, el valor de rescate prudente asciende a S/ 2,275.12 (10% residual de maquinaria, mobiliario e instalaciones, excluyendo equipos informáticos y software).",
+      "revisado": "Se prevé reponer los equipos informáticos por S/ 4,500.00 al cierre del año 4 y mantener su base de depreciación durante el año 5. Al final del horizonte se estima recuperar S/ 2,275.12 por maquinaria, mobiliario e instalaciones. La estimación de rescate excluye informática y software."
+    },
+    {
+      "original": "Separación contable vs. tributaria: En costos fijos contables se conserva el cargo mensual de S/ 288.70/mes (S/ 3,464.35/año, S/ 30,531.05/mes totales). En los flujos de caja, la depreciación no genera salida de efectivo, pero la determinación del Impuesto a la Renta utiliza exclusivamente la depreciación deducible de S/ 3,239.77/año, adicionando S/ 224.58/año a la UAI contable.",
+      "revisado": "Los costos fijos contables suman S/ 30,531.05 mensuales e incluyen S/ 288.70 de depreciación. En el flujo de caja se consideran los pagos operativos y el efecto tributario de la depreciación deducible. El ajuste anual de S/ 224.58 se aplica de manera uniforme en los escenarios."
+    },
+    {
+      "original": "Al incluir los dos rubros adicionales de inversión inicial recuperables o transitorios —garantías de arrendamiento por S/ 13,000.00 (2 meses de taller S/ 8,000.00 + 2 meses de showroom S/ 5,000.00) e IGV temporal de inversión por S/ 6,632.70 (18% sobre la base imponible inicial de S/ 36,848.32)— se asegura que ningún desembolso de arranque quede omitido en t = 0.",
+      "revisado": "El desembolso inicial también incluye S/ 13,000.00 de garantías de alquiler, correspondientes a dos meses de taller y showroom, y S/ 6,632.70 de IGV temporal, calculado sobre una base gravada de S/ 36,848.32. Se supone recuperar las garantías al final del año 5 y aplicar el crédito de IGV en el año 1, sujeto a comprobantes válidos."
+    },
+    {
+      "original": "La inversión en activos intangibles y puesta en marcha suma S/ 40,655.60 y abarca todas las erogaciones anteriores al inicio formal de las ventas comerciales. El presupuesto toma como referencia la Sesión 22 (Universidad Tecnológica del Perú, 2026a), las tarifas publicadas vigentes (INDECOPI, s. f.; Superintendencia Nacional de Aduanas y de Administración Tributaria [SUNAT], 2017) y el marco inicial de seguridad y salud en el trabajo (Congreso de la República del Perú, 2011, Ley N.° 29783), y presenta seis grupos adaptados al taller. Las instalaciones presupuestadas figuran en los tangibles de §1.1. Con aporte propio, los gastos financieros iniciales son S/ 0.",
+      "revisado": "Los intangibles y gastos preoperativos suman S/ 40,655.60. La tabla adapta las categorías de la sesión 22 al taller e identifica los desembolsos necesarios antes de vender (Universidad Tecnológica del Perú, 2026a). Las referencias de formalización y seguridad se apoyan en INDECOPI (s. f.), SUNAT (2017) y la Ley N.° 29783 (Congreso de la República del Perú, 2011). Los importes presupuestados requieren cotizaciones y verificación de trámites. El acondicionamiento físico figura en §1.1. Con aporte propio se prevén S/ 0 de gastos financieros iniciales."
+    },
+    {
+      "original": "Al sumar una reserva de imprevistos preoperativos del 5% sobre la inversión fija y preoperativa (0.05 × [S/ 27,251.17 + S/ 40,655.60] = S/ 3,395.34), el capital de trabajo inicial (S/ 65,863.85), las garantías (S/ 13,000.00) y el IGV temporal (S/ 6,632.70), se consolida la Inversión Inicial Total de S/ 156,798.66.",
+      "revisado": "La reserva de imprevistos equivale al 5% de tangibles y preoperativos, es decir, S/ 3,395.34. Al incorporar capital de trabajo de S/ 65,863.85, garantías de S/ 13,000.00 e IGV temporal de S/ 6,632.70, la inversión inicial total alcanza S/ 156,798.66."
+    },
+    {
+      "original": "El Capital de Trabajo Neto () financia el desfase temporal entre la compra de materiales, el pago de sueldos/alquileres y el cobro efectivo de las ventas. Bajo la regla operativa de 30 días de cobertura dimensionada para la meta madura de 50 sofás cama al mes, el fondo inicial asciende a S/ 65,863.85:",
+      "revisado": "El capital de trabajo () cubre el desfase entre comprar materiales, pagar sueldos y alquileres y cobrar las ventas. Se dimensiona para 30 días de operación a la meta de 50 sofás mensuales. El requerimiento inicial es S/ 65,863.85 y se calcula a continuación."
+    },
+    {
+      "original": "Si en el escenario favorable la demanda sube de 50 a 55 sofás cama mensuales en el Año 3 (+5 unidades, aún por debajo de la capacidad nominal de 57 u/mes), la misma regla de 30 días exige incrementar el capital de trabajo variable en:",
+      "revisado": "El escenario favorable alcanza 55 sofás mensuales desde el año 3, dentro de la capacidad nominal de 57. Las cinco unidades adicionales requieren aumentar el fondo de materiales para mantener la cobertura de 30 días."
+    },
+    {
+      "original": "Este incremento se provisiona al cierre del Año 2 (inicio operativo del Año 3) y se recupera íntegramente al final del Año 5 junto con el fondo original (S/ 65,863.85 + S/ 3,562.15 = S/ 69,426.00).",
+      "revisado": "Los S/ 3,562.15 adicionales se reservan al cierre del año 2 y se recuperan al final del año 5. El capital de trabajo total recuperado en ese escenario es S/ 69,426.00."
+    },
+    {
+      "original": "Para comprobar si los S/ 65,863.85 alcanzan en un arranque difícil sin depender de supuestos optimistas, se somete el fondo a una prueba de cobros tardíos y ventas bajas durante los meses 1 a 6 bajo la regla producir = vender (sin acumular inventarios ociosos): las ventas arrancan por debajo del punto de equilibrio (18, 22, 15, 28, 30 y 30 sofás/mes) y una fracción importante de las ventas se cobra recién al mes siguiente (50%, 50%, 40%, 70%, 85% y 90% al contado, cobrando el remanente diferido a 30 días). Además, se compara la liquidez sin deuda frente a la alternativa con crédito bancario (cuota mensual fija de S/ 985.20).",
+      "revisado": "La prueba considera ventas de 18, 22, 15, 28, 30 y 30 sofás durante los meses 1 a 6. Cada mes se produce lo vendido. Se cobra al contado el 50%, 50%, 40%, 70%, 85% y 90%, respectivamente, y el saldo a 30 días. Se compara el fondo inicial sin deuda y con una cuota bancaria mensual de S/ 985.20."
+    },
+    {
+      "original": "Conclusión de la prueba de liquidez:",
+      "revisado": "El fondo cubre los déficits de esta prueba bajo los supuestos indicados."
+    },
+    {
+      "original": "1.Sin deuda (100% aporte propio): El mayor déficit operativo acumulado ocurre al final del Mes 3, cuando los cobros acumulados de los tres primeros meses dejan un déficit neto acumulado de −S/ 48,100.70. El fondo de S/ 65,863.85 cubre íntegramente esa caída y mantiene un saldo mínimo de S/ 17,763.15 disponibles en caja; a partir del Mes 4 la caja vuelve a ser superavitaria (+S/ 785.61).",
+      "revisado": "1. Sin deuda, el déficit acumulado máximo es S/ 48,100.70 en el mes 3. El fondo conserva S/ 17,763.15. En el mes 4, los cobros superan los pagos operativos en S/ 785.61."
+    },
+    {
+      "original": "2.Con préstamo bancario (cuota de S/ 985.20/mes): El caso del Mes 4 ilustra con claridad el impacto financiero de la deuda sobre la caja de corto plazo. En ese mes, el taller logra cobrar S/ 51,480.00 frente a pagos operativos de S/ 50,694.39, por lo que genera +S/ 785.61 disponibles después de pagar planilla, alquileres e insumos; sin embargo, al deber pagar la cuota bancaria de S/ 985.20, la operación mensual aún no cubre el servicio de deuda y obliga a tomar S/ 199.59 adicionales del fondo de trabajo. Así, el déficit acumulado máximo con deuda sube a −S/ 51,255.89 en el Mes 4, dejando S/ 14,607.96 disponibles en el mes más ajustado con deuda. Se concluye que los S/ 65,863.85 presupuestados alcanzan para superar esta prueba de cobros tardíos y ventas bajas, conservando un colchón mínimo de seguridad superior a dos semanas de planilla incluso bajo financiamiento bancario.",
+      "revisado": "2. Con deuda, en el mes 4 se cobran S/ 51,480.00 y se pagan S/ 50,694.39 de operación. El excedente de S/ 785.61 resulta menor que la cuota de S/ 985.20 y exige usar S/ 199.59 del fondo. El déficit acumulado alcanza S/ 51,255.89 y el saldo mínimo queda en S/ 14,607.96. La suficiencia del fondo corresponde a esta prueba de ventas y cobros."
+    },
+    {
+      "original": "En la evaluación económica, todo movimiento de dinero debe clasificarse según su naturaleza para evitar errores de doble contabilidad o confusión entre inversión inicial (CAPEX) y costos recurrentes de planta y ventas (OPEX):",
+      "revisado": "Los flujos se agrupan en cuatro componentes para identificar el origen de cada cobro y pago."
+    },
+    {
+      "original": "•Ingresos operativos recurrentes: Corresponden exclusivamente a la venta de sofás cama multifuncionales al precio unitario neto de S/ 1,800.00 (S/ 2,124.00 con IGV facturado al cliente; el IGV se liquida mensualmente ante SUNAT y no constituye ingreso del proyecto). En el caso base (30 → 40 → 50 u/mes), las ventas anuales pasan de S/ 648,000.00 en el Año 1 (360 u) a S/ 864,000.00 en el Año 2 (480 u) y S/ 1,080,000.00 anuales en los Años 3 a 5 (600 u/año).",
+      "revisado": "• Los ingresos de operación proceden de vender sofás a S/ 1,800.00 netos por unidad, equivalentes a S/ 2,124.00 facturados con IGV. Con 30, 40 y 50 unidades mensuales, las ventas anuales son S/ 648,000.00, S/ 864,000.00 y S/ 1,080,000.00, respectivamente. La proyección separa el IGV de las ventas netas."
+    },
+    {
+      "original": "•Ingresos no operativos / recuperaciones de flujo: No provienen del margen comercial, sino de recuperaciones de activos o impuestos adelantados en t = 0: +S/ 6,632.70 en el Año 1 por crédito fiscal del IGV inicial (el primer mes de ventas base de 30 unidades genera S/ 9,720.00 de débito fiscal, absorbiendo de inmediato el crédito inicial), y +S/ 81,138.97 al cierre del Año 5 por devolución del capital de trabajo (S/ 65,863.85, o S/ 69,426.00 en el escenario favorable), garantías (S/ 13,000.00) y valor residual de activos tangibles (S/ 2,275.12).",
+      "revisado": "• Las recuperaciones asociadas a la inversión incluyen S/ 6,632.70 de crédito inicial de IGV en el año 1 y S/ 81,138.97 al cierre del año 5. Este último monto reúne capital de trabajo por S/ 65,863.85, garantías por S/ 13,000.00 y rescate por S/ 2,275.12. En el escenario favorable, el capital de trabajo recuperado aumenta a S/ 69,426.00. La aplicación del crédito de IGV supone facturas y requisitos válidos."
+    },
+    {
+      "original": "•Egresos de inversión (CAPEX y capital inmovilizado): Concentrados en t = 0 (S/ 156,798.66), más la reposición tecnológica de PC e impresoras en el Año 4 (S/ 4,500.00) y el incremento de capital de trabajo (S/ 3,562.15) en caso de escalar a 55 u/mes.",
+      "revisado": "• Los egresos de inversión comprenden S/ 156,798.66 al inicio, S/ 4,500.00 de reposición informática al cierre del año 4 y, en el escenario favorable, S/ 3,562.15 de capital adicional al cierre del año 2."
+    },
+    {
+      "original": "•Egresos operativos en efectivo (OPEX): Integrados por un costo variable unitario de S/ 712.43/u (15 rubros agrupados en insumos directos puestos en taller con flete de proveedor incluido —madera, espuma, tela exterior, tocuyo, mecanismo click, resortes Nosag, grapas y tornillos, adhesivos, hilos industriales, embalaje entrante asignado y herrajes/patas/complementos— por S/ 609.00/u, electricidad variable de maquinaria por S/ 10.43/u, comisión comercial por venta de S/ 50.00/u, garantía y posventa consumida prevista de S/ 25.00/u e incobrabilidad prevista del 1% por S/ 18.00/u; el comprador contrata y paga aparte el transporte final) más S/ 30,242.35/mes (S/ 362,908.20/año) de costos fijos desembolsables, desagregados en planilla REMYPE Pequeña Empresa y cargas (S/ 20,362.01/mes, 67.33%, que ya incluye Vida Ley, SCTR y bolsa de sustituciones), alquileres (S/ 6,500.00/mes: S/ 4,000.00 taller y S/ 2,500.00 showroom), seguro de negocio (S/ 142.00/mes) y otros fijos operativos (S/ 3,238.34/mes: contabilidad externa, mantenimiento preventivo, arbitrios/ITSE, servicios, residuos, SST recurrente, marketing mensual e ITF/cargos bancarios menores).",
+      "revisado": "• Los egresos de operación reúnen S/ 712.43 variables por sofá y S/ 30,242.35 fijos al mes. El variable incluye S/ 609.00 de insumos con flete de proveedor, S/ 10.43 de electricidad, S/ 50.00 de comisión, S/ 25.00 de garantía y posventa y S/ 18.00 de incobrabilidad prevista. El comprador asume el transporte final. Los fijos incluyen planilla y cargas por S/ 20,362.01, alquileres por S/ 6,500.00, seguro de negocio por S/ 142.00 y otros gastos por S/ 3,238.34. Su total anual es S/ 362,908.20."
+    },
+    {
+      "original": "Por su volumen anual proyectado (entre S/ 648,000.00 y S/ 1,188,000.00, es decir, entre 117.8 y 216.0 UIT con la UIT 2026 = S/ 5,500.00; Ministerio de Economía y Finanzas, 2025, D.S. N.° 301-2025-EF), KAISEN S.A.C. opera dentro del Régimen MYPE Tributario (RMT) (Presidencia de la República del Perú, 2016, D.L. N.° 1269; Ministerio de Economía y Finanzas, 2016, D.S. N.° 403-2016-EF; SUNAT, s. f.; tope de 1,700 UIT). Para determinar el tributo, a la Utilidad Antes de Impuestos contable () se le adiciona el exceso de depreciación no deducible (+S/ 224.58/año) definido en §1.1, obteniendo la Renta Neta Imponible () sobre la cual se aplican los dos tramos progresivos del RMT y los pagos a cuenta mensuales (PAC) mínimos del 1.0% de ingresos netos:",
+      "revisado": "El modelo adopta el Régimen MYPE Tributario con ventas anuales de S/ 648,000.00 a S/ 1,188,000.00, inferiores al límite de 1,700 UIT. Utiliza una UIT de S/ 5,500.00 para 2026 (Ministerio de Economía y Finanzas, 2025). La utilidad contable se expresa como . Se añade S/ 224.58 de depreciación no deducible para obtener . Sobre esa renta se aplican los tramos del RMT y se modelan pagos a cuenta del 1% de ventas netas (Presidencia de la República del Perú, 2016; Ministerio de Economía y Finanzas, 2016; SUNAT, s. f.)."
+    },
+    {
+      "original": "•Supuesto anual de caja tributaria del APF3: En el modelo, cuando en un ejercicio el PAC del 1% pagado mensualmente supera el Impuesto a la Renta (IR) anual causado neto de créditos previos, la salida efectiva de caja del año es el 1% de las ventas y la diferencia genera un saldo a favor (crédito fiscal) que se aplica en el cálculo anual siguiente. El calendario mensual de compensación queda para el proyecto final. Su efecto sobre la caja y los indicadores está pendiente de cuantificar.",
+      "revisado": "• El modelo agrupa los pagos a cuenta y los créditos del impuesto por año. Si los anticipos del 1% superan el impuesto anual neto de créditos previos, la diferencia se traslada como saldo a favor al siguiente ejercicio. El calendario mensual de compensaciones y su efecto sobre caja e indicadores quedan pendientes de cuantificar en el proyecto final."
+    },
+    {
+      "original": "En el Escenario Base Económico (30 / 40 / 50 / 50 / 50 sofás/mes), el Estado de Resultados y la conciliación tributaria evolucionan así:",
+      "revisado": "La tabla presenta los resultados de la proyección base de 30, 40, 50, 50 y 50 sofás al mes durante los cinco años."
+    },
+    {
+      "original": "Trazabilidad tributaria del Año 1 y Año 2: En el Año 1, el taller devenga un IR causado de S/ 2,537.72 (10% de S/ 25,377.23), pero adelanta mensualmente S/ 6,480.00 por PAC (1% de S/ 648,000.00). Ese pago en exceso deja un saldo a favor de S/ 3,942.28 que se aplica íntegramente en el Año 2 contra el IR causado de S/ 29,898.76 (29,898.76 − 3,942.28 = S/ 25,956.48 pagados en efectivo en el Año 2). El mismo tratamiento contable y límite tributario de depreciación se mantiene uniforme en todos los escenarios.",
+      "revisado": "En el año 1, el impuesto causado es S/ 2,537.72 y los anticipos suman S/ 6,480.00. La diferencia de S/ 3,942.28 queda como crédito. En el año 2 se aplica contra S/ 29,898.76 de impuesto causado, dando un pago de S/ 25,956.48. Los escenarios usan el mismo criterio anual de caja tributaria."
+    },
+    {
+      "original": "En la gestión real de un taller de mobiliario, existen choques de costos y mercado ajenos al control operativo que reducen el margen esperado durante la fase de consolidación:",
+      "revisado": "Se examinan dos cambios que pueden reducir el margen o la liquidez durante el arranque."
+    },
+    {
+      "original": "1.Alza externa de precios en espuma e importados textiles (+10% en insumos directos): Si el encarecimiento del flete marítimo o del tipo de cambio eleva en 10% la partida de materiales directos de fabricación (S/ 609.00/u  S/ 669.90/u, +S/ 60.90/u), el costo variable unitario subiría de S/ 712.43 a S/ 773.33 y el margen de contribución bajaría de S/ 1,087.57 a S/ 1,026.67. Sin poder trasladar el alza al precio final por presión competitiva, el punto de equilibrio contable subiría de 28.07 (29) a 29.74 (30 sofás/mes) y el EBITDA maduro a 50 u/mes caería en S/ 36,540.00 anuales (−12.6%).",
+      "revisado": "1. Un alza del 10% en insumos directos lleva su costo de S/ 609.00  S/ 669.90 por sofá. Si el precio de venta se mantiene, el variable total sube de S/ 712.43 a S/ 773.33 y la contribución baja de S/ 1,087.57 a S/ 1,026.67. El equilibrio contable pasa de 29 a 30 unidades completas al mes y el EBITDA anual a 50 unidades mensuales cae S/ 36,540.00, equivalentes al 12.6%."
+    },
+    {
+      "original": "2.Alargamiento de la cadena de cobranza en ventas corporativas o por canales marketplace: Aun manteniendo ventas de 30 sofás/mes, si una plataforma de comercio electrónico o cliente mayorista retiene liquidaciones a 30 días (tal como ocurre en la prueba de estrés de los meses 1 a 4), la empresa registra utilidad contable pero experimenta déficit temporal de caja que debe cubrirse con capital de trabajo para no retrasar su planilla REMYPE.",
+      "revisado": "2. Un cliente corporativo o una plataforma puede liquidar sus compras a 30 días. El taller debe pagar materiales y planilla antes de cobrar, por lo que necesita capital de trabajo incluso si registra utilidad contable. La prueba de §1.3 muestra el efecto de ese desfase."
+    },
+    {
+      "original": "Para financiar la inversión inicial de S/ 156,798.66, se evalúan dos estructuras de capital consistentes con lo planteado en ingeniería y costos:",
+      "revisado": "Se comparan el aporte íntegro de los socios y una alternativa mixta para cubrir la inversión inicial de S/ 156,798.66."
+    },
+    {
+      "original": "De acuerdo con la normativa financiera peruana (Congreso de la República del Perú, 2005, Ley N.° 28587; Superintendencia de Banca, Seguros y AFP [SBS], 2017, Resolución SBS N.° 3274-2017), la TCEA expresa el costo total del crédito. Para este préstamo académico se suponen comisiones, seguros y otros cargos de S/ 0. Con una TNA de 18.00% y capitalización mensual, el costo proviene de los intereses y se expresa por la TEA:",
+      "revisado": "La TCEA incorpora intereses, comisiones, seguros y otros cargos del crédito (Congreso de la República del Perú, 2005; SBS, 2017). En este ejercicio se suponen cargos adicionales de S/ 0. El préstamo de S/ 27,251.17 utiliza una TNA del 18.00% capitalizable mensualmente, equivalente a una TEA del 19.56%. Una oferta bancaria real deberá contrastarse por su costo total."
+    },
+    {
+      "original": "La cuota constante bajo el método francés se calcula como:",
+      "revisado": "Para 36 meses, la cuota se calcula mediante el método francés."
+    },
+    {
+      "original": "(Con un ajuste técnico de redondeo de −S/ 0.22 en la cuota 36, que cierra en S/ 984.98 para liquidar el saldo exacto a cero). El resumen anual del servicio de deuda y su impacto tributario bajo el Escenario Base (30–40–50–50–50) se detalla a continuación (el cuadro completo mes a mes de las 36 cuotas figura en el Anexo A):",
+      "revisado": "La cuota es S/ 985.20 y se ajusta a S/ 984.98 en el mes 36 para cancelar el saldo. La tabla resume la amortización, los intereses y el efecto tributario por año. El cronograma completo figura en el Anexo A."
+    },
+    {
+      "original": "¿Qué ocurre si el pago bancario supera la caja operativa generada en el mes? Como demostró el Mes 4 de la prueba de liquidez (§1.3), el flujo operativo antes de deuda fue positivo (+S/ 785.61), pero la cuota fija de S/ 985.20 excedió esa caja en S/ 199.59, obligando a retirar ese monto del fondo de capital de trabajo (saldo S/ 14,607.96). Además, durante los 36 meses del préstamo, la salida fija adicional de S/ 985.20/mes eleva el volumen mínimo requerido para no perder caja mensual de 28 a ~29 unidades efectivas (S/ 985.20 ÷ S/ 1,087.57 = +0.91 sofás/mes).",
+      "revisado": "En el mes 4 de la prueba de liquidez, los S/ 785.61 disponibles antes de deuda cubren parte de la cuota de S/ 985.20. Se requieren S/ 199.59 del fondo y el saldo queda en S/ 14,607.96. La cuota eleva el volumen requerido para cubrir pagos mensuales en unas 0.91 unidades, de 28 a aproximadamente 29 sofás efectivos."
+    },
+    {
+      "original": "El Flujo de Caja Económico (FCE) evalúa la rentabilidad pura del negocio independientemente de cómo se financie (100% patrimonio); al sumarle el Flujo de Financiamiento Neto (), se obtiene el Flujo de Caja Financiero (FCF) que perciben los accionistas sobre su aporte propio neto (S/ 129,547.49):",
+      "revisado": "El flujo de caja económico (FCE) evalúa la operación y la inversión del proyecto. El flujo de financiamiento neto incorpora . Al sumarlos se obtiene el flujo financiero (FCF) de los socios, cuyo aporte inicial en la alternativa mixta es S/ 129,547.49."
+    },
+    {
+      "original": "Todo flujo futuro se descuenta al presente mediante  para expresar soles de distinto período en poder adquisitivo equivalente del año cero:",
+      "revisado": "La expresión  permite llevar cada flujo futuro a valor presente y compararlo con el desembolso inicial."
+    },
+    {
+      "original": "•Costo de Oportunidad del Capital Propio (COK): Fijado en 12.00% real anual como supuesto académico en soles constantes. Para comparar el préstamo con el aporte propio, el modelo supone inflación de 0% durante la proyección (tasa mínima exigida por los accionistas para evaluar tanto el Flujo Económico bajo financiamiento 100% propio como el Flujo Financiero residual de los socios en la alternativa mixta).",
+      "revisado": "• Se adopta un COK real anual del 12.00% como supuesto académico de rendimiento mínimo exigido por los socios. La proyección utiliza soles constantes. Para comparar la tasa bancaria con ese COK, el ejercicio supone inflación del 0%. La tasa requiere contraste con una referencia de riesgo comparable antes de ejecutar el negocio."
+    },
+    {
+      "original": "•Costo Promedio Ponderado del Capital (WACC referencial para la alternativa mixta): Se ponderan el COK por la participación del patrimonio y el costo de la deuda después de impuestos por la participación del préstamo. Con 17.38% de deuda (TEA = 19.56%) y 82.62% de patrimonio (COK = 12.00%), el WACC referencial fluctúa entre 12.31% (con tasa marginal máxima 29.5%), 12.97% (con tramo inicial RMT 10%) y 13.31% sin escudo fiscal. En cualquier tramo tributario, la deuda al 19.56% TEA resulta más cara que el COK del 12.00%, pues incluso su costo neto después de escudo tributario al 29.5% (19.56% × 0.705 = 13.79%) supera el 12.00%.",
+      "revisado": "• En la alternativa mixta, el WACC pondera 82.62% de patrimonio al COK del 12.00% y 17.38% de deuda a una TEA del 19.56%. El resultado referencial es 12.31% con escudo tributario del 29.5%, 12.97% con el tramo del 10% y 13.31% sin escudo. Incluso con el mayor escudo, el costo neto de la deuda es 13.79%, superior al COK. La decisión se contrasta con los flujos y las fechas de pago siguientes."
+    },
+    {
+      "original": "Nota técnica crítica — Frecuencia de descuento mensual de las cuotas bancarias (~ −S/ 1,438):",
+      "revisado": "Efecto de pagar las cuotas cada mes"
+    },
+    {
+      "original": "En la tabla resumen anual de §3.2, al agrupar las 12 cuotas bancarias al cierre de cada año (31 de diciembre de los años 1, 2 y 3), el Flujo Financiero arroja un VAN de S/ 441,926.66 frente al VAN Económico de S/ 441,834.96, aparentando una ventaja artificial de +S/ 91.70 a favor del préstamo. Sin embargo, dicha diferencia es un efecto puramente contable de periodicidad, pues los bancos cobran cada mes (m = 1...36) y no una vez al final del año. Al descontar las 36 cuotas en sus fechas mensuales exactas usando la tasa equivalente mensual del COK (, obteniendo  en lugar de  anualizado) y manteniendo los escudos fiscales efectivos al cierre de los años 2 y 3 (), el aporte neto real del préstamo sobre el patrimonio es:",
+      "revisado": "Al agrupar las cuotas al cierre de cada año, el VAN financiero es S/ 441,926.66 y supera en S/ 91.70 al VAN económico de S/ 441,834.96. Para representar los pagos mensuales se utiliza el factor . Así se obtiene , frente a  en la agrupación anual. Con los escudos efectivos al cierre de los años 2 y 3, , la contribución neta del préstamo es la siguiente."
+    },
+    {
+      "original": "Es decir, tomando las fechas reales de pago mensual, el crédito destruye aproximadamente S/ 1,438 de valor presente neto (VAN ajustado = S/ 440,396.87), confirmando financieramente por qué el aporte 100% propio es la mejor decisión frente a una TEA del 19.56%. (En el cuadro resumen anual de §4.2 se conserva el cálculo estándar anual S/ 441,926.66 para facilitar la lectura de la tabla, dejando explícito este ajuste mensual).",
+      "revisado": "El préstamo reduce el VAN en S/ 1,438.09 y deja un VAN financiero ajustado de S/ 440,396.87. Bajo estas condiciones y con capital propio disponible, conviene el aporte de los socios. La tabla de §4.2 conserva el resumen anual y señala el resultado ajustado por cuotas mensuales."
+    },
+    {
+      "original": "Para someter la viabilidad del taller a prueba bajo condiciones verosímiles dentro de la capacidad nominal instalada (57 sofás cama/mes) y manteniendo constante el precio base de S/ 1,800.00/unidad, se evalúan tres trayectorias de ventas (100% capital propio) más un punto de control de rentabilidad mínima:",
+      "revisado": "Se evalúan tres trayectorias de ventas y una referencia de volumen constante. Todas utilizan capital propio, precio neto de S/ 1,800.00 y capacidad nominal de 57 sofás mensuales."
+    },
+    {
+      "original": "1.Escenario Base (30 / 40 / 50 / 50 / 50 sofás/mes): Ramp-up comercial gradual desde 30 unidades/mes en el Año 1 hasta consolidar la meta operativa de 50 u/mes (87.72% de uso de planta) entre los Años 3 y 5.",
+      "revisado": "1. La proyección base considera 30 sofás mensuales en el año 1, 40 en el año 2 y 50 en los años 3 a 5. La meta madura utiliza el 87.72% de la capacidad nominal."
+    },
+    {
+      "original": "2.Escenario Favorable (40 / 50 / 55 / 55 / 55 sofás/mes): Mayor tracción de canales digitales y corporativos desde el primer año (40 u/mes), alcanzando 55 sofás/mes entre los Años 3 y 5 (96.49% de uso de la capacidad de 57 u/mes). Al subir de 50 a 55 u/mes, la regla de 30 días exige un incremento de capital de trabajo de S/ 3,562.15 (5 × S/ 712.43) al cierre del Año 2 / inicio del Año 3, el cual se recupera íntegramente al cierre del Año 5 junto con el fondo inicial (S/ 69,426.00 de CT recuperado; recuperaciones totales Año 5 = S/ 84,701.12). (Nota: si el desembolso incremental se imputara dentro del propio flujo del Año 3 en vez del cierre del Año 2, el VAN variaría en apenas +S/ 304.26, de S/ 694,923.45 a S/ 695,227.71, sin afectar ninguna conclusión).",
+      "revisado": "2. La proyección favorable considera 40, 50, 55, 55 y 55 sofás mensuales. Desde el año 3 utiliza el 96.49% de la capacidad nominal. El capital adicional de S/ 3,562.15 se desembolsa al cierre del año 2. Al final del año 5 se recuperan S/ 69,426.00 de capital de trabajo y S/ 84,701.12 en total, incluyendo garantías y rescate."
+    },
+    {
+      "original": "3.Escenario Desfavorable (30 sofás/mes constantes del Año 1 al Año 5): Hipótesis de demanda estancada por saturación comercial o competencia de bajo costo en Villa El Salvador. Aunque 30 u/mes supera el punto de equilibrio contable (29 u/mes) y produce utilidad neta positiva de S/ 22,614.93/año, permite demostrar que superar el equilibrio operativo no garantiza recuperar el costo de oportunidad del capital (COK = 12%).",
+      "revisado": "3. La proyección desfavorable mantiene 30 sofás mensuales durante los cinco años. Produce una utilidad neta de S/ 22,614.93 anuales y supera el equilibrio contable de 29 unidades, aunque su rentabilidad queda por debajo del COK del 12%."
+    },
+    {
+      "original": "4.Umbral mínimo de rentabilidad (31 sofás/mes constantes del Año 1 al Año 5): Referencia derivada del corte matemático exacto donde  (30.60 sofás/mes), que muestra que con 31 unidades mensuales sostenidas el proyecto ya supera el COK (TIR = 15.90% > 12.00%).",
+      "revisado": "4. La referencia de volumen constante sitúa  en 30.60 sofás mensuales. Vender 31 cada mes durante los cinco años alcanza una TIR del 15.90%, superior al COK del 12.00%."
+    },
+    {
+      "original": "Los cuatro indicadores clásicos del curso se aplican bajo las siguientes definiciones consistentes:",
+      "revisado": "Los indicadores permiten evaluar el valor creado, el rendimiento y el tiempo de recuperación de la inversión."
+    },
+    {
+      "original": "•Relación Beneficio/Costo (C/B): Razón descontada al COK del 12.00% entre el valor presente de todos los ingresos totales (ventas + recuperación de IGV + liquidación de cierre) y el valor presente de todos los egresos totales (inversión inicial + costos variables + costos fijos + impuestos pagados + reposición Año 4 + CT incremental): . Se acepta si .",
+      "revisado": "• La relación beneficio/costo compara los ingresos y recuperaciones con la inversión, los costos y los impuestos, todos descontados al 12%. Se incluyen las reposiciones y el capital adicional cuando corresponda. Su expresión es . Se acepta si ."
+    },
+    {
+      "original": "1.Por qué 30 sofás/mes no basta pese a estar sobre el punto de equilibrio (29 u/mes): El punto de equilibrio contable (28.07 → 29 u/mes) garantiza únicamente que los ingresos cubran costos fijos y variables sin pérdida contable; sin embargo, vender 30 sofás/mes deja flujos operativos anuales netos de apenas S/ 22,137.00 (años 2 y 3) tras pagar 1% de PAC tributario (S/ 6,480.00/año), rindiendo una TIR del 5.96%, inferior al COK del 12.00% (VAN = −S/ 27,897.08; C/B = 0.9885 < 1.00).",
+      "revisado": "1. Con 30 sofás mensuales constantes, el flujo operativo anual es S/ 22,137.00 después de los pagos a cuenta del impuesto. La TIR de 5.96% queda por debajo del COK del 12%. Por ello, pese a superar el equilibrio contable, el VAN es −S/ 27,897.08 y la relación beneficio/costo es 0.9885."
+    },
+    {
+      "original": "2.Cómo leer el PRI bajo caja operativa uniforme y recuperaciones al cierre (en 30 y 31 sofás/mes):",
+      "revisado": "2. Las recuperaciones del capital de trabajo, garantías y rescate se cobran al cierre del año 5. Su fecha determina cómo debe interpretarse el periodo de recuperación."
+    },
+    {
+      "original": "•En el escenario Desfavorable (30 u/mes), los flujos acumulados de los Años 1 a 4 suman S/ 90,680.70 y dejan S/ 66,117.96 pendientes. Dado que la caja operativa del Año 5 (S/ 22,137.00) no alcanza para cubrir ese saldo, la inversión se recupera nominalmente recién al cierre del Año 5 (flujo total Año 5 = S/ 103,275.97), al ingresar la liberación del capital de trabajo (S/ 65,863.85), garantías (S/ 13,000.00) y valor residual (S/ 2,275.12). El dato 4.64 años (4 + 66,117.96 / 103,275.97) surge únicamente de repartir linealmente esos cobros de cierre a lo largo de todo el Año 5; en PRI descontado, no llega a recuperarse dentro de los 5 años (−S/ 27,897.08).",
+      "revisado": "• Con 30 unidades mensuales, los flujos de los años 1 a 4 suman S/ 90,680.70 y faltan S/ 66,117.96 para recuperar la inversión. La caja operativa del quinto año, S/ 22,137.00, resulta insuficiente. La recuperación nominal se alcanza al cierre, cuando ingresan los fondos finales y el flujo total llega a S/ 103,275.97. Los 4.64 años corresponden a una interpolación que reparte esos cobros de cierre durante el año. La inversión descontada permanece sin recuperar dentro del horizonte."
+    },
+    {
+      "original": "•Aplicando ese mismo criterio económico al umbral de 31 sofás/mes, los flujos de los Años 1 a 4 acumulan S/ 142,020.06 nominales (faltan S/ 14,778.60). Como el Año 5 genera S/ 34,971.84 de caja operativa uniforme durante el ejercicio, el PRI simple es aproximadamente 4.42 años (4 + 14,778.60 ÷ 34,971.84), antes de la liquidación final. En valor presente (COK = 12%), los Años 1 a 4 suman S/ 109,283.92 (faltan S/ 47,514.74) y la caja operativa del Año 5 aporta S/ 19,843.96 (acumulado operativo = S/ 129,127.88 < S/ 156,798.66), por lo que el PRI descontado se alcanza recién al cierre del Año 5, cuando entran las recuperaciones de cierre (S/ 81,138.97 equivalentes a S/ 46,040.43 actuales, totalizando S/ 175,168.31 y cuadrando con el VAN de S/ 18,369.65). Los valores 4.13 y 4.72 años resultarían únicamente de repartir anticipadamente esas recuperaciones de cierre a lo largo del quinto año.",
+      "revisado": "• Con 31 unidades mensuales, al cierre del año 4 se acumulan S/ 142,020.06 y faltan S/ 14,778.60. La operación del quinto año genera S/ 34,971.84 y permite recuperar nominalmente en 4.42 años. En valor presente, el saldo pendiente al cierre del año 4 es S/ 47,514.74, superior a los S/ 19,843.96 de caja operativa descontada del quinto año. La recuperación descontada se alcanza al cierre, al recibir S/ 81,138.97 de fondos finales. Los valores interpolados de 4.13 y 4.72 años anticiparían esos cobros."
+    },
+    {
+      "original": "Integrando los cuatro bloques técnicos desarrollados entre las Sesiones 21 y 28, la gerencia de KAISEN S.A.C. adopta cuatro decisiones operativas y financieras concretas para ejecutar el taller:",
+      "revisado": "Los resultados sustentan las siguientes decisiones, condicionadas al cumplimiento de los supuestos del presupuesto."
+    },
+    {
+      "original": "1.Aprobar el proyecto en su configuración base (100% capital propio = S/ 156,798.66): Bajo el plan comercial 30–40–50–50–50, el proyecto crea S/ 441,834.96 de valor actual neto, alcanza una TIR de 69.44%, una relación C/B de 1.1500 y recupera su inversión en 2.16 años descontados.",
+      "revisado": "1. Priorizar el escenario base con S/ 156,798.66 de capital propio. El VAN de S/ 441,834.96 y la TIR de 69.44% superan el rendimiento mínimo del 12%. La relación beneficio/costo es 1.1500 y la recuperación descontada toma 2.16 años."
+    },
+    {
+      "original": "2.Descartar el financiamiento bancario al 19.56% TEA mientras exista aporte propio disponible: Aunque la deuda reduciría el aporte de los socios a S/ 129,547.49, su tasa efectiva supera ampliamente al COK (12.00%), presiona la caja desde el Mes 1 (S/ 985.20/mes, obligando a usar S/ 199.59 del fondo en el Mes 4 de la prueba de estrés) y destruye ~ S/ 1,438 de VAN al descontar mensualmente las 36 cuotas. Solo se recurriría a crédito si faltara capital inicial de socios, idealmente buscando tasas PYME por debajo de 14% TEA.",
+      "revisado": "2. Preferir el aporte propio frente al préstamo evaluado. El crédito reduce el aporte inicial de los socios a S/ 129,547.49, pero exige S/ 985.20 mensuales y disminuye el VAN en unos S/ 1,438. Si faltan aportes, corresponde comparar ofertas por su costo total y efecto en caja."
+    },
+    {
+      "original": "3.Blindar el fondo de Capital de Trabajo de S/ 65,863.85 en el arranque: Está demostrado que este fondo soporta hasta seis meses de cobros diferidos y ventas bajas por debajo del equilibrio (15 a 30 u/mes), dejando al menos S/ 17,763.15 sin deuda (S/ 14,607.96 con deuda) en el valle de tesorería. Asimismo, ante un crecimiento favorable hacia 55 u/mes, se deberá reservar con anticipación S/ 3,562.15 adicionales de caja para sostener el incremento de inventarios/materiales de 30 días.",
+      "revisado": "3. Reservar S/ 65,863.85 para capital de trabajo. En la prueba de seis meses, el saldo mínimo es S/ 17,763.15 sin deuda y S/ 14,607.96 con deuda. Si las ventas crecen a 55 sofás mensuales, se requieren S/ 3,562.15 adicionales antes del año 3."
+    },
+    {
+      "original": "4.Distinguir la trayectoria del escenario base (30 / 40 / 50 / 50 / 50 u/mes) frente a la referencia constante de 31 u/mes y al equilibrio contable (29 u/mes): En el escenario base, el taller opera con 30 sofás/mes durante todo el Año 1, 40 u/mes en el Año 2 y 50 u/mes en los Años 3, 4 y 5, rampa con la cual el proyecto es plenamente rentable (VAN = S/ 441,834.96 y TIR = 69.44%). En contraste, la referencia de 31 unidades mensuales constantes durante cinco años (372 u/año en todo el horizonte) corresponde exclusivamente al caso de volumen plano necesario para superar el COK del 12% bajo las hipótesis del modelo actual (VAN = S/ 18,369.65, TIR = 15.90%, inmediatamente sobre el corte 30.60 u/mes donde VAN = 0, frente a VAN = −S/ 27,897.08 con 30 u/mes constantes y a 29 u/mes que solo evita pérdida contable). Por ello, 31 u/mes no constituye una meta obligatoria desde una fecha intermedia del Año 1 ni un umbral universal: la gestión comercial debe enfocarse en ejecutar la rampa base (30 → 40 → 50) y evitar un estancamiento sostenido en ≤ 30 u/mes.",
+      "revisado": "4. Ejecutar y validar el crecimiento comercial de 30 a 40 y luego a 50 sofás mensuales. El primer año base mantiene 30 unidades cada mes. La referencia de 31 unidades se aplica al escenario de volumen constante durante cinco años y se calcula a partir del corte de 30.60 unidades. En esa referencia, el VAN es S/ 18,369.65 y la TIR es 15.90%. La meta comercial debe sustentarse con captación y pedidos verificables."
+    },
+    {
+      "original": "1.Inversión total justificada y liquidez protegida: La inversión inicial de S/ 156,798.66 (42.01% en capital de trabajo, 25.93% en intangibles/preoperativos, 17.38% en tangibles, 8.29% en garantías, 4.23% en IGV temporal y 2.17% en imprevistos) cubre íntegramente el arranque físico, regulatorio y comercial. Bajo la prueba de seis meses con ventas de 15–30 u/mes y cobros diferidos, el fondo de S/ 65,863.85 resulta suficiente, conservando un saldo mínimo de S/ 17,763.15 sin deuda (Mes 3) y S/ 14,607.96 con deuda (Mes 4, tras cubrir S/ 199.59 del servicio bancario).",
+      "revisado": "1. La inversión inicial presupuestada es S/ 156,798.66 e incluye S/ 65,863.85 de capital de trabajo. El fondo cubre la prueba de arranque descrita y conserva un mínimo de S/ 17,763.15 sin deuda. Estos resultados dependen de los costos y plazos de cobro adoptados. Las cotizaciones, los trámites aplicables y la compatibilidad del predio requieren verificación antes de ejecutar."
+    },
+    {
+      "original": "2.Coherencia tributaria y operativa en el flujo económico: El modelo económico distingue la depreciación contable (S/ 3,464.35/año, con 11.25% sobre maquinaria/mesas/racks) de la deducible tributariamente bajo el Art. 22 del Reglamento de la LIR (S/ 3,239.77/año, tope 10% en maquinaria/mobiliario/instalaciones y 25% en cómputo, generando una adición de +S/ 224.58/año) y refleja el Régimen MYPE Tributario con PAC mínimo del 1%: en el Año 1 base, el exceso pagado genera S/ 3,942.28 de crédito aplicado en el Año 2 (IR pagado = S/ 25,956.48), soportando además la reposición informática de S/ 4,500.00 en el Año 4.",
+      "revisado": "2. La proyección diferencia S/ 3,464.35 de depreciación contable anual y S/ 3,239.77 deducible, con una adición de S/ 224.58 a la renta imponible. El exceso de anticipos del primer año genera S/ 3,942.28 de crédito aplicado en el segundo. La compensación tributaria se ha agrupado por año y su calendario mensual queda pendiente de cuantificar."
+    },
+    {
+      "original": "3.Superioridad del aporte 100% propio frente al crédito PYME evaluado: Frente a una deuda hipotética de S/ 27,251.17 al 19.56% TEA (S/ 985.20/mes), financiar con patrimonio al COK = 12.00% evita pagar S/ 8,215.81 de intereses brutos y elimina el descuento negativo neto de ~ −S/ 1,438 en VAN que se revela al valorar las 36 cuotas en sus fechas mensuales reales (corrigiendo el aparente +S/ 91.70 de la aproximación anual).",
+      "revisado": "3. Con aportes disponibles, el capital propio resulta preferible al préstamo académico de S/ 27,251.17. Sus cuotas de S/ 985.20 durante 36 meses y la TEA del 19.56% presionan la liquidez. Al descontar las cuotas mensuales, la deuda reduce el VAN en S/ 1,438.09. La comparación requiere actualizarse con una oferta bancaria real si se solicita financiamiento."
+    },
+    {
+      "original": "4.Robustez frente a escenarios y brecha entre equilibrio contable y rentabilidad: El proyecto es económicamente sólido en su caso Base (VAN = S/ 441,834.96, TIR = 69.44%, C/B = 1.1500, PRI desc. = 2.16 años) y excepcional en el escenario Favorable (VAN = S/ 694,923.45, TIR = 115.22%, C/B = 1.2128, PRI desc. = 1.20 años, ya descontando +S/ 3,562.15 de CT adicional). Sin embargo, el escenario Desfavorable (30 u/mes constantes) demuestra que ubicarse apenas sobre el equilibrio contable (29 u/mes) produce VAN = −S/ 27,897.08, TIR = 5.96% < 12%, C/B = 0.9885 y recuperación nominal solo al cierre del Año 5 (4.64 años lineales; sin recuperar en PRI descontado), mientras que bajo un nivel constante durante los cinco años el umbral mínimo de creación de valor se ubica en 31 sofás/mes constantes (TIR = 15.90%, PRI simple = 4.42 años y PRI desc. = al cierre del Año 5).",
+      "revisado": "4. La viabilidad económica depende del crecimiento de ventas. El escenario base obtiene VAN de S/ 441,834.96, TIR de 69.44%, beneficio/costo de 1.1500 y recuperación simple de 1.96 años, o 2.16 descontados. El favorable alcanza VAN de S/ 694,923.45 y TIR de 115.22%, incluyendo el capital adicional. Mantener 30 sofás mensuales durante cinco años produce VAN de −S/ 27,897.08 y TIR de 5.96%. Los resultados respaldan el escenario base bajo sus supuestos y exigen validar la demanda y los costos durante la implementación."
+    },
+    {
+      "original": "En estricto apego al alcance de la Unidad 3 del curso (Semanas 11 a 14 y Sesión 29 de la Semana 15; Universidad Tecnológica del Perú, 2026a, Sesiones 21–29; 2026b), este informe desarrolla de manera integrada los ocho temas del sílabo dentro de los cuatro bloques de la rúbrica: (1) el análisis de activos tangibles, intangibles, gastos preoperativos y dimensionamiento del capital de trabajo con una prueba de estrés de liquidez de seis meses; (2) la estimación de ingresos y egresos diferenciando operación de inversión y modelando el Impuesto a la Renta bajo el Régimen MYPE Tributario (RMT); (3) la comparación entre financiamiento 100% con capital propio y una alternativa mixta con crédito PYME académico, conectando el Flujo de Caja Económico, el Flujo de Financiamiento Neto, el Flujo Financiero y la tasa de descuento (COK = 12.00%); y (4) la evaluación de rentabilidad mediante VAN, TIR, relación Beneficio/Costo (C/B) y PRI bajo tres hipótesis de demanda (Base, Favorable y Desfavorable) junto con el análisis de umbral de rentabilidad.",
+      "revisado": "KAISEN S.A.C. propone implementar un taller de sofás cama multifuncionales en Villa El Salvador. Este informe evalúa su inversión, operación, financiamiento y rentabilidad a cinco años con los métodos de las sesiones 21 a 29 del curso (Universidad Tecnológica del Perú, 2026a, 2026b)."
+    }
+  ],
+  "tablas_preservadas": 12,
+  "ecuaciones_preservadas": 47,
+  "imagenes_preservadas": {
+    "word/media/image1.png": "41da71d6d5744468461fb642b25134ae88222e8b6bd063a8d24611f99468743e",
+    "word/media/image2.png": "b34074bb6d3e1065ea37422c6ee117a714a25c68726d592acf4009a47817ef95",
+    "word/media/image3.png": "63a74551a6fc5bf9e6cd7371cc71bf4db323fa689fbcc4e96e533266d28be02a"
+  },
+  "anexos_internos": [
+    "B",
+    "C"
+  ],
+  "sha256_word": "04aca0c8fe35ef25009c1eb0d9f48469fc4134c20ae7737181c969dced40d7d3",
+  "paginas": 18
+}

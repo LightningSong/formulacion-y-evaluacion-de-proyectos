@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="3480" version="1.1" viewBox="0 0 4800 3480" width="4800">
+  <defs/>
+  <rect fill="#FFFFFF" height="3480" width="4800" x="0" y="0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="60" font-weight="700" text-anchor="start" x="380" y="86">TALLER KAISEN — DISTRIBUCIÓN DE PLANTA</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="34" font-weight="400" text-anchor="start" x="380" y="151">Local proyectado: 20,00 × 12,00 m = 240,00 m²</text>
+  <text dominant-baseline="middle" fill="#555E5B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="31" font-weight="400" text-anchor="end" x="4380" y="100">PLANTA ARQUITECTÓNICA · ESQUEMA DE DISTRIBUCIÓN</text>
+  <text dominant-baseline="middle" fill="#5F6A67" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="end" x="4380" y="146">ESCALA GRÁFICA REFERENCIAL  |  20,00 × 12,00 m</text>
+  <line stroke="#BAC2BE" stroke-width="2" x1="376" x2="4380" y1="190" y2="190"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="375" x2="375" y1="375.0" y2="253.0"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="4375" x2="4375" y1="375.0" y2="253.0"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="375" x2="4375" y1="287.0" y2="287.0"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="356.0" x2="394.0" y1="268.0" y2="306.0"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="4356.0" x2="4394.0" y1="268.0" y2="306.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="38" font-weight="700" style="normal" text-anchor="middle" x="2375" y="251.0">20,00 m</text>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="355.0" x2="237.0" y1="395" y2="395"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="355.0" x2="237.0" y1="2795" y2="2795"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="267.0" x2="267.0" y1="395" y2="2795"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="249.0" x2="285.0" y1="375.0" y2="415.0"/>
+  <line opacity="1" stroke="#68947B" stroke-width="2" x1="249.0" x2="285.0" y1="2775.0" y2="2815.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="36" font-weight="700" style="normal" text-anchor="middle" transform="rotate(-90,215.0,1595)" x="215.0" y="1595">12,00 m</text>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="375" x2="4375" y1="395" y2="395"/>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="375" x2="375" y1="395" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="375" x2="3235.0" y1="2795" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="3435.0" x2="4375" y1="2795" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="4375" x2="4375" y1="395" y2="2543.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="8" x1="4375" x2="4375" y1="2743.0" y2="2795"/>
+  <line opacity="1" stroke="#A7B0AC" stroke-width="1.3" x1="345.0" x2="4405.0" y1="365.0" y2="365.0"/>
+  <line opacity="1" stroke="#A7B0AC" stroke-width="1.3" x1="345.0" x2="345.0" y1="365.0" y2="2825.0"/>
+  <line opacity="1" stroke="#A7B0AC" stroke-width="1.3" x1="345.0" x2="4405.0" y1="2825.0" y2="2825.0"/>
+  <line opacity="1" stroke="#A7B0AC" stroke-width="1.3" x1="4405.0" x2="4405.0" y1="365.0" y2="2825.0"/>
+  <line opacity="1" stroke="#929C98" stroke-width="1.5" x1="345.0" x2="375" y1="365.0" y2="395"/>
+  <line opacity="1" stroke="#929C98" stroke-width="1.5" x1="4405.0" x2="4375" y1="365.0" y2="395"/>
+  <line opacity="1" stroke="#929C98" stroke-width="1.5" x1="345.0" x2="375" y1="2825.0" y2="2795"/>
+  <line opacity="1" stroke="#929C98" stroke-width="1.5" x1="4405.0" x2="4375" y1="2825.0" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="1115.0" x2="1115.0" y1="395" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="2915.0" x2="2915.0" y1="395" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3575" x2="3575" y1="395" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="1115.0" x2="1115.0" y1="1645.0" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="2115.0" x2="2115.0" y1="1645.0" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3135.0" x2="3135.0" y1="1645.0" y2="2121.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3135.0" x2="3135.0" y1="2319.0" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3575" x2="3575" y1="1645.0" y2="2123.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3575" x2="3575" y1="2319.0" y2="2795"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="375" x2="805.0" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="975" x2="1115.0" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="1115.0" x2="2441.0" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="2637.0" x2="2915.0" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="2915.0" x2="3135.0" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="3315.0" x2="3575" y1="1415.0" y2="1415.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="375" x2="811.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="991.0" x2="1115.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="1115.0" x2="1581.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="1781.0" x2="2115.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="2115.0" x2="2529.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="5.5" x1="2725.0" x2="3135.0" y1="1645.0" y2="1645.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="3575" x2="3975" y1="1029.0" y2="1029.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="6" x1="4165.0" x2="4375" y1="1029.0" y2="1029.0"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2.5" x1="4165.0" x2="4165.0" y1="1029.0" y2="1167.0"/>
+  <path d="M 3975,1029.0 A 189.99999999999986,189.99999999999986 0 0 0 4165.0,1167.0" fill="none" stroke="#9B5350" stroke-dasharray="8,8" stroke-width="2"/>
+  <line opacity="0.62" stroke="#9DA9A4" stroke-dasharray="16,17" stroke-width="2" x1="375" x2="3135.0" y1="1545.0" y2="1545.0"/>
+  <line opacity="0.62" stroke="#9DA9A4" stroke-dasharray="16,17" stroke-width="2" x1="3355.0" x2="3355.0" y1="1645.0" y2="2767.0"/>
+  <text dominant-baseline="middle" fill="#566662" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="33" font-weight="700" letter-spacing="0.6" style="normal" text-anchor="middle" x="1835.0" y="1523.0">PASILLO DE TRANSFERENCIA / CIRCULACIÓN</text>
+  <text dominant-baseline="middle" fill="#64716C" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" style="normal" text-anchor="middle" transform="rotate(-90,3365.0,2355.0)" x="3365.0" y="2355.0">CIRCULACIÓN</text>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="2761.0" x2="2853.0" y1="1545.0" y2="1545.0"/>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="2827.0" x2="2853.0" y1="1527.0" y2="1545.0"/>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="2827.0" x2="2853.0" y1="1563.0" y2="1545.0"/>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="3355.0" x2="3355.0" y1="1875.0" y2="1967.0"/>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="3337.0" x2="3355.0" y1="1943.0" y2="1967.0"/>
+  <line opacity="1" stroke="#778884" stroke-width="2" x1="3373.0" x2="3355.0" y1="1943.0" y2="1967.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="36" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="745.0" y="491.0">ALMACÉN M.P.</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="39" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="2014.9999999999998" y="489.0">CARPINTERÍA Y HABILITADO</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="38" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="3247.0" y="489.0">EMBLANQUE</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="36" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="3975" y="481.0">OFICINA ADMINISTRATIVA</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="36" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="745.0" y="1739.0">COSTURA Y TELA</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="39" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="1615.0" y="1739.0">TAPIZADO</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="36" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="2625.0" y="1739.0">ARMADO FINAL Y CONTROL</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="38" font-weight="700" letter-spacing="0.2" style="normal" text-anchor="middle" x="3975" y="1695.0">DESPACHO / P.T.</text>
+  <rect fill="#F5F6F5" height="620.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="192.0" x="441.0" y="611.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="31" font-weight="700" style="normal" text-anchor="middle" x="537.0" y="902.4">RACK</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="31" font-weight="700" style="normal" text-anchor="middle" x="537.0" y="939.6">MADERA</text>
+  <rect fill="#F5F6F5" height="620.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="192.0" x="697.0" y="611.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="793.0" y="886.2">RACK</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="793.0" y="921.0">TELA /</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="793.0" y="955.8">ESPUMA</text>
+  <rect fill="#FFFFFF" height="60.0" rx="0" ry="0" stroke="#767F7A" stroke-dasharray="5,4" stroke-width="2" width="115.99999999999999" x="939.0" y="661.0"/>
+  <text dominant-baseline="middle" fill="#4D5553" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="997.0" y="691.0">C1</text>
+  <rect fill="#FFFFFF" height="60.0" rx="0" ry="0" stroke="#767F7A" stroke-dasharray="5,4" stroke-width="2" width="115.99999999999999" x="939.0" y="1125.0"/>
+  <text dominant-baseline="middle" fill="#4D5553" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="997.0" y="1155.0">C3</text>
+  <rect fill="#F5F6F5" height="222.00000000000003" rx="0" ry="0" stroke="#323738" stroke-width="3" width="430.0" x="1805.0" y="587.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="2020.0" y="698.0">MESA ARMADO CASCO 1</text>
+  <rect fill="#F5F6F5" height="222.00000000000003" rx="0" ry="0" stroke="#323738" stroke-width="3" width="459.99999999999994" x="2375.0" y="587.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="2605.0" y="681.8">MESA ARMADO CASCO 2</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="2605.0" y="714.2">— AUXILIAR</text>
+  <rect fill="#FBFBFB" height="162.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="218.00000000000003" x="1219.0" y="583.0"/>
+  <circle cx="1328.0" cy="652.6600000000001" fill="none" r="34.0" stroke="#202321" stroke-width="2"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2" x1="1253.0" x2="1409.0" y1="652.6600000000001" y2="652.6600000000001"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="1328.0" y="771.0">SIERRA CIRCULAR</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="1328.0" y="805.0">DE MESA 1</text>
+  <rect fill="#FBFBFB" height="162.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="218.00000000000003" x="1489.0" y="583.0"/>
+  <circle cx="1598.0" cy="652.6600000000001" fill="none" r="34.0" stroke="#202321" stroke-width="2"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2" x1="1523.0" x2="1679.0" y1="652.6600000000001" y2="652.6600000000001"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="1598.0" y="771.0">SIERRA CIRCULAR</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="1598.0" y="805.0">DE MESA 2</text>
+  <rect fill="#FBFBFB" height="144.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="218.00000000000003" x="1219.0" y="927.0"/>
+  <circle cx="1328.0" cy="988.9200000000001" fill="none" r="34.0" stroke="#202321" stroke-width="2"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2" x1="1253.0" x2="1409.0" y1="988.9200000000001" y2="988.9200000000001"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="24" font-weight="700" style="normal" text-anchor="middle" x="1328.0" y="1107.0">SIERRA PORTÁTIL</text>
+  <rect fill="#FAFBFA" height="220.00000000000003" rx="0" ry="0" stroke="#707B79" stroke-dasharray="11,8" stroke-width="2.5" width="1190.0" x="1627.0" y="1015.0"/>
+  <text dominant-baseline="middle" fill="#555F5D" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="400" style="normal" text-anchor="middle" x="2222.0" y="1106.0">ZONA DE SECADO DE COLA</text>
+  <text dominant-baseline="middle" fill="#555F5D" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="400" style="normal" text-anchor="middle" x="2222.0" y="1144.0">Y REPROCESO</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#68947B" stroke-width="2" width="104.0" x="1169.0" y="1305.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="1221.0" y="1333.3999999999999">E1</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#68947B" stroke-width="2" width="104.0" x="1623.0" y="1305.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="1675.0" y="1333.3999999999999">E2</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#9B5350" stroke-width="2" width="104.0" x="2373.0" y="439.0"/>
+  <text dominant-baseline="middle" fill="#9B5350" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="2425.0" y="467.4">EX1</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#707B79" stroke-width="2" width="104.0" x="2695.0" y="1321.0"/>
+  <text dominant-baseline="middle" fill="#707B79" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="2747.0" y="1349.3999999999999">C4</text>
+  <rect fill="#F5F6F5" height="220.00000000000003" rx="0" ry="0" stroke="#323738" stroke-width="3" width="514.0" x="2989.0" y="583.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" style="normal" text-anchor="middle" x="3246.0" y="693.0">MESA DE EMBLANQUE</text>
+  <rect fill="#F5F6F5" height="115.99999999999999" rx="0" ry="0" stroke="#323738" stroke-width="3" width="210.0" x="2995.0" y="859.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="3031.0" x2="3169.0" y1="899.0" y2="899.0"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2" x1="3101.0" x2="3101.0" y1="869.0" y2="949.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="24" font-weight="700" style="normal" text-anchor="middle" x="3100.0" y="1019.0">CORTADOR ESPUMA 1</text>
+  <rect fill="#F5F6F5" height="115.99999999999999" rx="0" ry="0" stroke="#323738" stroke-width="3" width="210.0" x="3263.0" y="859.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="3299.0" x2="3436.9999999999995" y1="899.0" y2="899.0"/>
+  <line opacity="1" stroke="#9B5350" stroke-width="2" x1="3369.0" x2="3369.0" y1="869.0" y2="949.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="24" font-weight="700" style="normal" text-anchor="middle" x="3368.0" y="1019.0">CORTADOR ESPUMA 2</text>
+  <rect fill="#F2F3F3" height="112.00000000000001" rx="0" ry="0" stroke="#323738" stroke-width="3" width="176.0" x="2995.0" y="1107.0"/>
+  <circle cx="3043.0" cy="1161.0" fill="#FFFFFF" r="26.0" stroke="#323738" stroke-width="2"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="3085.0" x2="3141.0" y1="1161.0" y2="1161.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="3083.0" y="1251.0">CMP1</text>
+  <text dominant-baseline="middle" fill="#707B79" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="24" font-weight="700" style="normal" text-anchor="middle" x="3385.0" y="1125.0">OPERACIONES DEL ÁREA</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="23" font-weight="400" style="normal" text-anchor="middle" x="3385.0" y="1173.0">NOSAG Y SISTEMA CLICK</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="23" font-weight="400" style="normal" text-anchor="middle" x="3385.0" y="1221.0">CORTE / PEGADO ESPUMA</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#68947B" stroke-width="2" width="104.0" x="2919.0" y="1313.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="2971.0" y="1341.3999999999999">E3</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#68947B" stroke-width="2" width="104.0" x="3439.0" y="1313.0"/>
+  <text dominant-baseline="middle" fill="#68947B" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="3491.0" y="1341.3999999999999">E4</text>
+  <rect fill="#FFFFFF" height="60.0" rx="0" ry="0" stroke="#767F7A" stroke-dasharray="5,4" stroke-width="2" width="115.99999999999999" x="3193.0000000000005" y="1269.0"/>
+  <text dominant-baseline="middle" fill="#4D5553" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="3251.0" y="1299.0">C2</text>
+  <rect fill="#F3F4F3" height="160.0" rx="0" ry="0" stroke="#323738" stroke-width="2" width="268.0" x="3639.0" y="555.0"/>
+  <rect fill="#F1F5F5" height="68.0" rx="4" ry="4" stroke="#323738" stroke-width="2" width="108.0" x="3723.0000000000005" y="583.0"/>
+  <rect fill="#707C79" height="9.0" rx="0" ry="0" stroke="#323738" stroke-width="0" width="30.0" x="3761.0" y="653.0"/>
+  <rect fill="#D8DCDB" height="14.000000000000002" rx="0" ry="0" stroke="#323738" stroke-width="0" width="170.0" x="3685.0" y="679.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="3773.0000000000005" y="743.0">ESCRITORIO 1</text>
+  <circle cx="3773.0000000000005" cy="779.0" fill="#E5E9E7" r="34.0" stroke="#323738" stroke-width="2"/>
+  <rect fill="#F3F4F3" height="160.0" rx="0" ry="0" stroke="#323738" stroke-width="2" width="268.0" x="4015.0" y="555.0"/>
+  <rect fill="#F1F5F5" height="68.0" rx="4" ry="4" stroke="#323738" stroke-width="2" width="108.0" x="4099.0" y="583.0"/>
+  <rect fill="#707C79" height="9.0" rx="0" ry="0" stroke="#323738" stroke-width="0" width="30.0" x="4137.0" y="653.0"/>
+  <rect fill="#D8DCDB" height="14.000000000000002" rx="0" ry="0" stroke="#323738" stroke-width="0" width="170.0" x="4061.0" y="679.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="4149.0" y="743.0">ESCRITORIO 2</text>
+  <circle cx="4149.0" cy="779.0" fill="#E5E9E7" r="34.0" stroke="#323738" stroke-width="2"/>
+  <rect fill="#EFF0F0" height="86.0" rx="0" ry="0" stroke="#323738" stroke-width="2" width="190.0" x="4051.0" y="879.0"/>
+  <rect fill="#FFFFFF" height="34.0" rx="0" ry="0" stroke="#323738" stroke-width="2" width="138.0" x="4077.0000000000005" y="857.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="4145.0" y="993.0">IMPRESORA</text>
+  <rect fill="#F5F6F5" height="274.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="592.0" x="453.0" y="1839.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="32" font-weight="700" style="normal" text-anchor="middle" x="749.0" y="1975.9999999999998">MESA CORTE DE TELA</text>
+  <rect fill="#F6F7F6" height="134.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="206.0" x="465.0" y="2251.0"/>
+  <circle cx="509.0" cy="2309.0" fill="#707878" r="22.0" stroke="#323738" stroke-width="1"/>
+  <rect fill="#2D3333" height="34.0" rx="0" ry="0" stroke="#323738" stroke-width="1" width="80.0" x="543.0" y="2297.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="589.0" x2="589.0" y1="2297.0" y2="2279.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="568.0" y="2425.0">MÁQ. COSTURA 1</text>
+  <rect fill="#F6F7F6" height="134.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="206.0" x="783.0" y="2251.0"/>
+  <circle cx="827.0" cy="2309.0" fill="#707878" r="22.0" stroke="#323738" stroke-width="1"/>
+  <rect fill="#2D3333" height="34.0" rx="0" ry="0" stroke="#323738" stroke-width="1" width="80.0" x="861.0" y="2297.0"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="907.0" x2="907.0" y1="2297.0" y2="2279.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="700" style="normal" text-anchor="middle" x="886.0" y="2425.0">MÁQ. COSTURA 2</text>
+  <rect fill="#F5F6F5" height="344.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="814.0" x="1211.0" y="1861.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="39" font-weight="700" style="normal" text-anchor="middle" x="1618.0" y="2033.0">MESA DE TAPIZADO</text>
+  <rect fill="#F2F3F3" height="112.00000000000001" rx="0" ry="0" stroke="#323738" stroke-width="3" width="176.0" x="1235.0" y="2423.0"/>
+  <circle cx="1283.0" cy="2477.0" fill="#FFFFFF" r="26.0" stroke="#323738" stroke-width="2"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="1325.0" x2="1381.0" y1="2477.0" y2="2477.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="1323.0" y="2567.0000000000005">CMP2</text>
+  <rect fill="#F2F3F3" height="112.00000000000001" rx="0" ry="0" stroke="#323738" stroke-width="3" width="176.0" x="1523.0" y="2423.0"/>
+  <circle cx="1571.0" cy="2477.0" fill="#FFFFFF" r="26.0" stroke="#323738" stroke-width="2"/>
+  <line opacity="1" stroke="#202321" stroke-width="2" x1="1613.0" x2="1669.0000000000002" y1="2477.0" y2="2477.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="1611.0000000000002" y="2567.0000000000005">CMP3</text>
+  <text dominant-baseline="middle" fill="#707B79" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="400" style="normal" text-anchor="middle" x="1811.0" y="2657.0">ÁREA LIBRE DE OPERACIÓN</text>
+  <rect fill="#F5F6F5" height="364.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="630.0" x="2211.0" y="1859.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="38" font-weight="700" style="normal" text-anchor="middle" x="2526.0" y="2041.0">MESA DE MONTAJE</text>
+  <rect fill="#FAFBFA" height="266.0" rx="0" ry="0" stroke="#707B79" stroke-dasharray="11,8" stroke-width="2.5" width="760.0" x="2237.0" y="2359.0"/>
+  <text dominant-baseline="middle" fill="#555F5D" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" style="normal" text-anchor="middle" x="2617.0" y="2472.9999999999995">ZONA DE INSPECCIÓN FINAL</text>
+  <text dominant-baseline="middle" fill="#555F5D" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" style="normal" text-anchor="middle" x="2617.0" y="2511.0">CONTROL DE CALIDAD</text>
+  <rect fill="#F5F6F5" height="294.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="490.00000000000006" x="3654.9999999999995" y="1829.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="3900.0" y="1958.6000000000001">PRODUCTO TERMINADO 1</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="3900.0" y="1993.4">POSICIÓN DE ALMACENAJE</text>
+  <rect fill="#F5F6F5" height="294.0" rx="0" ry="0" stroke="#323738" stroke-width="3" width="490.00000000000006" x="3654.9999999999995" y="2345.0"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="3900.0" y="2474.6">PRODUCTO TERMINADO 2</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="700" style="normal" text-anchor="middle" x="3900.0" y="2509.3999999999996">POSICIÓN DE ALMACENAJE</text>
+  <rect fill="#FFFFFF" height="60.0" rx="0" ry="0" stroke="#767F7A" stroke-dasharray="5,4" stroke-width="2" width="115.99999999999999" x="3637.0000000000005" y="1225.0"/>
+  <text dominant-baseline="middle" fill="#4D5553" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="3695.0000000000005" y="1255.0">C5</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#9B5350" stroke-width="2" width="104.0" x="4229.0" y="1231.0"/>
+  <text dominant-baseline="middle" fill="#9B5350" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="4281.0" y="1259.3999999999999">EX2</text>
+  <rect fill="#FFFFFF" height="52.0" rx="0" ry="0" stroke="#9B5350" stroke-width="2" width="104.0" x="3829.0" y="1231.0"/>
+  <text dominant-baseline="middle" fill="#9B5350" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="3881.0" y="1259.3999999999999">BOT</text>
+  <line opacity="1" stroke="#FFFFFF" stroke-width="11" x1="1175.0" x2="1353.0" y1="399.0" y2="399.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="1175.0" x2="1353.0" y1="384.6" y2="384.6"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="1175.0" x2="1353.0" y1="405.4" y2="405.4"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="1175.0" x2="1175.0" y1="378.0" y2="412.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="1353.0" x2="1353.0" y1="378.0" y2="412.0"/>
+  <circle cx="1264.0" cy="351.0" fill="#FFFFFF" r="37.0" stroke="#4798AC" stroke-width="2"/>
+  <text dominant-baseline="middle" fill="#4798AC" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="1264.0" y="351.4">V1</text>
+  <line opacity="1" stroke="#FFFFFF" stroke-width="11" x1="2205.0" x2="2385.0" y1="399.0" y2="399.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="2205.0" x2="2385.0" y1="384.6" y2="384.6"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="2205.0" x2="2385.0" y1="405.4" y2="405.4"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="2205.0" x2="2205.0" y1="378.0" y2="412.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="2385.0" x2="2385.0" y1="378.0" y2="412.0"/>
+  <circle cx="2295.0" cy="351.0" fill="#FFFFFF" r="37.0" stroke="#4798AC" stroke-width="2"/>
+  <text dominant-baseline="middle" fill="#4798AC" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="2295.0" y="351.4">V3</text>
+  <line opacity="1" stroke="#FFFFFF" stroke-width="11" x1="3215.0" x2="3391.0" y1="399.0" y2="399.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="3215.0" x2="3391.0" y1="384.6" y2="384.6"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="3.1" x1="3215.0" x2="3391.0" y1="405.4" y2="405.4"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="3215.0" x2="3215.0" y1="378.0" y2="412.0"/>
+  <line opacity="1" stroke="#4798AC" stroke-width="2" x1="3391.0" x2="3391.0" y1="378.0" y2="412.0"/>
+  <circle cx="3303.0" cy="351.0" fill="#FFFFFF" r="37.0" stroke="#4798AC" stroke-width="2"/>
+  <text dominant-baseline="middle" fill="#4798AC" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="26" font-weight="700" style="normal" text-anchor="middle" x="3303.0" y="351.4">V2</text>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="351.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="351.0" y="2771.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="1091.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="1091.0" y="2771.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="2091.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="2091.0" y="2771.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="2891.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="2891.0" y="2771.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="3551.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="3551.0" y="2771.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="4351.0" y="371.0"/>
+  <rect fill="#BB8D29" height="48.0" rx="0" ry="0" stroke="#80611A" stroke-width="2" width="48.0" x="4351.0" y="2771.0"/>
+  <line stroke="#9B5350" stroke-width="3" x1="3435.0" x2="3435.0" y1="2795" y2="2595"/>
+  <path d="M 3235.0,2795 A 200.0,200.0 0 0 1 3435.0,2595" fill="none" stroke="#9B5350" stroke-dasharray="9,7" stroke-width="2.5"/>
+  <text dominant-baseline="middle" fill="#9B5350" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="3409.0" y="2755.0">P1</text>
+  <line stroke="#9B5350" stroke-width="3" x1="4375" x2="4175" y1="2743.0" y2="2743.0"/>
+  <path d="M 4375,2543.0 A 200.0,200.0 0 0 0 4175,2743.0" fill="none" stroke="#9B5350" stroke-dasharray="9,7" stroke-width="2.5"/>
+  <text dominant-baseline="middle" fill="#9B5350" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="27" font-weight="700" style="normal" text-anchor="middle" x="4305.0" y="2719.0">P2</text>
+  <line stroke="#8D9994" stroke-width="2" x1="375" x2="4375" y1="2895" y2="2895"/>
+  <line stroke="#8D9994" stroke-width="2" x1="375" x2="4375" y1="3350" y2="3350"/>
+  <line stroke="#8D9994" stroke-width="2" x1="375" x2="375" y1="2895" y2="3350"/>
+  <line stroke="#8D9994" stroke-width="2" x1="4375" x2="4375" y1="2895" y2="3350"/>
+  <line stroke="#AEB8B3" stroke-width="2" x1="1610" x2="1610" y1="2895" y2="3350"/>
+  <line stroke="#AEB8B3" stroke-width="2" x1="3250" x2="3250" y1="2895" y2="3350"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="405" y="2936">SIMBOLOGÍA / IDENTIFICACIONES</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3004">V1, V2, V3   Ventanas</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3050">P1, P2         Salidas / puertas</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3096">EX1, EX2     Extintores    ·    BOT  Botiquín</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3142">E1–E4         Referencias técnicas propuestas</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3188">C1 Madera  ·  C2 Espuma  ·  C3 Tela</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="410" y="3234">C4 Residuos peligrosos  ·  C5 Cartón/film</text>
+  <text dominant-baseline="middle" fill="#707B79" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="23" font-weight="400" text-anchor="start" x="410" y="3302">UBICACIONES PROPUESTAS, NO CERTIFICADAS</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="1650" y="2936">RECORRIDOS DAP  |  PARÁMETROS DE PLANIFICACIÓN</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="1650" y="3004">Act. 8     Carpintería → Emblanque</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" text-anchor="end" x="3186" y="3004">7 m</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="1650" y="3053">Act. 15   Corte de tela → Costura</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" text-anchor="end" x="3186" y="3053">3 m</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="1650" y="3102">Act. 18   Costura → Tapizado</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" text-anchor="end" x="3186" y="3102">3 m</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="29" font-weight="400" text-anchor="start" x="1650" y="3151">Act. 19   Emblanque → Tapizado</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" text-anchor="end" x="3186" y="3151">2 m</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="400" text-anchor="start" x="1650" y="3200">Act. 23   Inspección → Despacho (estimado)</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="700" text-anchor="end" x="3186" y="3200">3 m</text>
+  <line stroke="#AEB8B3" stroke-width="1.5" x1="1650" x2="3187" y1="3243" y2="3243"/>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="1650" y="3292">TOTAL DE PLANIFICACIÓN</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="37" font-weight="700" text-anchor="end" x="3186" y="3292">18 m</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="33" font-weight="700" text-anchor="start" x="3290" y="2936">CONTROL DE INVENTARIO / CRITERIOS</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="31" font-weight="700" text-anchor="start" x="3290" y="3005">6 MESAS DE TRABAJO</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="400" text-anchor="start" x="3290" y="3052">2 mesas de casco independientes</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="400" text-anchor="start" x="3290" y="3096">1 sola mesa en tapizado</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="400" text-anchor="start" x="3290" y="3140">7 zonas operativas + 1 oficina</text>
+  <text dominant-baseline="middle" fill="#202321" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="400" text-anchor="start" x="3290" y="3184">2 computadores + 1 impresora</text>
+  <text dominant-baseline="middle" fill="#656E6A" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="28" font-weight="700" text-anchor="start" x="3290" y="3240">BALANZA NO REPRESENTADA</text>
+  <text dominant-baseline="middle" fill="#707B79" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="400" text-anchor="start" x="3290" y="3292">Disponibilidad pendiente de acreditar</text>
+  <text dominant-baseline="middle" fill="#545E59" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="30" font-weight="400" text-anchor="start" x="380" y="3412">Distribución propuesta. Dimensiones de equipos, pasillos y recorridos sujetas a verificación en el local.</text>
+  <text dominant-baseline="middle" fill="#7A8580" font-family="Roboto Condensed, Liberation Sans Narrow, Arial Narrow, sans-serif" font-size="25" font-weight="400" text-anchor="end" x="4370" y="3414">ESQUEMA TÉCNICO  /  PLANTA 01</text>
+</svg>

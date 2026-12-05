@@ -1,0 +1,12 @@
+;FFMETADATA1
+title=Taller KAISEN · Práctica de sustentación
+[CHAPTER]
+TIMEBASE=1/15
+START=0
+END=1685
+title=Financiamiento base
+[CHAPTER]
+TIMEBASE=1/15
+START=1685
+END=3435
+title=Liquidez adversa

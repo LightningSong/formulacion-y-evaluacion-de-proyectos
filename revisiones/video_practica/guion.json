@@ -1,0 +1,267 @@
+[
+ [
+  "own",
+  [
+   [
+    "En la línea base, los seis socios aportamos",
+    "S/ 156,798.66.",
+    "ciento cincuenta y seis mil setecientos noventa y ocho soles con sesenta y seis céntimos."
+   ],
+   [
+    "Cada uno pone",
+    "S/ 26,133.11.",
+    "veintiséis mil ciento treinta y tres soles con once céntimos."
+   ]
+  ]
+ ],
+ [
+  "mix",
+  [
+   [
+    "La alternativa mixta financia los activos tangibles con",
+    "S/ 27,251.17 de préstamo.",
+    "veintisiete mil doscientos cincuenta y un soles con diecisiete céntimos de préstamo."
+   ],
+   [
+    "El aporte propio baja a",
+    "S/ 129,547.49.",
+    "ciento veintinueve mil quinientos cuarenta y siete soles con cuarenta y nueve céntimos."
+   ],
+   [
+    "La inversión total",
+    "sigue siendo la misma."
+   ]
+  ]
+ ],
+ [
+  "rate",
+  [
+   [
+    "A treinta y seis meses, pactamos una tasa nominal anual del",
+    "18 %.",
+    "dieciocho por ciento."
+   ],
+   [
+    "Al dividirla entre doce, obtenemos",
+    "1.5 % mensual.",
+    "uno coma cinco por ciento mensual."
+   ],
+   [
+    "Al capitalizar mes a mes, equivale al",
+    "19.56 % efectivo anual.",
+    "diecinueve coma cincuenta y seis por ciento efectivo anual."
+   ]
+  ]
+ ],
+ [
+  "pay",
+  [
+   [
+    "Con el sistema francés, pagamos aproximadamente",
+    "S/ 985.20 al mes.",
+    "novecientos ochenta y cinco soles con veinte céntimos al mes."
+   ],
+   [
+    "El interés se calcula sobre",
+    "el saldo que queda por pagar."
+   ],
+   [
+    "Si se cobrara siempre sobre el capital inicial, la cuota sería",
+    "S/ 1,165.74.",
+    "mil ciento sesenta y cinco soles con setenta y cuatro céntimos."
+   ],
+   [
+    "En los tres años, el sobrecosto total sería de",
+    "S/ 6,499.82.",
+    "seis mil cuatrocientos noventa y nueve soles con ochenta y dos céntimos."
+   ]
+  ]
+ ],
+ [
+  "flow",
+  [
+   [
+    "Partimos del dinero que genera el taller,",
+    "el flujo económico."
+   ],
+   [
+    "Sumamos el financiamiento neto,",
+    "que incluye el préstamo, los pagos al banco y el ahorro tributario."
+   ],
+   [
+    "Así obtenemos",
+    "el flujo financiero de los socios."
+   ]
+  ]
+ ],
+ [
+  "hurdle",
+  [
+   [
+    "Los socios exigen como supuesto académico un rendimiento real del",
+    "12 % anual.",
+    "doce por ciento anual."
+   ],
+   [
+    "Incluso con el mayor escudo fiscal, del",
+    "29.5 %,",
+    "veintinueve coma cinco por ciento,"
+   ],
+   [
+    "el costo de la deuda después de impuestos queda en",
+    "13.79 %.",
+    "trece coma setenta y nueve por ciento."
+   ]
+  ]
+ ],
+ [
+  "van",
+  [
+   [
+    "Sin deuda, el valor actual neto es de",
+    "S/ 441,834.96.",
+    "cuatrocientos cuarenta y un mil ochocientos treinta y cuatro soles con noventa y seis céntimos."
+   ],
+   [
+    "Descontando las cuotas en sus fechas, el préstamo reduce el VAN en",
+    "S/ 1,438.10.",
+    "mil cuatrocientos treinta y ocho soles con diez céntimos."
+   ],
+   [
+    "Ambos valores siguen siendo positivos. En la línea base conviene",
+    "el aporte propio."
+   ]
+  ]
+ ],
+ [
+  "red",
+  [
+   [
+    "En el escenario adverso, las ventas caen un",
+    "20 % y suben los costos.",
+    "veinte por ciento y suben los costos."
+   ],
+   [
+    "Con solo el capital de trabajo, la línea roja cruza cero en el",
+    "mes 11.",
+    "mes once."
+   ],
+   [
+    "En el mes trece faltan",
+    "S/ 9,117.79 para cubrir los pagos.",
+    "nueve mil ciento diecisiete soles con setenta y nueve céntimos para cubrir los pagos."
+   ]
+  ]
+ ],
+ [
+  "fund",
+  [
+   [
+    "Los socios mantienen su aporte. El crédito cubre",
+    "S/ 25,363.56 de sobrecosto.",
+    "veinticinco mil trescientos sesenta y tres soles con cincuenta y seis céntimos de sobrecosto."
+   ],
+   [
+    "Agregamos un fondo de caja de",
+    "S/ 66,500.",
+    "sesenta y seis mil quinientos soles."
+   ],
+   [
+    "En total, necesitamos pedir",
+    "S/ 91,863.56.",
+    "noventa y un mil ochocientos sesenta y tres soles con cincuenta y seis céntimos."
+   ]
+  ]
+ ],
+ [
+  "term",
+  [
+   [
+    "La tasa adversa del 24 % nominal equivale a",
+    "26.82 % efectivo anual.",
+    "veintiséis coma ochenta y dos por ciento efectivo anual."
+   ],
+   [
+    "A treinta y seis meses, las primeras veinticuatro cuotas sumarían cerca del",
+    "94 % del monto prestado, incluidos los intereses.",
+    "noventa y cuatro por ciento del monto prestado, incluidos los intereses."
+   ],
+   [
+    "Por eso proyectamos un plazo total de",
+    "60 meses.",
+    "sesenta meses."
+   ]
+  ]
+ ],
+ [
+  "grace",
+  [
+   [
+    "Durante los primeros doce meses de gracia, pagamos solo intereses de",
+    "S/ 1,837.27 mensuales.",
+    "mil ochocientos treinta y siete soles con veintisiete céntimos mensuales."
+   ],
+   [
+    "Desde el mes trece, devolvemos el capital con intereses en",
+    "48 cuotas de unos S/ 2,994.92.",
+    "cuarenta y ocho cuotas de unos dos mil novecientos noventa y cuatro soles con noventa y dos céntimos."
+   ]
+  ]
+ ],
+ [
+  "gray",
+  [
+   [
+    "Con el préstamo, la línea gris muestra",
+    "el saldo disponible después de pagar."
+   ],
+   [
+    "En veintitrés de los primeros veinticuatro meses,",
+    "sale más dinero del que entra."
+   ],
+   [
+    "El fondo absorbe la diferencia. En el mes veinticuatro quedan",
+    "S/ 10,035.13.",
+    "diez mil treinta y cinco soles con trece céntimos."
+   ],
+   [
+    "Sobre el mínimo de diez mil soles, solo sobran",
+    "S/ 35.13.",
+    "treinta y cinco soles con trece céntimos."
+   ]
+  ]
+ ],
+ [
+  "risk",
+  [
+   [
+    "Por el mayor riesgo, sumamos al doce por ciento",
+    "tres puntos porcentuales."
+   ],
+   [
+    "El rendimiento mínimo exigido sube al",
+    "15 %.",
+    "quince por ciento."
+   ],
+   [
+    "Aunque alcanza la caja, el VAN de los socios es",
+    "−S/ 41,461.31.",
+    "negativo en cuarenta y un mil cuatrocientos sesenta y un soles con treinta y un céntimos."
+   ]
+  ]
+ ],
+ [
+  "green",
+  [
+   [
+    "La línea verde muestra el escenario mitigado. Proyectamos",
+    "menos desperdicio y más ventas a empresas."
+   ],
+   [
+    "Al mes veinticuatro, la caja proyectada llega a",
+    "S/ 89,892.37.",
+    "ochenta y nueve mil ochocientos noventa y dos soles con treinta y siete céntimos."
+   ]
+  ]
+ ]
+]

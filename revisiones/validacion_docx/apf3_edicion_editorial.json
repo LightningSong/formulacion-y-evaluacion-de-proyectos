@@ -1,0 +1,471 @@
+{
+  "tipo": "escenario_adverso",
+  "fecha": "2026-11-15",
+  "fuente_usuario": "C:\\Users\\OS\\Downloads\\APF3_Avance_Proyecto_Final_3_escenario_adverso.docx",
+  "respaldo": "revisiones\\respaldo\\APF3_escenario_adverso_original_usuario_20261115.docx",
+  "sha256_respaldo": "e26d34a6680e7c9372e7778d2d941b76b2dca596ba625e2e66708596f51dedde",
+  "resumen_ejecutivo": [
+    "KAISEN evalúa un taller de sofás cama en Villa El Salvador a cinco años. La línea base requiere S/ 156,798.66, incluidos S/ 65,863.85 de capital de trabajo. Proyecta 30, 40, 50, 50 y 50 ventas mensuales por año. Con COK del 12%, obtiene VAN de S/ 441,834.96, TIR de 69.44%, beneficio/costo de 1.1500 y recuperación de 1.96 años simples o 2.16 descontados.",
+    "El escenario adverso integra sobrecostos, caída de ventas y mayores tasas. La inversión sube a S/ 182,162.22 y, al COK del 15%, el VAN cae a −S/ 16,257.55. El crédito de cobertura preserva la liquidez, con rentabilidad insuficiente.",
+    "La eficiencia de proceso, la valorización de retazos y el canal corporativo elevan el VAN mitigado a S/ 154,203.66 y la TIR a 34.64%. Se propone ejecutar con el aporte propio previsto y esa reformulación, sujetos a validar demanda, mejoras técnicas, cotizaciones y financiamiento. Las cifras son proyecciones académicas y los impuestos se agrupan por año."
+  ],
+  "palabras_resumen": 156,
+  "reemplazos": [
+    {
+      "original": "1. Inversiones y reserva de capital de trabajo",
+      "revisado": "1. Inversión y capital de trabajo"
+    },
+    {
+      "original": "1.1 Línea base: inversión tangible e intangible",
+      "revisado": "1.1 Inversión tangible e intangible de la línea base"
+    },
+    {
+      "original": "1.2 Línea base: gastos preoperativos, capital de trabajo e inversión total",
+      "revisado": "1.2 Preoperativos, capital de trabajo e inversión base"
+    },
+    {
+      "original": "1.3 Escenario adverso: sobrecostos en la inversión inicial",
+      "revisado": "1.3 Sobrecostos de inversión en el escenario adverso"
+    },
+    {
+      "original": "1.4 Recálculo de la reserva de capital de trabajo para garantizar el arranque",
+      "revisado": "1.4 Reserva para el arranque bajo estrés"
+    },
+    {
+      "original": "2.1 Línea base: ingresos y egresos de operación y de inversión",
+      "revisado": "2.1 Ingresos y egresos de la línea base"
+    },
+    {
+      "original": "2.2 Línea base: costos fijos y variables, margen de contribución y equilibrio",
+      "revisado": "2.2 Costos, contribución y equilibrio de la línea base"
+    },
+    {
+      "original": "2.3 Escenario adverso: caída de ventas y alza de insumos y tarifas",
+      "revisado": "2.3 Caída de ventas y alza de costos"
+    },
+    {
+      "original": "3.1 Línea base: fuentes de financiamiento e interés simple y compuesto",
+      "revisado": "3.1 Aporte propio y alternativa de crédito"
+    },
+    {
+      "original": "3.2 Línea base: flujos económico, de financiamiento neto y financiero; tasa de descuento",
+      "revisado": "3.2 Flujos y tasa de descuento de la línea base"
+    },
+    {
+      "original": "3.3 Escenario adverso: alza de tasas, COK ajustado y déficit de caja recurrente",
+      "revisado": "3.3 Tasas, financiamiento y liquidez bajo estrés"
+    },
+    {
+      "original": "4. Evaluación económica y decisión táctica de mitigación",
+      "revisado": "4. Evaluación y medidas para recuperar la viabilidad"
+    },
+    {
+      "original": "4.1 Indicadores de evaluación de la línea base",
+      "revisado": "4.1 Indicadores de la línea base"
+    },
+    {
+      "original": "4.2 Recálculo de los indicadores en el escenario adverso",
+      "revisado": "4.2 Indicadores del escenario adverso"
+    },
+    {
+      "original": "4.3 Decisión táctica de ingeniería y gestión para recuperar la viabilidad",
+      "revisado": "4.3 Medidas técnicas y comerciales"
+    },
+    {
+      "original": "4.4 Recomendación a la Junta General de Accionistas",
+      "revisado": "4.4 Recomendación a los socios"
+    },
+    {
+      "original": "El presente avance desarrolla el análisis económico y financiero a cinco años del taller de diseño y fabricación de sofás cama multifuncionales de KAISEN S.A.C., ubicado en el Parque Industrial de Villa El Salvador. Parte de la configuración técnica, organizacional, ambiental y de costos de los avances anteriores: inversión inicial de S/ 156,798.66, capacidad nominal de 57 sofás cama al mes, precio neto de S/ 1,800.00 por unidad (S/ 2,124.00 con IGV), costo variable unitario de S/ 712.43 y costos fijos de caja de S/ 30,242.35 mensuales.",
+      "revisado": "KAISEN S.A.C. propone implementar un taller de sofás cama multifuncionales en Villa El Salvador. Se evalúan su inversión, operación, financiamiento y rentabilidad a cinco años, con una capacidad nominal de 57 unidades mensuales y un precio neto de S/ 1,800.00 por sofá."
+    },
+    {
+      "original": "El informe se organiza en cuatro capítulos: inversiones y capital de trabajo; costos e ingresos; liquidez, deuda y tasa de descuento; y evaluación económica (Universidad Tecnológica del Perú [UTP], 2026). Cada capítulo presenta primero la línea base, después mide el efecto de un escenario adverso y, por último, recalcula las cifras y propone la respuesta de gestión o de financiamiento que restituye la viabilidad (figura 1).",
+      "revisado": "Los cuatro capítulos desarrollan inversión, ingresos y egresos, flujos de caja y evaluación económica con los métodos del curso (Universidad Tecnológica del Perú [UTP], 2026)."
+    },
+    {
+      "original": "Se adopta un único escenario adverso integrado para que los efectos se acumulen de forma coherente: los choques de inversión del capítulo 1 alimentan los costos del capítulo 2, la liquidez y la deuda del capítulo 3 y los indicadores del capítulo 4. La tabla 1 resume sus supuestos. Son hipótesis académicas de estrés y no pronósticos; su función es medir la resistencia del proyecto ante eventos que la empresa no controla.",
+      "revisado": "El escenario adverso integra sobrecostos de inversión, caída de ventas, mayores costos operativos y tasas. Cada efecto se incorpora al siguiente capítulo para recalcular la caja y la rentabilidad. La tabla 1 recoge los supuestos académicos de la prueba y la figura 1 muestra su secuencia."
+    },
+    {
+      "original": "En la línea base el proyecto es altamente rentable (VAN de S/ 441,834.96 y TIR de 69.44 %). En el escenario adverso el VAN cae a −S/ 16,257.55 y la TIR (12.95 %) queda por debajo del COK ajustado de 15 %. La combinación de eficiencia de proceso, valorización de retazos dentro del Plan de Manejo Ambiental (PMA) y un reajuste comercial hacia clientes corporativos (B2B) devuelve el VAN a S/ 154,203.66. La tabla 2 resume los resultados.",
+      "revisado": "La tabla 2 compara la inversión, el financiamiento y los indicadores de la línea base, el escenario adverso y su reformulación mediante eficiencia de proceso, valorización de retazos y ventas corporativas."
+    },
+    {
+      "original": "Todas las cifras están en soles constantes de noviembre de 2026 y sin IGV, salvo el crédito fiscal de la inversión, que se recupera en el año 1. La evaluación usa flujos anuales y la liquidez del arranque se analiza con un presupuesto de caja mensual. Los parámetros de costos, personal, capacidad y mermas provienen de los avances 1 y 2.",
+      "revisado": "La evaluación utiliza soles constantes de noviembre de 2026 y valores sin IGV, salvo el crédito inicial recuperado en el año 1. Los indicadores emplean flujos anuales y la tesorería se analiza por mes. Los parámetros técnicos y de costos proceden de los avances 1 y 2."
+    },
+    {
+      "original": "La inversión fija tangible asciende a S/ 27,251.17 sin IGV. Agrupa la maquinaria de carpintería, emblanque, costura y tapizado; seis mesas y dos racks; el mobiliario y los equipos informáticos de oficina, y el acondicionamiento eléctrico y ambiental definido en el APF2. Estos bienes permanecen varios ejercicios en la planta, se deprecian y conservan un valor de rescate al cierre del horizonte (UTP, 2026).",
+      "revisado": "Los activos tangibles suman S/ 27,251.17 sin IGV. Incluyen maquinaria, seis mesas, dos racks, mobiliario, informática y acondicionamiento eléctrico y ambiental. Su depreciación y recuperación al cierre se incorporan a la evaluación (UTP, 2026)."
+    },
+    {
+      "original": "La depreciación contable lineal (8 años para maquinaria, mesas y racks; 10 para mobiliario e instalaciones; 4 para equipos informáticos; valor residual de 10 %) suma S/ 3,464.35 al año. Para el Impuesto a la Renta rige el tope del artículo 22 del Reglamento de la Ley del Impuesto a la Renta (LIR): la maquinaria se deprecia contablemente al 11.25 % de su costo, por encima del 10 % permitido, de modo que solo S/ 1,796.66 son deducibles y se adicionan S/ 224.58 anuales a la renta. La depreciación deducible es S/ 3,239.77 al año (Ministerio de Economía y Finanzas [MEF], 1994, 2004).",
+      "revisado": "Se adopta depreciación lineal con valor residual del 10% y vidas útiles de 8, 10 y 4 años según el activo. La depreciación contable suma S/ 3,464.35 anuales. En maquinaria, la tasa contable del 11.25% supera el tope tributario del 10% y genera una adición de S/ 224.58 a la renta. La depreciación deducible total es S/ 3,239.77 anuales (Ministerio de Economía y Finanzas [MEF], 1994, 2004, artículo 22)."
+    },
+    {
+      "original": "Los gastos preoperativos e intangibles suman S/ 40,655.60 y comprenden todas las erogaciones previas a la primera venta. La tabla 4 los ordena en seis categorías: estudios previos, licencias y permisos, capacitación, promoción inicial, puesta en marcha y gastos financieros; los gastos financieros iniciales no aplican porque la línea base se financia con aporte propio (UTP, 2026).",
+      "revisado": "Los intangibles y gastos preoperativos suman S/ 40,655.60. La tabla 4 identifica los desembolsos anteriores a la primera venta y adapta las categorías del curso al taller. La línea base considera S/ 0 de gastos financieros iniciales porque utiliza aporte propio (UTP, 2026)."
+    },
+    {
+      "original": "Prueba de suficiencia de la línea base. Para comprobar que el fondo alcanza en un arranque difícil, se somete a seis meses de ventas bajas (18, 22, 15, 28, 30 y 30 sofás) con cobros tardíos (solo 50 %, 50 %, 40 %, 70 %, 85 % y 90 % se cobra en el mes y el resto al mes siguiente), con y sin la cuota de S/ 985.20 de la alternativa de crédito (tabla 6).",
+      "revisado": "Se prueba el fondo durante seis meses con ventas de 18, 22, 15, 28, 30 y 30 sofás. Se cobra al contado el 50%, 50%, 40%, 70%, 85% y 90%, respectivamente, y el resto al mes siguiente. La tabla 6 compara la caja sin deuda y con una cuota mensual de S/ 985.20."
+    },
+    {
+      "original": "Sin deuda, el saldo mínimo es S/ 17,763.15 en el mes 3; con la cuota bancaria, S/ 14,607.96 en el mes 4, cuando la operación genera S/ 785.61 pero la cuota obliga a usar S/ 199.59 del fondo. En la línea base, la reserva de S/ 65,863.85 es suficiente para garantizar el arranque.",
+      "revisado": "El fondo cubre esta prueba. Sin deuda conserva un mínimo de S/ 17,763.15 en el mes 3. Con deuda, el mínimo es S/ 14,607.96 en el mes 4, cuando los S/ 785.61 de excedente operativo resultan menores que la cuota y exigen retirar S/ 199.59 del fondo."
+    },
+    {
+      "original": "El escenario adverso supone tres eventos previos a la primera venta. Primero, un alza de 20 % en los diez equipos de producción importados o de precio dolarizado (sierras, compresores, máquinas de coser, grapadoras, taladros y cortadoras de espuma), que pasan de S/ 14,380.00 a S/ 17,256.00; las mesas, racks, mobiliario, equipos informáticos e instalaciones mantienen su presupuesto. Segundo, un sobrecosto de 20 % en constitución, licencia, ITSE y SST por observaciones o requisitos adicionales. Tercero, un retraso de quince días en la licencia de funcionamiento, que prolonga la marcha blanca a 1.5 meses. Además, el lote piloto se valoriza con los precios de insumos del capítulo 2.",
+      "revisado": "Se suponen tres cambios anteriores a la primera venta. Los diez equipos de producción suben 20%, de S/ 14,380.00 a S/ 17,256.00. Los trámites, permisos y SST aumentan 20%. Un retraso de quince días prolonga la marcha blanca de uno a 1.5 meses. El lote piloto adopta los nuevos precios de insumos del capítulo 2. La tabla 7 presenta el efecto conjunto."
+    },
+    {
+      "original": "El fondo de imprevistos de la línea base (S/ 3,395.34) cubre apenas el 17.84 % del sobrecosto de tangibles y preoperativos (S/ 19,030.69); quedan S/ 15,635.35 sin respaldo. El riesgo dominante no es el precio de la maquinaria (S/ 2,876.00), sino el retraso del arranque: quince días más de costos fijos sin ventas cuestan S/ 14,941.94, el 78.5 % del sobrecosto. Por ello, el sobrecosto no debe cubrirse recortando licencias, ITSE ni SST, porque las multas y la clausura superan el ahorro, sino con imprevistos, financiamiento o aporte adicional (UTP, 2026).",
+      "revisado": "Los S/ 3,395.34 de imprevistos iniciales cubren el 17.84% del sobrecosto de tangibles y preoperativos, que alcanza S/ 19,030.69. Quedan S/ 15,635.35 por financiar. El retraso del arranque explica S/ 14,941.94, equivalentes al 78.5% del sobrecosto. La respuesta debe prever recursos adicionales y conservar las partidas de permisos y seguridad (UTP, 2026)."
+    },
+    {
+      "original": "Esta regla supone que el taller vende por encima de su punto de equilibrio, lo que no ocurre en el escenario adverso: con 24 sofás al mes en el año 1, frente a un equilibrio de 31 (capítulo 2), la operación pierde caja en casi todos los meses. Por ello, la reserva se recalcula con el método del déficit acumulado máximo, mediante un presupuesto de caja mensual que repite el patrón de cobros tardíos de la prueba anterior (50 %, 50 %, 40 %, 70 %, 85 % y 90 % en el primer semestre y 90 % desde el mes 7), incluye el pago a cuenta de 1 % y recupera en el mes 1 el IGV de la inversión (tabla 8).",
+      "revisado": "Con 24 ventas mensuales en el primer año adverso, la operación queda por debajo del equilibrio de 31 unidades. Se comprueba la reserva mediante el déficit acumulado máximo de un presupuesto mensual. El cálculo aplica el patrón de cobros del primer semestre, 90% al contado desde el mes 7, anticipos tributarios del 1% y recuperación del IGV inicial en el mes 1."
+    },
+    {
+      "original": "El capital de trabajo se agota en el mes 11 y el saldo llega a −S/ 9,117.79 en el mes 13; desde entonces la caja se recupera con lentitud porque, con 32 sofás al mes, el margen del año 2 apenas supera los costos fijos, y vuelve a ser positiva en el mes 23. La reserva necesaria para garantizar el arranque suma el capital de trabajo, el déficit máximo y un saldo mínimo de seguridad de S/ 10,000.00, equivalente a unos quince días de planilla:",
+      "revisado": "Sin financiamiento adicional, el fondo se agota en el mes 11. La caja llega a −S/ 9,117.79 en el mes 13 y vuelve a ser positiva en el mes 23. Se suma ese déficit al capital de trabajo y a una reserva mínima de S/ 10,000.00 para dimensionar el arranque."
+    },
+    {
+      "original": "Para evitar dobles conteos, cada movimiento de dinero se clasifica según su naturaleza: los de operación se repiten cada año, mientras que los de inversión ocurren al inicio, en las reposiciones o en la liquidación del proyecto (UTP, 2026). La tabla 10 resume los cuatro elementos económicos de la línea base.",
+      "revisado": "La tabla 10 distingue los ingresos y egresos de operación e inversión para identificar el origen y la fecha de cada movimiento (UTP, 2026)."
+    },
+    {
+      "original": "El costo variable unitario (CVU) de S/ 712.43 reúne los materiales directos puestos en taller (S/ 609.00: madera 150.00, espuma 120.00, tela exterior y tocuyo 240.00, y mecanismo, resortes, fijaciones, adhesivos, hilos, embalaje y herrajes 99.00), la electricidad de maquinaria (S/ 10.43), la comisión comercial (S/ 50.00), la provisión de garantía y posventa (S/ 25.00) y la incobrabilidad de 1 % del precio (S/ 18.00). Los costos fijos de caja suman S/ 30,242.35 al mes: planilla de pequeña empresa con cargas (S/ 20,362.01, 67.33 %), alquileres del taller y del showroom (S/ 6,500.00), seguro (S/ 142.00) y otros gastos fijos (S/ 3,238.34). Con la depreciación de S/ 288.70, el costo fijo contable es S/ 30,531.05 al mes.",
+      "revisado": "El costo variable de S/ 712.43 por sofá incluye S/ 609.00 de materiales, S/ 10.43 de electricidad, S/ 50.00 de comisión, S/ 25.00 de garantía y posventa y S/ 18.00 de incobrabilidad prevista. Los fijos de caja suman S/ 30,242.35 mensuales e incluyen S/ 20,362.01 de planilla y cargas, S/ 6,500.00 de alquileres, S/ 142.00 de seguro y S/ 3,238.34 de otros gastos. Con S/ 288.70 de depreciación, el fijo contable es S/ 30,531.05."
+    },
+    {
+      "original": "El escenario adverso combina una «doble pinza» sobre el margen (UTP, 2026): las ventas caen 20 % frente a la línea base (24, 32 y 40 sofás al mes) por competencia de bajo costo y menor captación; los materiales directos suben 15 % por tipo de cambio y fletes de espuma, tela, mecanismos y herrajes; y la electricidad sube 10 %. El precio se mantiene en S/ 1,800.00 porque la presión competitiva impide trasladar el alza al cliente.",
+      "revisado": "El escenario adverso reduce las ventas 20%, a 24, 32 y 40 sofás mensuales, y eleva 15% los materiales y 10% la electricidad. El precio se mantiene en S/ 1,800.00 por la presión competitiva. La tabla 12 muestra la nueva estructura de costos."
+    },
+    {
+      "original": "Destrucción del margen de contribución. El margen unitario cae de S/ 1,087.57 a S/ 995.18 (−92.39; −8.50 %) y la razón de contribución, de 60.42 % a 55.29 %. Como el volumen también cae, la pérdida de margen total es mucho mayor: asciende a S/ 769,364.64 en cinco años. Al separar ambos efectos, el volumen explica el 74.6 % y el costo unitario el 25.4 % (tabla 13).",
+      "revisado": "La contribución por sofá cae de S/ 1,087.57 a S/ 995.18, una reducción del 8.50%. La menor venta amplía la pérdida total de margen a S/ 769,364.64 durante cinco años. El volumen explica el 74.6% de esa caída y el costo unitario el 25.4% restante (tabla 13)."
+    },
+    {
+      "original": "En el año 1 el taller opera por debajo de su equilibrio (margen de seguridad de −28.19 %) y desde el año 3 su margen de seguridad se reduce casi a la mitad (23.08 % frente a 43.85 %). Si además debe pagar la cuota del préstamo de cobertura (capítulo 3), el equilibrio de caja sube a 34 sofás al mes. La tabla 15 muestra el estado de resultados resultante, con la compensación de la pérdida del año 1 en los años 2 y 3.",
+      "revisado": "Las 24 ventas mensuales del primer año quedan por debajo del equilibrio adverso y generan un margen de seguridad de −28.19%. Desde el año 3, ese margen llega a 23.08%, frente al 43.85% base. Con la cuota de cobertura, se requieren 34 ventas al mes para cubrir operación y deuda. La tabla 15 incorpora también la compensación de pérdidas."
+    },
+    {
+      "original": "Conviene distinguir el interés simple, calculado siempre sobre el capital inicial (I = P × r × n), con el interés compuesto, que capitaliza sobre el saldo pendiente. En un crédito de cuota fija calculado con interés simple sobre el capital original, el deudor paga intereses por montos que ya amortizó; por eso, a igual tasa nominal, resulta más caro que la cuota francesa (UTP, 2026). La tabla 17 lo cuantifica para el crédito alternativo, con la TNA base y con la tasa estresada del escenario adverso.",
+      "revisado": "El interés simple del ejemplo se calcula sobre todo el capital original. La cuota francesa paga intereses sobre el saldo pendiente. La tabla 17 compara ambas modalidades para el mismo capital y plazo, con TNA del 18% y del 24% (UTP, 2026)."
+    },
+    {
+      "original": "Tasa de descuento. El costo de oportunidad del capital (COK) se fija en 12 % real anual como supuesto académico en soles constantes, con inflación nula para comparar el préstamo con el aporte propio. Todo flujo futuro se trae al presente con VP = Ft ÷ (1 + COK)t. En la alternativa mixta, el costo promedio ponderado del capital (WACC) referencial oscila entre 12.31 % y 13.31 % según el escudo fiscal; incluso después del escudo de 29.5 %, la deuda (19.56 % × 0.705 = 13.79 %) es más cara que el COK.",
+      "revisado": "El COK representa el rendimiento mínimo exigido a la inversión. Se adopta 12% real anual como tasa académica de referencia para la línea base, con flujos en soles constantes e inflación del 0% para comparar las tasas. Se aplica VP = Ft ÷ (1 + COK)ᵗ. En la alternativa mixta, el WACC referencial es 12.31%–13.31% y la deuda después del mayor escudo cuesta 13.79%. Estas tasas requieren contraste con referencias de riesgo comparable antes de ejecutar."
+    },
+    {
+      "original": "En el resumen anual, el FCF arroja un VAN de S/ 441,926.66, aparentemente S/ 91.70 mayor que el económico. La diferencia es un efecto de periodicidad: el banco cobra cada mes. Al descontar las 36 cuotas en sus fechas mensuales con la tasa equivalente (1.12)m/12 y conservar los escudos de los años 2 y 3, el aporte neto del préstamo al VAN es negativo:",
+      "revisado": "El resumen anual arroja un VAN financiero de S/ 441,926.66, superior en S/ 91.70 al económico. Al descontar las 36 cuotas en sus fechas mensuales con el factor (1.12)ᵐᐟ¹² y conservar los escudos anuales, el préstamo reduce el valor del aporte propio."
+    },
+    {
+      "original": "COK ajustado. El mayor riesgo del negocio —demanda más volátil, margen de seguridad menor y dependencia de deuda— eleva el COK de 12 % a 15 % (+3 puntos de prima por riesgo). Con la estructura de financiamiento adversa (63.06 % de capital propio y 36.94 % de deuda al 26.82 %), el WACC referencial sube a 16.44 % con escudo de 29.5 % y a 19.37 % sin escudo efectivo, que es el caso del modelo porque el pago a cuenta mínimo absorbe el ahorro tributario.",
+      "revisado": "Para el escenario adverso se adopta un COK del 15%, igual al 12% de referencia más una prima académica de tres puntos porcentuales por mayor incertidumbre de demanda, costos y deuda. Las dos tasas permiten comprobar la decisión bajo distintas exigencias de rentabilidad. La sensibilidad se presenta en la tabla 25. Con 63.06% de patrimonio y 36.94% de deuda al 26.82%, el WACC referencial es 16.44% con escudo del 29.5% y 19.37% sin escudo efectivo, supuesto anual aplicado en la proyección."
+    },
+    {
+      "original": "Préstamo de cobertura. Con el aporte de los socios limitado a S/ 156,798.66, el sobrecosto y la reserva adicional del capítulo 1 se financian con un crédito a la tasa estresada. Su estructura debe respetar la generación de caja: una cuota francesa de 36 meses desde el mes 1 no es sostenible, porque en el año 1 la operación pierde caja y en el año 2 apenas cubre sus costos fijos; las 24 cuotas de esos dos años equivaldrían al 94 % del principal, de modo que el préstamo tendría que financiar su propio servicio. Por ello se propone un plazo de 60 meses con 12 meses de gracia (solo intereses) y 48 cuotas francesas. El monto se dimensiona para que el saldo de caja no baje de S/ 10,000.00 en ningún mes:",
+      "revisado": "El aporte propio se limita a S/ 156,798.66. Para cubrir el sobrecosto y la liquidez se plantea un crédito a 60 meses, con 12 meses de gracia pagando intereses y 48 cuotas francesas. Se dimensiona para mantener al menos S/ 10,000.00 de caja. La alternativa de 36 meses exigiría pagar el 94% del principal durante los dos primeros años, cuando la operación tiene menor capacidad de pago."
+    },
+    {
+      "original": "Déficit de caja recurrente. La tabla 21 y la figura 2 muestran la tesorería con el préstamo de cobertura. El déficit es recurrente: once de los doce meses del año 1 cierran con flujo operativo negativo (solo el mes 4 es positivo, por la cobranza rezagada del mes 3) y, durante el año 2, la cuota de S/ 2,994.92 supera al margen operativo del mes (S/ 967.20 con cobros normalizados); en total, 23 de los primeros 24 meses cierran con flujo neto negativo. El valle de tesorería ocurre en el mes 24 con S/ 10,035.13; desde el año 3, con 40 sofás al mes, la caja se recupera.",
+      "revisado": "Con el préstamo, 23 de los primeros 24 meses presentan flujo neto negativo. En el primer año la operación pierde caja, salvo el mes 4 por los cobros rezagados. En el segundo año, la cuota de S/ 2,994.92 supera el excedente operativo mensual de S/ 967.20. El mínimo de caja es S/ 10,035.13 en el mes 24. Con 40 ventas mensuales desde el año 3, el saldo se recupera (tabla 21 y figura 2)."
+    },
+    {
+      "original": "La cobertura resuelve la liquidez, pero no la rentabilidad: con un costo de deuda de 26.82 % frente a un COK de 15 %, el VAN financiero de los socios cae a −S/ 41,461.31 (TIR de 8.40 %). La deuda evita la cesación de pagos, pero confirma que el escenario adverso exige medidas operativas y comerciales.",
+      "revisado": "El financiamiento mantiene la caja sobre el mínimo previsto. La rentabilidad de los socios sigue siendo insuficiente, con VAN de −S/ 41,461.31 y TIR de 8.40% frente al COK del 15%. Se requieren las medidas operativas y comerciales del capítulo 4."
+    },
+    {
+      "original": "La línea base crea S/ 441,834.96 sobre el COK, rinde 69.44 % y recupera la inversión en 1.96 años nominales y 2.16 descontados. La relación C/B de 1.1500 indica que cada sol de costo actualizado genera S/ 1.15 de beneficio actualizado.",
+      "revisado": "VAN. La línea base genera S/ 441,834.96 después de cubrir la inversión y el rendimiento exigido del 12%. El resultado respalda ejecutarla bajo sus supuestos."
+    },
+    {
+      "original": "Con el COK de la línea base, el escenario adverso apenas crea valor (S/ 8,084.65; C/B de 1.0030) y recupera la inversión descontada en el último año (4.93 años). Con el COK ajustado de 15 % el VAN es −S/ 16,257.55, la TIR de 12.95 % queda por debajo de la tasa exigida, la relación C/B baja a 0.9936 y la inversión no se recupera en valor presente dentro de los cinco años. Para los socios, que además pagan una deuda al 26.82 %, el VAN financiero es −S/ 41,461.31.",
+      "revisado": "VAN. El escenario adverso obtiene S/ 8,084.65 al COK del 12% y −S/ 16,257.55 al 15%. La exigencia de mayor rendimiento lleva a reformular el proyecto."
+    },
+    {
+      "original": "La caída de ventas destruye S/ 284,595.05 (62.1 % de la pérdida total), el alza de insumos y tarifas S/ 130,102.85 (28.4 %), el mayor COK S/ 24,342.20 (5.3 %) y el sobrecosto de inversión S/ 19,052.41 (4.2 %). La respuesta, por tanto, debe ser sobre todo comercial y, en segundo lugar, de costos.",
+      "revisado": "La menor venta explica el 62.1% de la pérdida de valor, seguida de insumos y tarifas con 28.4%, el mayor COK con 5.3% y el sobrecosto inicial con 4.2%. Por ello, las medidas se concentran en recuperar ventas y reducir costos."
+    },
+    {
+      "original": "Cuando el VAN esperado es positivo y el VAN adverso es negativo, el proyecto no se descarta ni se ejecuta sin cambios: se reformula con medidas técnicas y comerciales previas al desembolso.",
+      "revisado": "Los resultados sustentan reformular el proyecto antes de desembolsar. Las medidas siguientes buscan recuperar la viabilidad bajo los costos y riesgos del escenario adverso."
+    },
+    {
+      "original": "Se proponen tres medidas que atacan las dos fuentes de la pérdida: el costo unitario (medidas 1 y 2) y el volumen (medida 3). Sus parámetros son metas de planificación que se validarán en el lote piloto y con los primeros clientes.",
+      "revisado": "Se proponen mejoras de proceso, valorización de retazos y un canal corporativo. Sus metas requieren validación en el lote piloto, convenios y compromisos comerciales."
+    },
+    {
+      "original": "La eficiencia de proceso, por sí sola, devuelve el VAN a terreno positivo (S/ 14,502.10; TIR de 16.84 %), pero con un margen estrecho. La valorización de retazos añade S/ 11,236.97. El reajuste B2B es la palanca decisiva (+S/ 128,464.59): con las tres medidas, el VAN llega a S/ 154,203.66, la TIR a 34.64 %, la relación C/B a 1.0581 y la inversión se recupera en 2.87 años nominales y 3.56 descontados. Los adelantos B2B y el mayor margen eliminan la necesidad del fondo de liquidez: el préstamo se limita al sobrecosto de inversión (S/ 25,290.87) y la caja nunca baja de S/ 29,114.89.",
+      "revisado": "VAN. Las mejoras de proceso, la valorización de retazos y el canal B2B elevan el VAN económico a S/ 154,203.66. El resultado respalda la reformulación propuesta."
+    },
+    {
+      "original": "Aun mitigado, el VAN es 65 % menor que el de la línea base: la mitigación no restituye el plan original, sino la viabilidad del proyecto frente al escenario adverso.",
+      "revisado": "El escenario mitigado recupera la viabilidad al COK del 15%, con un VAN todavía 65% menor que el de la línea base."
+    },
+    {
+      "original": "1.Inversión y reserva de capital de trabajo. La inversión base de S/ 156,798.66 y su capital de trabajo de S/ 65,863.85 superan la prueba de arranque de seis meses (saldo mínimo de S/ 17,763.15). En el escenario adverso la inversión sube a S/ 182,162.22 (+16.18 %); los imprevistos de 5 % cubren solo el 17.84 % del sobrecosto, cuyo componente principal es el retraso del arranque, y la reserva necesaria para garantizar el arranque aumenta de S/ 65,863.85 a S/ 89,661.35.",
+      "revisado": "1. La inversión base de S/ 156,798.66 incluye S/ 65,863.85 de capital de trabajo y supera la prueba inicial con S/ 17,763.15 de caja mínima sin deuda. En el adverso, la inversión llega a S/ 182,162.22 y la reserva operativa a S/ 89,661.35. Esto exige presupuestar el arranque y su cobertura antes de comprometer recursos, con cotizaciones y trámites del predio verificados."
+    },
+    {
+      "original": "2.Estructura de costos e ingresos. El alza de insumos y tarifas reduce el margen unitario de S/ 1,087.57 a S/ 995.18 (−8.50 %) y, combinada con la caída de ventas, destruye S/ 769,364.64 de margen total en cinco años (74.6 % por volumen y 25.4 % por costo). El equilibrio contable sube de 29 a 31 sofás al mes (34 con el servicio de la deuda) y el año 1 opera por debajo de él.",
+      "revisado": "2. El escenario adverso reduce la contribución a S/ 995.18 por sofá y pierde S/ 769,364.64 de margen total por menores ventas y mayores costos. El equilibrio contable sube de 29 a 31 unidades, o 34 para cubrir operación y deuda. La consecuencia es priorizar captación y eficiencia, sujetas a validar demanda, consumos y precios de insumos."
+    },
+    {
+      "original": "3.Liquidez, deuda y tasa de descuento. El escenario adverso genera déficits de caja en 23 de los primeros 24 meses. Un préstamo de cobertura de S/ 91,863.56 a TNA de 24 %, con 12 meses de gracia, mantiene la caja sobre S/ 10,000.00, pero su costo (TEA de 26.82 % frente a un COK ajustado de 15 %) lleva el VAN financiero de los socios a −S/ 41,461.31.",
+      "revisado": "3. El crédito de S/ 91,863.56 mantiene más de S/ 10,000.00 de caja, aunque deja VAN financiero de −S/ 41,461.31 al COK adverso del 15%. Su C/B financiero de 0.9841 confirma una rentabilidad insuficiente. Por ello, la cobertura debe acompañarse de mejoras operativas y comerciales. Las tasas del 12% y 15% son supuestos académicos y la deuda requiere una oferta bancaria verificable."
+    },
+    {
+      "original": "4.Evaluación económica. La línea base es viable (VAN de S/ 441,834.96, TIR de 69.44 %, C/B de 1.1500, PRI de 1.96 y 2.16 años). En el escenario adverso el VAN cae a −S/ 16,257.55, la TIR a 12.95 % y la relación C/B a 0.9936, sin recuperación descontada en cinco años; la caída de ventas explica el 62.1 % de la pérdida de valor.",
+      "revisado": "4. La línea base obtiene VAN de S/ 441,834.96, TIR de 69.44%, C/B de 1.1500 y recuperación de 1.96 años simples o 2.16 descontados. El adverso, al COK del 15%, obtiene VAN de −S/ 16,257.55, TIR de 12.95%, C/B de 0.9936 y recuperación descontada fuera del horizonte. Los cuatro indicadores sustentan reformular el escenario adverso y contrastar las hipótesis de ventas y costos antes de ejecutarlo."
+    },
+    {
+      "original": "5.Decisión táctica. La eficiencia de proceso, la valorización de retazos del PMA y el reajuste B2B devuelven el VAN a S/ 154,203.66, con TIR de 34.64 %, C/B de 1.0581 y PRI descontado de 3.56 años, y reducen el préstamo de cobertura a S/ 25,290.87. La recomendación es ejecutar el proyecto con aporte propio y con esa reformulación como condición previa.",
+      "revisado": "5. La reformulación lleva el VAN a S/ 154,203.66, la TIR a 34.64%, el C/B a 1.0581 y la recuperación descontada a 3.56 años. El préstamo baja a S/ 25,290.87. Se recomienda el aporte propio previsto y la reformulación preventiva de §4.4, condicionados a validar las plantillas de corte, los ahorros de posventa, el convenio de valorización y la captación B2B."
+    },
+    {
+      "original": "6.Limitaciones. Los choques y las metas de mitigación son hipótesis de planificación: la demanda corporativa, la reducción de mermas y el precio de los retazos deben validarse con cartas de intención, el lote piloto y cotizaciones. El impuesto se modela de forma anual, sin devolución del saldo a favor, y las proformas de inversión siguen pendientes.",
+      "revisado": "6. Los resultados proceden de hipótesis académicas y de un cálculo tributario agrupado por año. Las cartas de intención, el piloto, las proformas, las condiciones bancarias y la compatibilidad del predio son las evidencias pendientes para contrastarlos. El efecto mensual de compensaciones y saldos a favor requiere cuantificación posterior."
+    },
+    {
+      "original": "•Relación beneficio/costo: C/B = VP(ventas, IGV recuperado y liquidación) ÷ VP(inversión, costos variables y fijos, impuestos y reposición). Se acepta si C/B > 1.",
+      "revisado": "• La relación beneficio/costo divide el valor presente de los cobros entre el de los desembolsos. En la evaluación económica se incluyen ventas, recuperaciones, inversión, operación e impuestos. En la financiera se utilizan el aporte de los socios, los pagos de deuda y los impuestos después del escudo efectivo. Se acepta si C/B > 1. Las tres relaciones financieras completadas se calculan en el anexo D con la misma periodicidad anual de sus tablas."
+    }
+  ],
+  "anexos_tecnicos": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "nota": "Los anexos B y C de esta fuente son técnicos y respaldan los escenarios nuevos.",
+  "paginas": 25,
+  "sha256_word": "6cc0940b6603677198f9fca655d5e6ec79b207df239962d806c311805f00798e",
+  "sha256_markdown_interno": "c1428dd2acfaedcc2c5aecc0f26bf8d76a800d8ea19cfefe6f78dd27eaf0aa9d",
+  "cambios_celdas": [
+    {
+      "tabla": 23,
+      "fila": 2,
+      "columna": 3,
+      "anterior": "—",
+      "nuevo": "1.1500"
+    },
+    {
+      "tabla": 23,
+      "fila": 3,
+      "columna": 3,
+      "anterior": "—",
+      "nuevo": "1.1493"
+    },
+    {
+      "tabla": 25,
+      "fila": 4,
+      "columna": 3,
+      "anterior": "—",
+      "nuevo": "0.9841"
+    }
+  ],
+  "adiciones": [
+    "TIR. El 69.44% supera el COK del 12% y muestra un rendimiento superior al mínimo académico adoptado.",
+    "Beneficio/costo. La razón de 1.1500 equivale a S/ 1.15 de beneficios actualizados por cada sol de costo. Los beneficios cubren los desembolsos del proyecto.",
+    "Recuperación. La inversión retorna en 1.96 años simples o 2.16 descontados, dentro del horizonte de cinco años. La decisión depende de alcanzar las ventas y costos proyectados.",
+    "TIR. El 12.95% supera la referencia del 12%, pero queda por debajo del 15% exigido bajo estrés.",
+    "Beneficio/costo. Al 15%, la razón económica de 0.9936 y la financiera de 0.9841 quedan por debajo de uno. Los cobros actualizados resultan insuficientes para cubrir los desembolsos respectivos.",
+    "Recuperación. El PRI simple estimado es 4.20 años y el descontado queda fuera del horizonte al 15%. El crédito mantiene la liquidez, mientras el VAN de los socios permanece en −S/ 41,461.31.",
+    "TIR. El 34.64% supera el COK adverso del 15%. La rentabilidad estimada vuelve a cubrir la exigencia de rendimiento bajo estrés.",
+    "Beneficio/costo. La razón de 1.0581 indica que los beneficios actualizados superan los costos. El excedente depende de alcanzar los ahorros y las ventas corporativas presupuestados.",
+    "Recuperación. La inversión retorna en 2.87 años simples o 3.56 descontados. El préstamo requerido baja a S/ 25,290.87 y la caja mínima es S/ 29,114.89. La decisión exige validar las medidas con piloto, cotizaciones y compromisos comerciales.",
+    "Beneficio/costo financiero de los socios",
+    "Se aplica C/B financiero = VP(cobros) ÷ VP(desembolsos), según la sesión 28 (UTP, 2026). Los cobros reúnen ventas y recuperaciones. Los desembolsos comprenden aporte inicial, operación, impuestos después del escudo, reposiciones y cuotas. Se usan la tasa y las fechas anuales del VAN financiero.",
+    "Aporte inicial base = inversión S/ 156,798.66 − préstamo S/ 27,251.17 = S/ 129,547.49. Aporte adverso = inversión S/ 182,162.22 + fondo S/ 66,500.00 − crédito S/ 91,863.56 = S/ 156,798.66. El fondo se libera en el año 1 conforme a la tabla 22.",
+    "Base mixta TNA 18% al COK del 12%. VP de cobros = S/ 3,387,212.62. VP de desembolsos = S/ 2,945,285.96. C/B financiero = 1.1500. VP(cobros) − VP(desembolsos) = S/ 441,926.66 (VAN).",
+    "Base mixta TNA 24% al COK del 12%. VP de cobros = S/ 3,387,212.62. VP de desembolsos = S/ 2,947,238.43. C/B financiero = 1.1493. VP(cobros) − VP(desembolsos) = S/ 439,974.19 (VAN).",
+    "Para la TNA del 24%, las cuotas anuales son S/ 12,829.68, 12,829.68, 12,829.70, 0.00, 0.00 en los años 1 a 5. El impuesto en caja después de deducir intereses es S/ 6,480.00, 24,221.67, 67,949.41, 68,398.74, 68,398.74, respectivamente. Se mantiene el criterio anual de anticipos y saldos a favor del modelo.",
+    "Adverso financiero al COK del 15%. VP de cobros = S/ 2,572,092.44. VP de desembolsos = S/ 2,613,553.75. C/B financiero = 0.9841. VP(cobros) − VP(desembolsos) = S/ -41,461.31 (VAN).",
+    "Las razones se redondean a cuatro decimales. En TNA del 24%, el VAN reconstruido es S/ 439,974.19 frente a S/ 439,974.20 publicado. La diferencia de S/ 0.01 procede de redondeos. El ajuste por fechas mensuales se explica en §3.2."
+  ],
+  "ajuste_indicadores": {
+    "respaldo": "revisiones\\respaldo\\APF3_pre_ajuste_indicadores_20261115.docx",
+    "sha256_respaldo": "4e5a157c8affc079aa1903af0bb6f99a1dbee4d12724c8400d2de19e6a5b42db",
+    "reemplazos": [
+      {
+        "original": "Se adopta un COK real anual del 12% como supuesto académico y se proyecta en soles constantes, con inflación del 0% para comparar las tasas. Los flujos se descuentan mediante VP = Ft ÷ (1 + COK)ᵗ. En la alternativa mixta, el WACC referencial varía entre 12.31% y 13.31%. El costo de deuda después del mayor escudo es 13.79%, superior al COK. La comparación se completa con las fechas de pago.",
+        "revisado": "El COK representa el rendimiento mínimo exigido a la inversión. Se adopta 12% real anual como tasa académica de referencia para la línea base, con flujos en soles constantes e inflación del 0% para comparar las tasas. Se aplica VP = Ft ÷ (1 + COK)ᵗ. En la alternativa mixta, el WACC referencial es 12.31%–13.31% y la deuda después del mayor escudo cuesta 13.79%. Estas tasas requieren contraste con referencias de riesgo comparable antes de ejecutar."
+      },
+      {
+        "original": "El COK adverso se fija en 15%, con una prima académica de tres puntos por mayor incertidumbre. La estructura considera 63.06% de patrimonio y 36.94% de deuda al 26.82%. Su WACC referencial es 16.44% con escudo del 29.5% y 19.37% sin escudo efectivo. Este último corresponde al supuesto anual aplicado en la proyección.",
+        "revisado": "Para el escenario adverso se adopta un COK del 15%, igual al 12% de referencia más una prima académica de tres puntos porcentuales por mayor incertidumbre de demanda, costos y deuda. Las dos tasas permiten comprobar la decisión bajo distintas exigencias de rentabilidad. La sensibilidad se presenta en la tabla 25. Con 63.06% de patrimonio y 36.94% de deuda al 26.82%, el WACC referencial es 16.44% con escudo del 29.5% y 19.37% sin escudo efectivo, supuesto anual aplicado en la proyección."
+      },
+      {
+        "original": "•Relación beneficio/costo: C/B = VP(ventas, IGV recuperado y liquidación) ÷ VP(inversión, costos variables y fijos, impuestos y reposición). Se acepta si C/B > 1.",
+        "revisado": "• La relación beneficio/costo divide el valor presente de los cobros entre el de los desembolsos. En la evaluación económica se incluyen ventas, recuperaciones, inversión, operación e impuestos. En la financiera se utilizan el aporte de los socios, los pagos de deuda y los impuestos después del escudo efectivo. Se acepta si C/B > 1. Las tres relaciones financieras completadas se calculan en el anexo D con la misma periodicidad anual de sus tablas."
+      },
+      {
+        "original": "La línea base crea S/ 441,834.96 de valor al COK del 12%. Su TIR es 69.44% y la recuperación toma 1.96 años simples o 2.16 descontados. La relación beneficio/costo de 1.1500 equivale a S/ 1.15 de beneficios actualizados por cada sol de costo.",
+        "revisado": "VAN. La línea base genera S/ 441,834.96 después de cubrir la inversión y el rendimiento exigido del 12%. El resultado respalda ejecutarla bajo sus supuestos."
+      },
+      {
+        "original": "Al COK del 12%, el escenario adverso obtiene un VAN de S/ 8,084.65 y recupera en 4.93 años descontados. Al exigir 15%, el VAN cae a −S/ 16,257.55, la TIR de 12.95% resulta insuficiente y la inversión descontada queda sin recuperar en cinco años. Con deuda, el VAN de los socios es −S/ 41,461.31.",
+        "revisado": "VAN. El escenario adverso obtiene S/ 8,084.65 al COK del 12% y −S/ 16,257.55 al 15%. La exigencia de mayor rendimiento lleva a reformular el proyecto."
+      },
+      {
+        "original": "La eficiencia de proceso lleva el VAN a S/ 14,502.10. La valorización de retazos añade S/ 11,236.97 y el canal B2B aporta S/ 128,464.59 adicionales. El escenario mitigado alcanza un VAN de S/ 154,203.66, TIR de 34.64% y beneficio/costo de 1.0581. Recupera en 2.87 años simples y 3.56 descontados. El préstamo baja a S/ 25,290.87 y la caja conserva un mínimo de S/ 29,114.89.",
+        "revisado": "VAN. Las mejoras de proceso, la valorización de retazos y el canal B2B elevan el VAN económico a S/ 154,203.66. El resultado respalda la reformulación propuesta."
+      },
+      {
+        "original": "1. La inversión base es S/ 156,798.66 e incluye S/ 65,863.85 de capital de trabajo. En la prueba inicial, el saldo mínimo sin deuda es S/ 17,763.15. El escenario adverso eleva la inversión a S/ 182,162.22 y la reserva operativa para el arranque a S/ 89,661.35.",
+        "revisado": "1. La inversión base de S/ 156,798.66 incluye S/ 65,863.85 de capital de trabajo y supera la prueba inicial con S/ 17,763.15 de caja mínima sin deuda. En el adverso, la inversión llega a S/ 182,162.22 y la reserva operativa a S/ 89,661.35. Esto exige presupuestar el arranque y su cobertura antes de comprometer recursos, con cotizaciones y trámites del predio verificados."
+      },
+      {
+        "original": "2. Con mayores costos y menores ventas, la contribución unitaria cae a S/ 995.18 y se pierden S/ 769,364.64 de margen total. El equilibrio contable aumenta de 29 a 31 sofás mensuales. Para cubrir operación y deuda se requieren 34.",
+        "revisado": "2. El escenario adverso reduce la contribución a S/ 995.18 por sofá y pierde S/ 769,364.64 de margen total por menores ventas y mayores costos. El equilibrio contable sube de 29 a 31 unidades, o 34 para cubrir operación y deuda. La consecuencia es priorizar captación y eficiencia, sujetas a validar demanda, consumos y precios de insumos."
+      },
+      {
+        "original": "3. El crédito de cobertura de S/ 91,863.56 mantiene la caja por encima de S/ 10,000.00 durante la proyección. Su TEA del 26.82% exige un costo financiero elevado y el VAN de los socios queda en −S/ 41,461.31. La cobertura necesita acompañarse de mejoras operativas y comerciales.",
+        "revisado": "3. El crédito de S/ 91,863.56 mantiene más de S/ 10,000.00 de caja, aunque deja VAN financiero de −S/ 41,461.31 al COK adverso del 15%. Su C/B financiero de 0.9841 confirma una rentabilidad insuficiente. Por ello, la cobertura debe acompañarse de mejoras operativas y comerciales. Las tasas del 12% y 15% son supuestos académicos y la deuda requiere una oferta bancaria verificable."
+      },
+      {
+        "original": "4. La línea base obtiene VAN de S/ 441,834.96, TIR de 69.44% y beneficio/costo de 1.1500. En el escenario adverso, al COK del 15%, el VAN es −S/ 16,257.55 y la TIR es 12.95%. La caída de ventas explica el 62.1% de la pérdida de valor.",
+        "revisado": "4. La línea base obtiene VAN de S/ 441,834.96, TIR de 69.44%, C/B de 1.1500 y recuperación de 1.96 años simples o 2.16 descontados. El adverso, al COK del 15%, obtiene VAN de −S/ 16,257.55, TIR de 12.95%, C/B de 0.9936 y recuperación descontada fuera del horizonte. Los cuatro indicadores sustentan reformular el escenario adverso y contrastar las hipótesis de ventas y costos antes de ejecutarlo."
+      },
+      {
+        "original": "5. Las tres medidas propuestas llevan el VAN a S/ 154,203.66 y la TIR a 34.64%. La recuperación descontada toma 3.56 años y el préstamo requerido baja a S/ 25,290.87. Se recomienda ejecutar con el aporte propio previsto y la reformulación preventiva indicada en §4.4, sujetos a su validación.",
+        "revisado": "5. La reformulación lleva el VAN a S/ 154,203.66, la TIR a 34.64%, el C/B a 1.0581 y la recuperación descontada a 3.56 años. El préstamo baja a S/ 25,290.87. Se recomienda el aporte propio previsto y la reformulación preventiva de §4.4, condicionados a validar las plantillas de corte, los ahorros de posventa, el convenio de valorización y la captación B2B."
+      },
+      {
+        "original": "6. La demanda corporativa, las mejoras de corte y posventa y la valorización de retazos son hipótesis de planificación. Requieren cartas de intención, pruebas piloto, convenios y cotizaciones. Las tasas son supuestos académicos y las condiciones bancarias requieren una oferta real. El modelo agrupa los impuestos por año y mantiene pendiente de cuantificar el efecto mensual de compensaciones y saldos a favor. También siguen pendientes las proformas y la compatibilidad del predio.",
+        "revisado": "6. Los resultados proceden de hipótesis académicas y de un cálculo tributario agrupado por año. Las cartas de intención, el piloto, las proformas, las condiciones bancarias y la compatibilidad del predio son las evidencias pendientes para contrastarlos. El efecto mensual de compensaciones y saldos a favor requiere cuantificación posterior."
+      }
+    ],
+    "cambios_celdas": [
+      {
+        "tabla": 23,
+        "fila": 2,
+        "columna": 3,
+        "anterior": "—",
+        "nuevo": "1.1500"
+      },
+      {
+        "tabla": 23,
+        "fila": 3,
+        "columna": 3,
+        "anterior": "—",
+        "nuevo": "1.1493"
+      },
+      {
+        "tabla": 25,
+        "fila": 4,
+        "columna": 3,
+        "anterior": "—",
+        "nuevo": "0.9841"
+      }
+    ],
+    "diferencia_redondeo_van_tna24": "-0.01",
+    "calculos": [
+      {
+        "nombre": "Base mixta TNA 18%",
+        "tasa": "0.12",
+        "cobros": [
+          "0",
+          "654632.70",
+          "864000.00",
+          "1080000.00",
+          "1080000.00",
+          "1161138.97"
+        ],
+        "desembolsos": [
+          "129547.49",
+          "637685.4000",
+          "741386.8000",
+          "870269.6100",
+          "863264.9400",
+          "858764.9400"
+        ],
+        "impuestos": [
+          "6480.0000",
+          "24689.8000",
+          "68081.2300",
+          "68398.7400",
+          "68398.7400"
+        ],
+        "cuotas": [
+          "11822.40",
+          "11822.40",
+          "11822.18",
+          "0",
+          "0"
+        ],
+        "vp_cobros": "3387212.619462073675589040282",
+        "vp_desembolsos": "2945285.956341771425224608793",
+        "razon": "1.150045418227981736225082410",
+        "van": "441926.663120302250364431489"
+      },
+      {
+        "nombre": "Base mixta TNA 24%",
+        "tasa": "0.12",
+        "cobros": [
+          "0",
+          "654632.70",
+          "864000.00",
+          "1080000.00",
+          "1080000.00",
+          "1161138.97"
+        ],
+        "desembolsos": [
+          "129547.49",
+          "638692.6800",
+          "741925.9500",
+          "871145.3100",
+          "863264.9400",
+          "858764.9400"
+        ],
+        "impuestos": [
+          "6480.0000",
+          "24221.6700",
+          "67949.4100",
+          "68398.7400",
+          "68398.7400"
+        ],
+        "cuotas": [
+          "12829.68",
+          "12829.68",
+          "12829.70",
+          "0",
+          "0"
+        ],
+        "vp_cobros": "3387212.619462073675589040282",
+        "vp_desembolsos": "2947238.426526720404816445528",
+        "razon": "1.149283542510626380802000500",
+        "van": "439974.192935353270772594754"
+      },
+      {
+        "nombre": "Adverso financiero",
+        "tasa": "0.15",
+        "cobros": [
+          "0",
+          "592234.33",
+          "691200.00",
+          "864000.00",
+          "864000.00",
+          "950106.28"
+        ],
+        "desembolsos": [
+          "156798.66",
+          "622650.12",
+          "715532.64",
+          "794523.36",
+          "799023.36",
+          "794523.35"
+        ],
+        "vp_cobros": "2572092.444239003421663512962",
+        "vp_desembolsos": "2613553.752338988149015675517",
+        "razon": "0.9841360415629947857121629429",
+        "van": "-41461.308099984727352162555"
+      }
+    ]
+  }
+}

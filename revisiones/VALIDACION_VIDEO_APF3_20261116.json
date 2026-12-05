@@ -1,0 +1,125 @@
+{
+  "video": "C:\\Users\\OS\\Desktop\\Formulación y Evaluación de Proyectos\\entregables\\APF3_El_chisme_de_KAISEN.mp4",
+  "seconds": 670.663737,
+  "minutes": 11.177728949999999,
+  "bytes": 15588412,
+  "audio_mean_db": -19.2,
+  "audio_peak_db": -2.6,
+  "checks": [
+    {
+      "test": "video H.264 1280x720",
+      "pass": true
+    },
+    {
+      "test": "audio AAC con duración equivalente",
+      "pass": true
+    },
+    {
+      "test": "37 escenas y 37 capítulos navegables",
+      "pass": true
+    },
+    {
+      "test": "cada escena tiene narración y subtítulos",
+      "pass": true
+    },
+    {
+      "test": "todos los subtítulos están dentro de su escena",
+      "pass": true
+    },
+    {
+      "test": "subtítulos de hasta dos líneas",
+      "pass": true
+    },
+    {
+      "test": "Word fuente conservado",
+      "pass": true
+    },
+    {
+      "test": "Markdown conservado",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 156,798.66",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 65,863.85",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 40,655.60",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 27,251.17",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 441,834.96",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 69.44",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 1.1500",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 182,162.22",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 91,863.56",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 41,461.31",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 16,257.55",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 154,203.66",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 34.64",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 1.0581",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 25,290.87",
+      "pass": true
+    },
+    {
+      "test": "cifra cotejada con el Word: 0.9841",
+      "pass": true
+    },
+    {
+      "test": "decodificación completa sin errores",
+      "pass": true
+    },
+    {
+      "test": "narración audible sin saturación",
+      "pass": true
+    }
+  ],
+  "passed": 26,
+  "failed": 0,
+  "sha256": "330501b337d74cc46edde5117823238ae4570cd4b144aa77ee5aece0892212ef",
+  "revision_visual": "37 escenas revisadas en hojas de contacto y fotogramas finales representativos; se corrigió el ajuste de texto en dos tarjetas.",
+  "fuente": "C:\\Users\\OS\\Desktop\\Formulación y Evaluación de Proyectos\\entregables\\APF Word\\APF3_Avance_Proyecto_Final_3.docx",
+  "creacion": "2026-11-16",
+  "narracion": "Voz sintética española latinoamericana generada localmente con Piper Daniela. Modelo larcanio/rhasspy; datos OpenSLR 61, CC BY-SA 4.0.",
+  "fuentes_de_voz": [
+    "https://huggingface.co/rhasspy/piper-voices/blob/main/es/es_AR/daniela/high/MODEL_CARD",
+    "https://www.openslr.org/61/"
+  ]
+}

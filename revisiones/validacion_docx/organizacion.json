@@ -1,0 +1,626 @@
+{
+  "fecha": "2026-11-13",
+  "word": [
+    "APF1_Avance_Proyecto_Final_1.docx",
+    "APF2_Avance_Proyecto_Final_2.docx",
+    "APF3_Avance_Proyecto_Final_3.docx"
+  ],
+  "figuras_oficiales": [
+    "Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg",
+    "dap_kaisen.png",
+    "dop_kaisen.png",
+    "punto_equilibrio_kaisen.png"
+  ],
+  "referencias_archivadas": [
+    "DAP_anterior_referencia_diseno.png",
+    "DOP_anterior_referencia_diseno.png",
+    "PE_anterior_referencia_diseno.jpg",
+    "layout_taller_kaisen.jpg",
+    "layout_taller_kaisen_v4.png"
+  ],
+  "carpetas_anteriores_ausentes": true,
+  "enlaces_locales_comprobados": 120,
+  "enlaces_rotos": [],
+  "detalle_enlaces": [
+    {
+      "archivo": "readme.md",
+      "destino": "AGENTS.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "revisiones/PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "revisiones/VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "BIBLIA_MAESTRA_KAISEN_AUDITADA.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 5/APF1_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF1_Avance_Proyecto_Final_1.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF Word/APF1_Avance_Proyecto_Final_1.docx",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 10/APF2_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 10/Guia_Desarrollo_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF2_Avance_Proyecto_Final_2.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF Word/APF2_Avance_Proyecto_Final_2.docx",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 15/APF3_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 15/S15_S29_Preparacion_Avance_03.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF3_Avance_Proyecto_Final_3.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "entregables/APF Word/APF3_Avance_Proyecto_Final_3.docx",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "clases/semana 18/PROY_Proyecto_Final_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "readme.md",
+      "destino": "revisiones/CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "BIBLIA_MAESTRA_KAISEN_AUDITADA.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "clases/semana 5/APF1_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "clases/semana 10/APF2_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "clases/semana 15/APF3_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "clases/semana 18/PROY_Proyecto_Final_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF Word/APF1_Avance_Proyecto_Final_1.docx",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF Word/APF2_Avance_Proyecto_Final_2.docx",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF Word/APF3_Avance_Proyecto_Final_3.docx",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "readme.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/respaldo/APF3_escenario_adverso_original_usuario_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF1_Avance_Proyecto_Final_1.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF2_Avance_Proyecto_Final_2.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "entregables/APF3_Avance_Proyecto_Final_3.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/CONTROL_CORRECCIONES_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/CONTROL_CORRECCIONES_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/REVISION_CUMPLIMIENTO_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "AGENTS.md",
+      "destino": "revisiones/GUIA_SUSTENTACION_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "../BIBLIA_MAESTRA_KAISEN_AUDITADA.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "../entregables/APF1_Avance_Proyecto_Final_1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "GUIA_SUSTENTACION_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "../AGENTS.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "respaldo/APF1_Avance_Proyecto_Final_1_base_v3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "respaldo/CONTROL_CORRECCIONES_APF1_base_v3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "REVISION_CUMPLIMIENTO_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "../entregables/APF Word/APF1_Avance_Proyecto_Final_1.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF1.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/APF2_Avance_Proyecto_Final_2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../BIBLIA_MAESTRA_KAISEN_AUDITADA.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../clases/semana%2010/APF2_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../clases/semana%2010/Guia_Desarrollo_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/dop_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/dap_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/originales%20sin%20usar/layout_taller_kaisen_v4.png",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/punto_equilibrio_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/originales%20sin%20usar/PE_anterior_referencia_diseno.jpg",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/originales%20sin%20usar/PE_anterior_referencia_diseno.jpg",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/dap_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/APF Word/APF2_Avance_Proyecto_Final_2.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF2.md",
+      "destino": "../entregables/figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../entregables/APF3_Avance_Proyecto_Final_3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../clases/semana 15/APF3_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../clases/semana 15/S15_S29_Preparacion_Avance_03.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../BIBLIA_MAESTRA_KAISEN_AUDITADA.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../entregables/APF1_Avance_Proyecto_Final_1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../entregables/APF2_Avance_Proyecto_Final_2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "../entregables/APF Word/APF3_Avance_Proyecto_Final_3.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "respaldo/APF3_Avance_Proyecto_Final_3_pre_edicion_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "validacion_docx/apf3_edicion_editorial.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "respaldo/APF3_escenario_adverso_original_usuario_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "respaldo/APF3_pre_integracion_adverso_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\CONTROL_CORRECCIONES_APF3.md",
+      "destino": "respaldo/APF3_pre_ajuste_indicadores_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "validacion_docx/resultado_validacion.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "CONTROL_CORRECCIONES_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "../clases/semana 5/APF1_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "../clases/semana 10/APF2_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "../clases/semana 10/Guia_Desarrollo_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "../clases/semana 15/APF3_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "../clases/semana 15/S15_S29_Preparacion_Avance_03.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "validacion_docx/validar_docx.py",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "validacion_docx/resultado_validacion.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "respaldo/APF3_Avance_Proyecto_Final_3_pre_edicion_20261115.docx",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "validacion_docx/apf3_edicion_editorial.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "validacion_docx/apf3_edicion_editorial.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\PENDIENTES_VIGENTES.md",
+      "destino": "VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\PENDIENTES_VIGENTES.md",
+      "destino": "CONTROL_CORRECCIONES_APF2.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\PENDIENTES_VIGENTES.md",
+      "destino": "CONTROL_CORRECCIONES_APF1.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\PENDIENTES_VIGENTES.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\PENDIENTES_VIGENTES.md",
+      "destino": "CONTROL_CORRECCIONES_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "apf3_edicion_editorial.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "resultado_validacion.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "calculos.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "organizacion.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "comparacion_visual.json",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "../VALIDACION_FINAL_APF1_APF2_APF3.md",
+      "existe": true
+    },
+    {
+      "archivo": "revisiones\\validacion_docx\\LEEME.md",
+      "destino": "../PENDIENTES_VIGENTES.md",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF1_Avance_Proyecto_Final_1.md",
+      "destino": "../clases/semana%205/APF1_Indicaciones_y_Rubrica.md",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/dop_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/dap_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/punto_equilibrio_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/dop_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/dap_kaisen.png",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg",
+      "existe": true
+    },
+    {
+      "archivo": "entregables\\APF2_Avance_Proyecto_Final_2.md",
+      "destino": "figuras/punto_equilibrio_kaisen.png",
+      "existe": true
+    }
+  ]
+}

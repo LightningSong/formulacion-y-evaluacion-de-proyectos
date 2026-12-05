@@ -1,0 +1,4594 @@
+{
+  "fecha": "2026-11-15",
+  "alcance": "integridad, imágenes, navegación y recálculo del modelo declarado; edición autorizada de APF3 cotejada con respaldo y registro editorial",
+  "resumen": {
+    "PASS": 741
+  },
+  "documentos": [
+    {
+      "apf": 1,
+      "archivo": "entregables\\APF Word\\APF1_Avance_Proyecto_Final_1.docx",
+      "sha256": "aca01c3fca75c1d1e9c677185adaf2980f14b80b95c0750a0fc38134e60978d1",
+      "bytes": 67050,
+      "tablas_word": 23,
+      "celdas_cuerpo": 596,
+      "parrafos_cotejados": 98,
+      "ecuaciones": 0,
+      "figuras": 0,
+      "imagenes": [
+        {
+          "parte": "word/media/image1.png",
+          "pixeles": [
+            318,
+            114
+          ],
+          "sha256": "41da71d6d5744468461fb642b25134ae88222e8b6bd063a8d24611f99468743e"
+        }
+      ],
+      "espaciado_directo": {
+        "sin línea": 2,
+        "276": 16,
+        "400": 1,
+        "259": 121,
+        "72": 23
+      },
+      "paginas": 21,
+      "paginas_figuras": [
+        1
+      ]
+    },
+    {
+      "apf": 2,
+      "archivo": "entregables\\APF Word\\APF2_Avance_Proyecto_Final_2.docx",
+      "sha256": "c5eb87f2f59b81a1334a1fbee9da9368aa538fa20b6f571b2ede47e449dd9a87",
+      "bytes": 1751648,
+      "tablas_word": 29,
+      "celdas_cuerpo": 1369,
+      "parrafos_cotejados": 173,
+      "ecuaciones": 55,
+      "figuras": 6,
+      "imagenes": [
+        {
+          "parte": "word/media/image1.png",
+          "pixeles": [
+            318,
+            114
+          ],
+          "sha256": "41da71d6d5744468461fb642b25134ae88222e8b6bd063a8d24611f99468743e"
+        },
+        {
+          "parte": "word/media/image2.png",
+          "pixeles": [
+            1800,
+            1880
+          ],
+          "sha256": "ad258b2b60abcc5f4cd90ad5d114a4f634c5f1377d153d571a92e7d2601e813e"
+        },
+        {
+          "parte": "word/media/image3.png",
+          "pixeles": [
+            1400,
+            1750
+          ],
+          "sha256": "fcdf23e181290afec8ecf2a92b385165d01d8328f6cf09684f5327bccda81cab"
+        },
+        {
+          "parte": "word/media/image4.png",
+          "pixeles": [
+            1600,
+            1500
+          ],
+          "sha256": "24c9943b5d597e80d8e501cecf9bc77b22d50da9abe6b8016268c15d1f012d4b"
+        },
+        {
+          "parte": "word/media/image5.png",
+          "pixeles": [
+            2500,
+            1812
+          ],
+          "sha256": "55378395e2e31bb6e7d8ab85f57aa42c2b0e94693b5fb18593e8dc2ed0984ce1"
+        },
+        {
+          "parte": "word/media/image6.svg",
+          "sha256": "e0e1bf41e6494c6bbadae812ff11cdb45c1aee9fbb8e10982d78a0b5e02ad46c"
+        },
+        {
+          "parte": "word/media/image7.png",
+          "pixeles": [
+            2100,
+            1200
+          ],
+          "sha256": "ebc9411336d9b2689c343fa0bb150fd930c199e6597241e07e23684de83fa963"
+        },
+        {
+          "parte": "word/media/image8.png",
+          "pixeles": [
+            1600,
+            900
+          ],
+          "sha256": "b2464c10e46b0bbcb04fbaaa40448e1420d5b79a3ef724809da0f579e296014e"
+        }
+      ],
+      "espaciado_directo": {
+        "sin línea": 60,
+        "276": 16,
+        "400": 1,
+        "360": 173,
+        "72": 29
+      },
+      "paginas": 48,
+      "paginas_figuras": [
+        1,
+        6,
+        8,
+        11,
+        15,
+        18,
+        37
+      ]
+    },
+    {
+      "apf": 3,
+      "archivo": "C:\\Users\\OS\\Desktop\\Formulación y Evaluación de Proyectos\\entregables\\APF Word\\APF3_Avance_Proyecto_Final_3.docx",
+      "sha256": "6cc0940b6603677198f9fca655d5e6ec79b207df239962d806c311805f00798e",
+      "tablas_word": 32,
+      "figuras": 3,
+      "imagenes": {
+        "word/media/image1.png": "41da71d6d5744468461fb642b25134ae88222e8b6bd063a8d24611f99468743e",
+        "word/media/image2.png": "01eb19f17236a28fba9a04309fbbafaa9c67cd07f8a09b382a2e9c731e84e15a",
+        "word/media/image3.png": "29e75b40006222b1af89636851a62eff1b7f04f629b66a87efbe79e41ef36d1d",
+        "word/media/image4.png": "ca79076f56367dd0a4d3444d14986a90f8872c51f21edad251c4ec276c59701e"
+      },
+      "fuente": "escenario adverso aportado por el usuario",
+      "paginas": 25
+    }
+  ],
+  "pruebas": [
+    {
+      "ambito": "APF1",
+      "prueba": "Word correspondiente a la revisión vigente",
+      "estado": "PASS",
+      "detalle": "aca01c3fca75c1d1e9c677185adaf2980f14b80b95c0750a0fc38134e60978d1"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Markdown académico conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Paquete ZIP íntegro",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Todos los XML del paquete son válidos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Cantidad de tablas de Word",
+      "estado": "PASS",
+      "detalle": "23"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Filas Markdown rectangulares",
+      "estado": "PASS",
+      "detalle": "[]"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Integridad de todas las tablas de origen",
+      "estado": "PASS",
+      "detalle": "596 celdas de cuerpo; diferencias=[]; cabeceras abreviadas para maquetación"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Cobertura de la prosa de origen",
+      "estado": "PASS",
+      "detalle": "98 párrafos; faltantes=[]"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Sin menciones internas prohibidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Sin código, marcas de conversión o campos rotos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Sin comentarios ni cambios pendientes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Relaciones internas y enlaces locales válidos",
+      "estado": "PASS",
+      "detalle": "locales=['../../clases/semana%205/APF1_Indicaciones_y_Rubrica.md']; errores=[]"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Anclas de navegación válidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Campo TOC para regenerar índice completo",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Cantidad de ecuaciones nativas",
+      "estado": "PASS",
+      "detalle": "0"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Cantidad de figuras y logotipo",
+      "estado": "PASS",
+      "detalle": "0 figuras + 1 logotipo"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Todas las imágenes embebidas decodifican",
+      "estado": "PASS",
+      "detalle": "1 imágenes"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Imágenes dentro del ancho útil",
+      "estado": "PASS",
+      "detalle": "ancho útil=5731510 EMU"
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "PDF de revisión sin errores de campos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF1",
+      "prueba": "Paginación de la revisión vigente",
+      "estado": "PASS",
+      "detalle": "21"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Word correspondiente a la revisión vigente",
+      "estado": "PASS",
+      "detalle": "c5eb87f2f59b81a1334a1fbee9da9368aa538fa20b6f571b2ede47e449dd9a87"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Markdown académico conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Paquete ZIP íntegro",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Todos los XML del paquete son válidos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Cantidad de tablas de Word",
+      "estado": "PASS",
+      "detalle": "29"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Filas Markdown rectangulares",
+      "estado": "PASS",
+      "detalle": "[]"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Integridad de todas las tablas de origen",
+      "estado": "PASS",
+      "detalle": "1369 celdas de cuerpo; diferencias=[]; cabeceras abreviadas para maquetación"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Cobertura de la prosa de origen",
+      "estado": "PASS",
+      "detalle": "173 párrafos; faltantes=[]"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Sin menciones internas prohibidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Sin código, marcas de conversión o campos rotos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Sin comentarios ni cambios pendientes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Relaciones internas y enlaces locales válidos",
+      "estado": "PASS",
+      "detalle": "locales=['../figuras/dap_kaisen.png', '../figuras/dop_kaisen.png', '../figuras/punto_equilibrio_kaisen.png', '../figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg']; errores=[]"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Anclas de navegación válidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Campo TOC para regenerar índice completo",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Cantidad de ecuaciones nativas",
+      "estado": "PASS",
+      "detalle": "55"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Cantidad de figuras y logotipo",
+      "estado": "PASS",
+      "detalle": "6 figuras + 1 logotipo"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Todas las imágenes embebidas decodifican",
+      "estado": "PASS",
+      "detalle": "8 imágenes"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Cuatro figuras oficiales verificadas (PNG por píxeles y SVG por contenido)",
+      "estado": "PASS",
+      "detalle": "[['figuras/dop_kaisen.png', True], ['figuras/dap_kaisen.png', True], ['figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg', True], ['figuras/punto_equilibrio_kaisen.png', True]]"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Imágenes dentro del ancho útil",
+      "estado": "PASS",
+      "detalle": "ancho útil=5731510 EMU"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Interlineado institucional 1.5 en el cuerpo",
+      "estado": "PASS",
+      "detalle": "259/240 = 1.0792 líneas en 0 párrafos; requisito: 360/240 = 1.5"
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "PDF de revisión sin errores de campos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF2",
+      "prueba": "Paginación de la revisión vigente",
+      "estado": "PASS",
+      "detalle": "48"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Producción APF1",
+      "estado": "PASS",
+      "detalle": "calculado=17966.62; documento/referencia=17966.62; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Tangibles APF1",
+      "estado": "PASS",
+      "detalle": "calculado=27251.17; documento/referencia=27251.17; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CVU APF1",
+      "estado": "PASS",
+      "detalle": "calculado=712.43; documento/referencia=712.43; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CF caja APF1",
+      "estado": "PASS",
+      "detalle": "calculado=30242.35; documento/referencia=30242.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Producción APF2",
+      "estado": "PASS",
+      "detalle": "calculado=17966.62; documento/referencia=17966.62; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Planilla base APF2",
+      "estado": "PASS",
+      "detalle": "calculado=14800.00; documento/referencia=14800.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Complementos APF2",
+      "estado": "PASS",
+      "detalle": "calculado=984.00; documento/referencia=984.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Remuneración computable APF2",
+      "estado": "PASS",
+      "detalle": "calculado=15784.00; documento/referencia=15784.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Cargas laborales APF2",
+      "estado": "PASS",
+      "detalle": "calculado=4578.01; documento/referencia=4578.01; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CF caja APF2",
+      "estado": "PASS",
+      "detalle": "calculado=30242.35; documento/referencia=30242.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Entradas masa APF2",
+      "estado": "PASS",
+      "detalle": "calculado=3450.00; documento/referencia=3450.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Mermas físicas APF2",
+      "estado": "PASS",
+      "detalle": "calculado=347.20; documento/referencia=347.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Mermas valorizadas APF2",
+      "estado": "PASS",
+      "detalle": "calculado=3149.55; documento/referencia=3149.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CVU APF2 suma 15 partidas",
+      "estado": "PASS",
+      "detalle": "calculado=712.43; documento/referencia=712.43; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 1",
+      "estado": "PASS",
+      "detalle": "calculado=7500.00; documento/referencia=7500.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 2",
+      "estado": "PASS",
+      "detalle": "calculado=6000.00; documento/referencia=6000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 3",
+      "estado": "PASS",
+      "detalle": "calculado=11000.00; documento/referencia=11000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 4",
+      "estado": "PASS",
+      "detalle": "calculado=1000.00; documento/referencia=1000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 5",
+      "estado": "PASS",
+      "detalle": "calculado=1250.00; documento/referencia=1250.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 6",
+      "estado": "PASS",
+      "detalle": "calculado=550.00; documento/referencia=550.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 7",
+      "estado": "PASS",
+      "detalle": "calculado=300.00; documento/referencia=300.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 8",
+      "estado": "PASS",
+      "detalle": "calculado=250.00; documento/referencia=250.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 9",
+      "estado": "PASS",
+      "detalle": "calculado=700.00; documento/referencia=700.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 10",
+      "estado": "PASS",
+      "detalle": "calculado=750.00; documento/referencia=750.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 11",
+      "estado": "PASS",
+      "detalle": "calculado=1150.00; documento/referencia=1150.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 12",
+      "estado": "PASS",
+      "detalle": "calculado=521.50; documento/referencia=521.50; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 13",
+      "estado": "PASS",
+      "detalle": "calculado=2500.00; documento/referencia=2500.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 14",
+      "estado": "PASS",
+      "detalle": "calculado=1250.00; documento/referencia=1250.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CV mensual partida 15",
+      "estado": "PASS",
+      "detalle": "calculado=900.00; documento/referencia=900.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 rampa anual año 1",
+      "estado": "PASS",
+      "detalle": "calculado=360; documento/referencia=360; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 ventas año 1",
+      "estado": "PASS",
+      "detalle": "calculado=648000; documento/referencia=648000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 rampa anual año 2",
+      "estado": "PASS",
+      "detalle": "calculado=480; documento/referencia=480; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 ventas año 2",
+      "estado": "PASS",
+      "detalle": "calculado=864000; documento/referencia=864000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 rampa anual año 3",
+      "estado": "PASS",
+      "detalle": "calculado=600; documento/referencia=600; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 ventas año 3",
+      "estado": "PASS",
+      "detalle": "calculado=1080000; documento/referencia=1080000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 rampa anual año 4",
+      "estado": "PASS",
+      "detalle": "calculado=600; documento/referencia=600; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 ventas año 4",
+      "estado": "PASS",
+      "detalle": "calculado=1080000; documento/referencia=1080000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 rampa anual año 5",
+      "estado": "PASS",
+      "detalle": "calculado=600; documento/referencia=600; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 ventas año 5",
+      "estado": "PASS",
+      "detalle": "calculado=1080000; documento/referencia=1080000.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 EBITDA mensual 25 u",
+      "estado": "PASS",
+      "detalle": "calculado=-3053.10; documento/referencia=-3053.10; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 EBITDA mensual 30 u",
+      "estado": "PASS",
+      "detalle": "calculado=2384.75; documento/referencia=2384.75; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 EBITDA mensual 40 u",
+      "estado": "PASS",
+      "detalle": "calculado=13260.45; documento/referencia=13260.45; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 EBITDA mensual 50 u",
+      "estado": "PASS",
+      "detalle": "calculado=24136.15; documento/referencia=24136.15; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "APF1 EBITDA mensual 57 u",
+      "estado": "PASS",
+      "detalle": "calculado=31749.14; documento/referencia=31749.14; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Margen",
+      "estado": "PASS",
+      "detalle": "calculado=1087.57; documento/referencia=1087.57; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "PE continuo",
+      "estado": "PASS",
+      "detalle": "calculado=28.07272175584100333771619298; documento/referencia=28.0727; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "CT",
+      "estado": "PASS",
+      "detalle": "calculado=65863.85; documento/referencia=65863.85; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Inversión consolidada",
+      "estado": "PASS",
+      "detalle": "calculado=156798.66; documento/referencia=156798.66; tolerancia=0.01"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "A renta por m2",
+      "estado": "PASS",
+      "detalle": "calculado=16.66666666666666666666666667; documento/referencia=16.6667; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "A espacio",
+      "estado": "PASS",
+      "detalle": "calculado=10; documento/referencia=10.0000; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "A costo",
+      "estado": "PASS",
+      "detalle": "calculado=10; documento/referencia=10.0000; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "A ponderación",
+      "estado": "PASS",
+      "detalle": "calculado=10.0; documento/referencia=10.0000; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "B renta por m2",
+      "estado": "PASS",
+      "detalle": "calculado=18.42105263157894736842105263; documento/referencia=18.4211; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "B espacio",
+      "estado": "PASS",
+      "detalle": "calculado=7.916666666666666666666666667; documento/referencia=7.9167; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "B costo",
+      "estado": "PASS",
+      "detalle": "calculado=9.047619047619047619047619050; documento/referencia=9.0476; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "B ponderación",
+      "estado": "PASS",
+      "detalle": "calculado=8.482142857142857142857142859; documento/referencia=8.4821; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "C renta por m2",
+      "estado": "PASS",
+      "detalle": "calculado=18.00; documento/referencia=18.0000; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "C espacio",
+      "estado": "PASS",
+      "detalle": "calculado=8.333333333333333333333333333; documento/referencia=8.3333; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "C costo",
+      "estado": "PASS",
+      "detalle": "calculado=9.259259259259259259259259261; documento/referencia=9.2593; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Localización",
+      "prueba": "C ponderación",
+      "estado": "PASS",
+      "detalle": "calculado=8.796296296296296296296296296; documento/referencia=8.7963; tolerancia=0.0001"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Maquinaria de producción, 6 mesas y 2 racks residual",
+      "estado": "PASS",
+      "detalle": "calculado=1796.66; documento/referencia=1796.66; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Maquinaria de producción, 6 mesas y 2 racks anual",
+      "estado": "PASS",
+      "detalle": "calculado=2021.24; documento/referencia=2021.24; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Maquinaria de producción, 6 mesas y 2 racks mensual",
+      "estado": "PASS",
+      "detalle": "calculado=168.44; documento/referencia=168.44; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Mobiliario de oficina residual",
+      "estado": "PASS",
+      "detalle": "calculado=188.00; documento/referencia=188.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Mobiliario de oficina anual",
+      "estado": "PASS",
+      "detalle": "calculado=169.20; documento/referencia=169.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Mobiliario de oficina mensual",
+      "estado": "PASS",
+      "detalle": "calculado=14.10; documento/referencia=14.10; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Equipos informáticos (2 PC + 2 impresoras) residual",
+      "estado": "PASS",
+      "detalle": "calculado=450.00; documento/referencia=450.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Equipos informáticos (2 PC + 2 impresoras) anual",
+      "estado": "PASS",
+      "detalle": "calculado=1012.50; documento/referencia=1012.50; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Equipos informáticos (2 PC + 2 impresoras) mensual",
+      "estado": "PASS",
+      "detalle": "calculado=84.38; documento/referencia=84.38; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Instalaciones, extractores y contenedores residual",
+      "estado": "PASS",
+      "detalle": "calculado=290.46; documento/referencia=290.46; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Instalaciones, extractores y contenedores anual",
+      "estado": "PASS",
+      "detalle": "calculado=261.41; documento/referencia=261.41; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Instalaciones, extractores y contenedores mensual",
+      "estado": "PASS",
+      "detalle": "calculado=21.78; documento/referencia=21.78; tolerancia=0.01"
+    },
+    {
+      "ambito": "Depreciación",
+      "prueba": "Total anual APF2",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 variable",
+      "estado": "PASS",
+      "detalle": "calculado=256474.80; documento/referencia=256474.80; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 fijo caja",
+      "estado": "PASS",
+      "detalle": "calculado=362908.20; documento/referencia=362908.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 depreciación",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 fijo contable",
+      "estado": "PASS",
+      "detalle": "calculado=366372.55; documento/referencia=366372.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 total",
+      "estado": "PASS",
+      "detalle": "calculado=622847.35; documento/referencia=622847.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 1 costo medio",
+      "estado": "PASS",
+      "detalle": "calculado=1730.13; documento/referencia=1730.13; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 variable",
+      "estado": "PASS",
+      "detalle": "calculado=341966.40; documento/referencia=341966.40; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 fijo caja",
+      "estado": "PASS",
+      "detalle": "calculado=362908.20; documento/referencia=362908.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 depreciación",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 fijo contable",
+      "estado": "PASS",
+      "detalle": "calculado=366372.55; documento/referencia=366372.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 total",
+      "estado": "PASS",
+      "detalle": "calculado=708338.95; documento/referencia=708338.95; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 2 costo medio",
+      "estado": "PASS",
+      "detalle": "calculado=1475.71; documento/referencia=1475.71; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 variable",
+      "estado": "PASS",
+      "detalle": "calculado=427458.00; documento/referencia=427458.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 fijo caja",
+      "estado": "PASS",
+      "detalle": "calculado=362908.20; documento/referencia=362908.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 depreciación",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 fijo contable",
+      "estado": "PASS",
+      "detalle": "calculado=366372.55; documento/referencia=366372.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 total",
+      "estado": "PASS",
+      "detalle": "calculado=793830.55; documento/referencia=793830.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 3 costo medio",
+      "estado": "PASS",
+      "detalle": "calculado=1323.05; documento/referencia=1323.05; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 variable",
+      "estado": "PASS",
+      "detalle": "calculado=427458.00; documento/referencia=427458.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 fijo caja",
+      "estado": "PASS",
+      "detalle": "calculado=362908.20; documento/referencia=362908.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 depreciación",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 fijo contable",
+      "estado": "PASS",
+      "detalle": "calculado=366372.55; documento/referencia=366372.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 total",
+      "estado": "PASS",
+      "detalle": "calculado=793830.55; documento/referencia=793830.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 4 costo medio",
+      "estado": "PASS",
+      "detalle": "calculado=1323.05; documento/referencia=1323.05; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 variable",
+      "estado": "PASS",
+      "detalle": "calculado=427458.00; documento/referencia=427458.00; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 fijo caja",
+      "estado": "PASS",
+      "detalle": "calculado=362908.20; documento/referencia=362908.20; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 depreciación",
+      "estado": "PASS",
+      "detalle": "calculado=3464.35; documento/referencia=3464.35; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 fijo contable",
+      "estado": "PASS",
+      "detalle": "calculado=366372.55; documento/referencia=366372.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 total",
+      "estado": "PASS",
+      "detalle": "calculado=793830.55; documento/referencia=793830.55; tolerancia=0.01"
+    },
+    {
+      "ambito": "Costos anuales",
+      "prueba": "Año 5 costo medio",
+      "estado": "PASS",
+      "detalle": "calculado=1323.05; documento/referencia=1323.05; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "DOP 14 eventos",
+      "estado": "PASS",
+      "detalle": "calculado=1122; documento/referencia=1122; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "DAP base 20 eventos",
+      "estado": "PASS",
+      "detalle": "calculado=1178; documento/referencia=1178; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "DAP recorridos",
+      "estado": "PASS",
+      "detalle": "calculado=18; documento/referencia=18; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Carga directa",
+      "estado": "PASS",
+      "detalle": "calculado=1148; documento/referencia=1148; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Horas-persona meta",
+      "estado": "PASS",
+      "detalle": "calculado=956.6666666666666666666666665; documento/referencia=956.67; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Capacidad por especialidad",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Ruta crítica",
+      "estado": "PASS",
+      "detalle": "calculado=925; documento/referencia=925; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Residuos totales",
+      "estado": "PASS",
+      "detalle": "calculado=394.2; documento/referencia=394.2; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Valorización potencial masa",
+      "estado": "PASS",
+      "detalle": "calculado=333.0; documento/referencia=333; tolerancia=0.01"
+    },
+    {
+      "ambito": "Cálculos",
+      "prueba": "Valorización potencial importe",
+      "estado": "PASS",
+      "detalle": "calculado=657.10; documento/referencia=657.10; tolerancia=0.01"
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "1. Constitución societaria, SUNARP, RUC y REMYPE",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "2. Licencia Municipal, ITSE (VES) y marca INDECOPI",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "3. Compras, selección de proveedores y pagos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "4. Control físico de abastecimiento (Act. 2, 20 min)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "5. Programación semanal y balance de planta",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "6. Carpintería (Act. 3–4) y verificación PCC 1 (Act. 6)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "7. Emblanque y sus traslados (Act. 8–13, 19)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "8. Corte de tela, traslados y costura PCC 2 (Act. 14–16, 18)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "9. Tapizado integral (Act. 20)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "10. Armado final, inspección y despacho (Act. 21–23)",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "11. SST (IPERC, EPP, extintores) y PMA",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "RACI",
+      "prueba": "12. Venta, facturación y postventa/garantía",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Word correspondiente a la fuente y revisión vigentes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Paquete ZIP íntegro",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Respaldo del archivo aportado íntegro",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Cambios de celdas limitados a los tres C/B autorizados",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Casilla original de C/B identificada",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Casilla original de C/B identificada",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Casilla original de C/B identificada",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Las 32 tablas conservan sus datos y los tres C/B completados",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Gráficos y logotipo del usuario conservados",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Toda la prosa del usuario se conserva o tiene edición registrada",
+      "estado": "PASS",
+      "detalle": "[]"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Todas las imágenes embebidas decodifican",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Las 56 redacciones autorizadas están presentes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Interpretaciones y memoria de cálculo añadidas presentes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Resumen ejecutivo presente y de hasta 180 palabras",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Anexo técnico A conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Anexo técnico B conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Anexo técnico C conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Anexo técnico D conservado",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Sin código de edición ni referencias internas prohibidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Sin comentarios ni cambios pendientes",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Anclas del índice válidas",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Índice automático sin paginación ni relleno",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% C/B financiero reconstruido",
+      "estado": "PASS",
+      "detalle": "calculado=1.150045418227981736225082410; documento=1.1500; tolerancia=0.00005"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% VP cobros menos VP desembolsos concilia VAN",
+      "estado": "PASS",
+      "detalle": "calculado=441926.663120302250364431489; documento=441926.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 0",
+      "estado": "PASS",
+      "detalle": "calculado=-129547.49; documento=-129547.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 1",
+      "estado": "PASS",
+      "detalle": "calculado=16947.3000; documento=16947.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 2",
+      "estado": "PASS",
+      "detalle": "calculado=122613.2000; documento=122613.20; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 3",
+      "estado": "PASS",
+      "detalle": "calculado=209730.3900; documento=209730.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 4",
+      "estado": "PASS",
+      "detalle": "calculado=216735.0600; documento=216735.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 18% cobros menos pagos año 5",
+      "estado": "PASS",
+      "detalle": "calculado=302374.0300; documento=302374.03; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 24% C/B financiero reconstruido",
+      "estado": "PASS",
+      "detalle": "calculado=1.149283542510626380802000500; documento=1.1493; tolerancia=0.00005"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixta TNA 24% VP cobros menos VP desembolsos concilia VAN",
+      "estado": "PASS",
+      "detalle": "calculado=439974.192935353270772594754; documento=439974.20; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero C/B financiero reconstruido",
+      "estado": "PASS",
+      "detalle": "calculado=0.9841360415629947857121629429; documento=0.9841; tolerancia=0.00005"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero VP cobros menos VP desembolsos concilia VAN",
+      "estado": "PASS",
+      "detalle": "calculado=-41461.308099984727352162555; documento=-41461.31; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 0",
+      "estado": "PASS",
+      "detalle": "calculado=-156798.66; documento=-156798.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 1",
+      "estado": "PASS",
+      "detalle": "calculado=-30415.79; documento=-30415.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 2",
+      "estado": "PASS",
+      "detalle": "calculado=-24332.64; documento=-24332.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 3",
+      "estado": "PASS",
+      "detalle": "calculado=69476.64; documento=69476.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 4",
+      "estado": "PASS",
+      "detalle": "calculado=64976.64; documento=64976.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero cobros menos pagos año 5",
+      "estado": "PASS",
+      "detalle": "calculado=155582.93; documento=155582.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Respaldo previo a completar los indicadores íntegro",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 1, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=27251.17; documento=27251.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 1, interés",
+      "estado": "PASS",
+      "detalle": "calculado=408.77; documento=408.77; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 1, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=576.43; documento=576.43; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 1, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=26674.74; documento=26674.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 2, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=26674.74; documento=26674.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 2, interés",
+      "estado": "PASS",
+      "detalle": "calculado=400.12; documento=400.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 2, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=585.08; documento=585.08; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 2, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=26089.66; documento=26089.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 3, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=26089.66; documento=26089.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 3, interés",
+      "estado": "PASS",
+      "detalle": "calculado=391.34; documento=391.34; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 3, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=593.86; documento=593.86; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 3, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=25495.80; documento=25495.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 4, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=25495.80; documento=25495.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 4, interés",
+      "estado": "PASS",
+      "detalle": "calculado=382.44; documento=382.44; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 4, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=602.76; documento=602.76; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 4, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=24893.04; documento=24893.04; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 5, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=24893.04; documento=24893.04; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 5, interés",
+      "estado": "PASS",
+      "detalle": "calculado=373.40; documento=373.40; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 5, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=611.80; documento=611.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 5, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=24281.24; documento=24281.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 6, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=24281.24; documento=24281.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 6, interés",
+      "estado": "PASS",
+      "detalle": "calculado=364.22; documento=364.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 6, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=620.98; documento=620.98; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 6, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=23660.26; documento=23660.26; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 7, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=23660.26; documento=23660.26; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 7, interés",
+      "estado": "PASS",
+      "detalle": "calculado=354.90; documento=354.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 7, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=630.30; documento=630.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 7, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=23029.96; documento=23029.96; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 8, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=23029.96; documento=23029.96; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 8, interés",
+      "estado": "PASS",
+      "detalle": "calculado=345.45; documento=345.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 8, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=639.75; documento=639.75; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 8, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=22390.21; documento=22390.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 9, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=22390.21; documento=22390.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 9, interés",
+      "estado": "PASS",
+      "detalle": "calculado=335.85; documento=335.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 9, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=649.35; documento=649.35; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 9, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=21740.86; documento=21740.86; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 10, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=21740.86; documento=21740.86; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 10, interés",
+      "estado": "PASS",
+      "detalle": "calculado=326.11; documento=326.11; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 10, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=659.09; documento=659.09; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 10, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=21081.77; documento=21081.77; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 11, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=21081.77; documento=21081.77; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 11, interés",
+      "estado": "PASS",
+      "detalle": "calculado=316.23; documento=316.23; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 11, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=668.97; documento=668.97; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 11, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=20412.80; documento=20412.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 12, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=20412.80; documento=20412.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 12, interés",
+      "estado": "PASS",
+      "detalle": "calculado=306.19; documento=306.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 12, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=679.01; documento=679.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 12, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=19733.79; documento=19733.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 13, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=19733.79; documento=19733.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 13, interés",
+      "estado": "PASS",
+      "detalle": "calculado=296.01; documento=296.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 13, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=689.19; documento=689.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 13, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=19044.60; documento=19044.60; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 14, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=19044.60; documento=19044.60; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 14, interés",
+      "estado": "PASS",
+      "detalle": "calculado=285.67; documento=285.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 14, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=699.53; documento=699.53; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 14, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=18345.07; documento=18345.07; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 15, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=18345.07; documento=18345.07; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 15, interés",
+      "estado": "PASS",
+      "detalle": "calculado=275.18; documento=275.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 15, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=710.02; documento=710.02; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 15, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=17635.05; documento=17635.05; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 16, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=17635.05; documento=17635.05; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 16, interés",
+      "estado": "PASS",
+      "detalle": "calculado=264.53; documento=264.53; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 16, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=720.67; documento=720.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 16, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=16914.38; documento=16914.38; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 17, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=16914.38; documento=16914.38; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 17, interés",
+      "estado": "PASS",
+      "detalle": "calculado=253.72; documento=253.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 17, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=731.48; documento=731.48; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 17, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=16182.90; documento=16182.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 18, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=16182.90; documento=16182.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 18, interés",
+      "estado": "PASS",
+      "detalle": "calculado=242.74; documento=242.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 18, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=742.46; documento=742.46; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 18, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=15440.44; documento=15440.44; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 19, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=15440.44; documento=15440.44; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 19, interés",
+      "estado": "PASS",
+      "detalle": "calculado=231.61; documento=231.61; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 19, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=753.59; documento=753.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 19, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=14686.85; documento=14686.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 20, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=14686.85; documento=14686.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 20, interés",
+      "estado": "PASS",
+      "detalle": "calculado=220.30; documento=220.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 20, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=764.90; documento=764.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 20, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=13921.95; documento=13921.95; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 21, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=13921.95; documento=13921.95; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 21, interés",
+      "estado": "PASS",
+      "detalle": "calculado=208.83; documento=208.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 21, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=776.37; documento=776.37; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 21, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=13145.58; documento=13145.58; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 22, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=13145.58; documento=13145.58; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 22, interés",
+      "estado": "PASS",
+      "detalle": "calculado=197.18; documento=197.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 22, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=788.02; documento=788.02; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 22, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=12357.56; documento=12357.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 23, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=12357.56; documento=12357.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 23, interés",
+      "estado": "PASS",
+      "detalle": "calculado=185.36; documento=185.36; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 23, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=799.84; documento=799.84; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 23, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=11557.72; documento=11557.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 24, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=11557.72; documento=11557.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 24, interés",
+      "estado": "PASS",
+      "detalle": "calculado=173.37; documento=173.37; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 24, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=811.83; documento=811.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 24, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=10745.89; documento=10745.89; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 25, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=10745.89; documento=10745.89; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 25, interés",
+      "estado": "PASS",
+      "detalle": "calculado=161.19; documento=161.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 25, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=824.01; documento=824.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 25, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=9921.88; documento=9921.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 26, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=9921.88; documento=9921.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 26, interés",
+      "estado": "PASS",
+      "detalle": "calculado=148.83; documento=148.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 26, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=836.37; documento=836.37; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 26, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=9085.51; documento=9085.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 27, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=9085.51; documento=9085.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 27, interés",
+      "estado": "PASS",
+      "detalle": "calculado=136.28; documento=136.28; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 27, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=848.92; documento=848.92; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 27, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=8236.59; documento=8236.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 28, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=8236.59; documento=8236.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 28, interés",
+      "estado": "PASS",
+      "detalle": "calculado=123.55; documento=123.55; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 28, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=861.65; documento=861.65; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 28, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=7374.94; documento=7374.94; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 29, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=7374.94; documento=7374.94; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 29, interés",
+      "estado": "PASS",
+      "detalle": "calculado=110.62; documento=110.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 29, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=874.58; documento=874.58; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 29, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=6500.36; documento=6500.36; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 30, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=6500.36; documento=6500.36; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 30, interés",
+      "estado": "PASS",
+      "detalle": "calculado=97.51; documento=97.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 30, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=887.69; documento=887.69; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 30, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=5612.67; documento=5612.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 31, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=5612.67; documento=5612.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 31, interés",
+      "estado": "PASS",
+      "detalle": "calculado=84.19; documento=84.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 31, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=901.01; documento=901.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 31, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=4711.66; documento=4711.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 32, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=4711.66; documento=4711.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 32, interés",
+      "estado": "PASS",
+      "detalle": "calculado=70.67; documento=70.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 32, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=914.53; documento=914.53; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 32, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=3797.13; documento=3797.13; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 33, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=3797.13; documento=3797.13; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 33, interés",
+      "estado": "PASS",
+      "detalle": "calculado=56.96; documento=56.96; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 33, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=928.24; documento=928.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 33, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=2868.89; documento=2868.89; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 34, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=2868.89; documento=2868.89; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 34, interés",
+      "estado": "PASS",
+      "detalle": "calculado=43.03; documento=43.03; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 34, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=942.17; documento=942.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 34, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=1926.72; documento=1926.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 35, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=1926.72; documento=1926.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 35, interés",
+      "estado": "PASS",
+      "detalle": "calculado=28.90; documento=28.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 35, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=956.30; documento=956.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 35, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=970.42; documento=970.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 36, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=970.42; documento=970.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 36, interés",
+      "estado": "PASS",
+      "detalle": "calculado=14.56; documento=14.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 36, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=970.42; documento=970.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, mes 36, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, intereses totales",
+      "estado": "PASS",
+      "detalle": "calculado=8215.81; documento=8215.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, cuotas totales",
+      "estado": "PASS",
+      "detalle": "calculado=35466.98; documento=35466.98; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 30, saldo cancelado",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 1, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 1, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 1, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 1, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 1, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 2, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 2, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 2, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 2, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 2, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 3, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 3, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 3, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 3, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 3, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 4, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 4, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 4, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 4, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 4, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 5, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 5, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 5, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 5, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 5, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 6, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 6, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 6, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 6, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 6, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 7, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 7, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 7, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 7, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 7, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 8, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 8, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 8, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 8, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 8, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 9, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 9, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 9, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 9, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 9, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 10, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 10, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 10, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 10, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 10, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 11, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 11, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 11, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 11, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 11, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 12, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 12, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 12, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 12, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 12, gracia sin amortización",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 13, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=91863.56; documento=91863.56; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 13, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1837.27; documento=1837.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 13, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1157.65; documento=1157.65; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 13, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=90705.91; documento=90705.91; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 14, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=90705.91; documento=90705.91; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 14, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1814.12; documento=1814.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 14, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1180.80; documento=1180.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 14, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=89525.11; documento=89525.11; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 15, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=89525.11; documento=89525.11; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 15, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1790.50; documento=1790.50; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 15, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1204.42; documento=1204.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 15, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=88320.69; documento=88320.69; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 16, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=88320.69; documento=88320.69; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 16, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1766.41; documento=1766.41; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 16, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1228.51; documento=1228.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 16, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=87092.18; documento=87092.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 17, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=87092.18; documento=87092.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 17, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1741.84; documento=1741.84; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 17, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1253.08; documento=1253.08; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 17, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=85839.10; documento=85839.10; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 18, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=85839.10; documento=85839.10; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 18, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1716.78; documento=1716.78; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 18, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1278.14; documento=1278.14; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 18, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=84560.96; documento=84560.96; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 19, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=84560.96; documento=84560.96; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 19, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1691.22; documento=1691.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 19, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1303.70; documento=1303.70; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 19, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=83257.26; documento=83257.26; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 20, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=83257.26; documento=83257.26; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 20, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1665.15; documento=1665.15; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 20, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1329.77; documento=1329.77; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 20, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=81927.49; documento=81927.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 21, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=81927.49; documento=81927.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 21, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1638.55; documento=1638.55; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 21, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1356.37; documento=1356.37; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 21, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=80571.12; documento=80571.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 22, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=80571.12; documento=80571.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 22, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1611.42; documento=1611.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 22, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1383.50; documento=1383.50; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 22, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=79187.62; documento=79187.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 23, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=79187.62; documento=79187.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 23, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1583.75; documento=1583.75; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 23, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1411.17; documento=1411.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 23, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=77776.45; documento=77776.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 24, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=77776.45; documento=77776.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 24, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1555.53; documento=1555.53; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 24, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1439.39; documento=1439.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 24, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=76337.06; documento=76337.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 25, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=76337.06; documento=76337.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 25, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1526.74; documento=1526.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 25, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1468.18; documento=1468.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 25, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=74868.88; documento=74868.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 26, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=74868.88; documento=74868.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 26, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1497.38; documento=1497.38; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 26, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1497.54; documento=1497.54; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 26, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=73371.34; documento=73371.34; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 27, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=73371.34; documento=73371.34; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 27, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1467.43; documento=1467.43; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 27, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1527.49; documento=1527.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 27, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=71843.85; documento=71843.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 28, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=71843.85; documento=71843.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 28, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1436.88; documento=1436.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 28, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1558.04; documento=1558.04; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 28, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=70285.81; documento=70285.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 29, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=70285.81; documento=70285.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 29, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1405.72; documento=1405.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 29, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1589.20; documento=1589.20; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 29, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=68696.61; documento=68696.61; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 30, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=68696.61; documento=68696.61; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 30, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1373.93; documento=1373.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 30, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1620.99; documento=1620.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 30, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=67075.62; documento=67075.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 31, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=67075.62; documento=67075.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 31, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1341.51; documento=1341.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 31, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1653.41; documento=1653.41; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 31, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=65422.21; documento=65422.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 32, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=65422.21; documento=65422.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 32, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1308.44; documento=1308.44; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 32, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1686.48; documento=1686.48; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 32, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=63735.73; documento=63735.73; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 33, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=63735.73; documento=63735.73; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 33, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1274.71; documento=1274.71; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 33, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1720.21; documento=1720.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 33, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=62015.52; documento=62015.52; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 34, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=62015.52; documento=62015.52; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 34, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1240.31; documento=1240.31; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 34, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1754.61; documento=1754.61; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 34, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=60260.91; documento=60260.91; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 35, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=60260.91; documento=60260.91; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 35, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1205.22; documento=1205.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 35, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1789.70; documento=1789.70; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 35, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=58471.21; documento=58471.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 36, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=58471.21; documento=58471.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 36, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1169.42; documento=1169.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 36, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1825.50; documento=1825.50; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 36, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=56645.71; documento=56645.71; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 37, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=56645.71; documento=56645.71; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 37, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1132.91; documento=1132.91; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 37, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1862.01; documento=1862.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 37, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=54783.70; documento=54783.70; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 38, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=54783.70; documento=54783.70; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 38, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1095.67; documento=1095.67; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 38, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1899.25; documento=1899.25; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 38, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=52884.45; documento=52884.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 39, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=52884.45; documento=52884.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 39, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1057.69; documento=1057.69; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 39, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1937.23; documento=1937.23; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 39, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=50947.22; documento=50947.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 40, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=50947.22; documento=50947.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 40, interés",
+      "estado": "PASS",
+      "detalle": "calculado=1018.94; documento=1018.94; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 40, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=1975.98; documento=1975.98; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 40, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=48971.24; documento=48971.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 41, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=48971.24; documento=48971.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 41, interés",
+      "estado": "PASS",
+      "detalle": "calculado=979.42; documento=979.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 41, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2015.50; documento=2015.50; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 41, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=46955.74; documento=46955.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 42, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=46955.74; documento=46955.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 42, interés",
+      "estado": "PASS",
+      "detalle": "calculado=939.11; documento=939.11; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 42, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2055.81; documento=2055.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 42, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=44899.93; documento=44899.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 43, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=44899.93; documento=44899.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 43, interés",
+      "estado": "PASS",
+      "detalle": "calculado=898.00; documento=898.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 43, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2096.92; documento=2096.92; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 43, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=42803.01; documento=42803.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 44, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=42803.01; documento=42803.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 44, interés",
+      "estado": "PASS",
+      "detalle": "calculado=856.06; documento=856.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 44, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2138.86; documento=2138.86; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 44, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=40664.15; documento=40664.15; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 45, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=40664.15; documento=40664.15; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 45, interés",
+      "estado": "PASS",
+      "detalle": "calculado=813.28; documento=813.28; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 45, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2181.64; documento=2181.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 45, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=38482.51; documento=38482.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 46, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=38482.51; documento=38482.51; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 46, interés",
+      "estado": "PASS",
+      "detalle": "calculado=769.65; documento=769.65; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 46, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2225.27; documento=2225.27; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 46, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=36257.24; documento=36257.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 47, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=36257.24; documento=36257.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 47, interés",
+      "estado": "PASS",
+      "detalle": "calculado=725.14; documento=725.14; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 47, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2269.78; documento=2269.78; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 47, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=33987.46; documento=33987.46; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 48, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=33987.46; documento=33987.46; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 48, interés",
+      "estado": "PASS",
+      "detalle": "calculado=679.75; documento=679.75; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 48, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2315.17; documento=2315.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 48, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=31672.29; documento=31672.29; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 49, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=31672.29; documento=31672.29; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 49, interés",
+      "estado": "PASS",
+      "detalle": "calculado=633.45; documento=633.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 49, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2361.47; documento=2361.47; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 49, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=29310.82; documento=29310.82; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 50, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=29310.82; documento=29310.82; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 50, interés",
+      "estado": "PASS",
+      "detalle": "calculado=586.22; documento=586.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 50, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2408.70; documento=2408.70; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 50, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=26902.12; documento=26902.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 51, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=26902.12; documento=26902.12; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 51, interés",
+      "estado": "PASS",
+      "detalle": "calculado=538.04; documento=538.04; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 51, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2456.88; documento=2456.88; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 51, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=24445.24; documento=24445.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 52, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=24445.24; documento=24445.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 52, interés",
+      "estado": "PASS",
+      "detalle": "calculado=488.90; documento=488.90; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 52, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2506.02; documento=2506.02; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 52, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=21939.22; documento=21939.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 53, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=21939.22; documento=21939.22; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 53, interés",
+      "estado": "PASS",
+      "detalle": "calculado=438.78; documento=438.78; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 53, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2556.14; documento=2556.14; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 53, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=19383.08; documento=19383.08; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 54, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=19383.08; documento=19383.08; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 54, interés",
+      "estado": "PASS",
+      "detalle": "calculado=387.66; documento=387.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 54, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2607.26; documento=2607.26; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 54, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=16775.82; documento=16775.82; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 55, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=16775.82; documento=16775.82; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 55, interés",
+      "estado": "PASS",
+      "detalle": "calculado=335.52; documento=335.52; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 55, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2659.40; documento=2659.40; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 55, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=14116.42; documento=14116.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 56, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=14116.42; documento=14116.42; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 56, interés",
+      "estado": "PASS",
+      "detalle": "calculado=282.33; documento=282.33; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 56, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2712.59; documento=2712.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 56, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=11403.83; documento=11403.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 57, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=11403.83; documento=11403.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 57, interés",
+      "estado": "PASS",
+      "detalle": "calculado=228.08; documento=228.08; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 57, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2766.84; documento=2766.84; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 57, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=8636.99; documento=8636.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 58, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=8636.99; documento=8636.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 58, interés",
+      "estado": "PASS",
+      "detalle": "calculado=172.74; documento=172.74; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 58, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2822.18; documento=2822.18; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 58, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=5814.81; documento=5814.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 59, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=5814.81; documento=5814.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 59, interés",
+      "estado": "PASS",
+      "detalle": "calculado=116.30; documento=116.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 59, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2878.62; documento=2878.62; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 59, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=2936.19; documento=2936.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 60, saldo inicial",
+      "estado": "PASS",
+      "detalle": "calculado=2936.19; documento=2936.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 60, interés",
+      "estado": "PASS",
+      "detalle": "calculado=58.72; documento=58.72; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 60, amortización",
+      "estado": "PASS",
+      "detalle": "calculado=2936.19; documento=2936.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, mes 60, saldo final",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, intereses totales",
+      "estado": "PASS",
+      "detalle": "calculado=73939.83; documento=73939.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, cuotas totales",
+      "estado": "PASS",
+      "detalle": "calculado=165803.39; documento=165803.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 31, saldo cancelado",
+      "estado": "PASS",
+      "detalle": "calculado=0.00; documento=0; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 0",
+      "estado": "PASS",
+      "detalle": "calculado=-129547.49; documento=-129547.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 1",
+      "estado": "PASS",
+      "detalle": "calculado=16947.30; documento=16947.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 2",
+      "estado": "PASS",
+      "detalle": "calculado=122613.20; documento=122613.20; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 3",
+      "estado": "PASS",
+      "detalle": "calculado=209730.39; documento=209730.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 4",
+      "estado": "PASS",
+      "detalle": "calculado=216735.06; documento=216735.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 19, FCE + FFN = FCF, año 5",
+      "estado": "PASS",
+      "detalle": "calculado=302374.03; documento=302374.03; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 0",
+      "estado": "PASS",
+      "detalle": "calculado=-156798.66; documento=-156798.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 1",
+      "estado": "PASS",
+      "detalle": "calculado=-30415.79; documento=-30415.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 2",
+      "estado": "PASS",
+      "detalle": "calculado=-24332.64; documento=-24332.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 3",
+      "estado": "PASS",
+      "detalle": "calculado=69476.64; documento=69476.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 4",
+      "estado": "PASS",
+      "detalle": "calculado=64976.64; documento=64976.64; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 22, FCE + FFN = FCF, año 5",
+      "estado": "PASS",
+      "detalle": "calculado=155582.93; documento=155582.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 0",
+      "estado": "PASS",
+      "detalle": "calculado=-156798.66; documento=-156798.66; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 1",
+      "estado": "PASS",
+      "detalle": "calculado=-35306.17; documento=-35306.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 2",
+      "estado": "PASS",
+      "detalle": "calculado=62217.48; documento=62217.48; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 3",
+      "estado": "PASS",
+      "detalle": "calculado=153531.09; documento=153531.09; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 4",
+      "estado": "PASS",
+      "detalle": "calculado=138077.30; documento=138077.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tabla 29, FCE + FFN = FCF, año 5",
+      "estado": "PASS",
+      "detalle": "calculado=226337.06; documento=226337.06; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base económico, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=441834.95962677075; documento=441834.96; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base económico, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=69.43568479327469; documento=69.44; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixto anual, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=441926.6631203021; documento=441926.66; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Base mixto anual, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=75.376419110978; documento=75.38; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso económico, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=-16257.549961594608; documento=-16257.55; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso económico, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=12.948793337265496; documento=12.95; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso económico al 12%, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=8084.652809750387; documento=8084.65; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso económico al 12%, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=12.948793337265496; documento=12.95; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=-41461.3080999847; documento=-41461.31; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Adverso financiero, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=8.39809822297749; documento=8.40; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Mitigado económico, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=154203.6656798139; documento=154203.66; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Mitigado económico, TIR",
+      "estado": "PASS",
+      "detalle": "calculado=34.63665415767995; documento=34.64; tolerancia=0.01"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Mitigado financiero, VAN",
+      "estado": "PASS",
+      "detalle": "calculado=151970.52494937272; documento=151970.53; tolerancia=0.03"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 1, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=21600.0; documento=21600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 1, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 1, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=49427.65; documento=49427.65; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 1, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=114090.38; documento=114090.38; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 2, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 2, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 2, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=42577.41; documento=42577.41; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 2, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=105402.87; documento=105402.87; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 3, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=38880.0; documento=38880.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 3, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 3, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=31407.17; documento=31407.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 3, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=92395.36; documento=92395.36; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 4, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=56160.0; documento=56160.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 4, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 4, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=37516.93; documento=37516.93; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 4, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=96667.85; documento=96667.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 5, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=49680.00; documento=49680.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 5, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 5, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=37146.69; documento=37146.69; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 5, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=94460.34; documento=94460.34; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 6, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=45360.00; documento=45360.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 6, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 6, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=32456.45; documento=32456.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 6, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=87932.83; documento=87932.83; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 7, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 7, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 7, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=25606.21; documento=25606.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 7, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=79245.32; documento=79245.32; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 8, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 8, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 8, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=18755.97; documento=18755.97; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 8, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=70557.81; documento=70557.81; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 9, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 9, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 9, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=11905.73; documento=11905.73; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 9, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=61870.30; documento=61870.30; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 10, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 10, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 10, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=5055.49; documento=5055.49; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 10, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=53182.79; documento=53182.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 11, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 11, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 11, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-1794.75; documento=-1794.75; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 11, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=44495.28; documento=44495.28; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 12, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=43200.0; documento=43200.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 12, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-50050.24; documento=-50050.24; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 12, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-8644.99; documento=-8644.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 12, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=35807.77; documento=35807.77; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 13, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=56160.0; documento=56160.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 13, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 13, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-9117.79; documento=-9117.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 13, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=32340.05; documento=32340.05; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 14, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 14, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 14, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-8150.59; documento=-8150.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 14, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=30312.33; documento=30312.33; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 15, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 15, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 15, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-7183.39; documento=-7183.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 15, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=28284.61; documento=28284.61; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 16, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 16, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 16, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-6216.19; documento=-6216.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 16, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=26256.89; documento=26256.89; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 17, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 17, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 17, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-5248.99; documento=-5248.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 17, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=24229.17; documento=24229.17; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 18, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 18, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 18, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-4281.79; documento=-4281.79; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 18, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=22201.45; documento=22201.45; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 19, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 19, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 19, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-3314.59; documento=-3314.59; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 19, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=20173.73; documento=20173.73; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 20, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 20, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 20, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-2347.39; documento=-2347.39; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 20, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=18146.01; documento=18146.01; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 21, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 21, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 21, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-1380.19; documento=-1380.19; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 21, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=16118.29; documento=16118.29; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 22, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 22, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 22, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=-412.99; documento=-412.99; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 22, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=14090.57; documento=14090.57; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 23, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 23, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 23, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=554.21; documento=554.21; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 23, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=12062.85; documento=12062.85; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 24, cobros",
+      "estado": "PASS",
+      "detalle": "calculado=57600.0; documento=57600.00; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 24, pagos",
+      "estado": "PASS",
+      "detalle": "calculado=-56632.80; documento=-56632.80; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 24, saldo sin deuda",
+      "estado": "PASS",
+      "detalle": "calculado=1521.41; documento=1521.41; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Tesorería mes 24, saldo con cobertura",
+      "estado": "PASS",
+      "detalle": "calculado=10035.13; documento=10035.13; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Saldo mínimo con cobertura de los primeros 24 meses",
+      "estado": "PASS",
+      "detalle": "calculado=10035.13; documento=10035.13; tolerancia=0.02"
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "PDF sin errores de campos",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "PDF sin páginas vacías",
+      "estado": "PASS",
+      "detalle": ""
+    },
+    {
+      "ambito": "APF3 adverso",
+      "prueba": "Paginación de la revisión vigente",
+      "estado": "PASS",
+      "detalle": "25"
+    }
+  ]
+}
