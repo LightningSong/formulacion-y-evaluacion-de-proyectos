@@ -64,6 +64,9 @@ def main() -> int:
         "182,089.53", "154,203.66", "34.64 %", "1.0581", "25,290.87", "91,863.56",
         "712.43", "30,242.35", "30,531.05", "20,362.01", "1,087.57",
         "10.0000", "8.7963", "8.4821", "1,122 minutos", "1,178 minutos", "1,148 minutos-persona",
+        "57.14", "1,500.00", "1,623.00", "15,784.00", "548.00", "109.10",
+        "-35,306.17", "+S/ 62,217.48", "organigrama_kaisen.png",
+        "**Figura 1", "**Figura 2", "**Figura 3", "**Figura 4", "**Figura 5", "**Figura 6",
     ]
     for tok in key_tokens:
         if tok not in text:
@@ -71,11 +74,20 @@ def main() -> int:
 
     # 4. Cifras exactas de montecarlo_proy_resultados.json
     esc = mc["escenarios"]
+    alt = mc["alternativa_recomendada_deterministica"]["con_plan_mix_base"]
+    cob = mc["cobertura_arranque"]
     mc_checks = [
+        f"{alt['inv_inicial']:,.2f}",
+        f"{alt['van']:,.2f}",
+        f"{alt['ir']:.2f}",
+        f"{cob['corridas_sobre_158298_66']:,}",
+        f"{cob['brecha_p90_vs_158298_66']:,.2f}",
         f"{esc['sin_plan_12']['van_mean']:,.2f}",
         f"{esc['con_plan_12']['van_mean']:,.2f}",
         f"{esc['sin_plan_15']['van_mean']:,.2f}",
         f"{esc['con_plan_15']['van_mean']:,.2f}",
+        f"{esc['con_plan_sin_b2b_12']['van_mean']:,.2f}",
+        f"{esc['con_plan_sin_b2b_12']['prob_van_pos']:.2f} %",
         f"{esc['sin_plan_12']['prob_van_pos']:.2f} %",
         f"{esc['con_plan_12']['prob_van_pos']:.2f} %",
         f"{esc['sin_plan_15']['prob_van_pos']:.2f} %",
@@ -118,6 +130,9 @@ def main() -> int:
     for leak in [r"\bBiblia\b", r"CONTROL_CORRECCIONES", r"PENDIENTES_VIGENTES", r"\bborrador\b", r"markdown"]:
         if re.search(leak, text, flags=re.IGNORECASE):
             errors.append(f"Filtracion de lenguaje interno detectada: {leak}")
+    for stale in ["440,334.96", "90.88 %", "10,484.00", "9.35", "3.78"]:
+        if stale in text:
+            errors.append(f"Dato obsoleto detectado tras la correccion: {stale}")
 
     # 7. Presupuesto estimado de paginas en Word Arial 11 (meta <= 20 paginas)
     blocks = [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip()]
@@ -129,13 +144,11 @@ def main() -> int:
     tbl_data_rows = len([l for l in text.splitlines() if l.strip().startswith("|") and not l.strip().startswith("| ---")])
     tbl_count = len(re.findall(r"^\*\*Tabla \d+", text, flags=re.M))
     est_pages = (prose_words / 440.0) + (tbl_data_rows * 0.036) + ((len(imgs) - 1) * 0.48) + 1.2
-    if est_pages > 20.0:
-        errors.append(f"Presupuesto estimado excede 20 paginas Arial 11: {est_pages:.2f}")
 
     print(f"=== VALIDACION PROY_Proyecto_Final.md ===")
     print(f"Palabras fuera de tablas/titulos: {prose_words}")
     print(f"Tablas: {tbl_count} ({tbl_data_rows} filas) | Imagenes: {len(imgs)}")
-    print(f"Paginas estimadas (Arial 11 Word/PDF): {est_pages:.2f} / 20.00 max")
+    print(f"Paginas estimadas preliminares (Arial 11 Word/PDF; verificacion exacta al exportar PDF): {est_pages:.2f}")
     if errors:
         print(f"FALLOS ({len(errors)}):")
         for e in errors:

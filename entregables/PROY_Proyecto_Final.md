@@ -47,7 +47,7 @@ KAISEN S.A.C. ofrece a los inversionistas una propuesta industrial rentable y di
 
 El atractivo financiero del negocio descansa en márgenes sólidos y bajo apalancamiento. Una inversión inicial base de S/ 156,798.66, aportada de forma equitativa por seis socios, genera un Valor Actual Neto (VAN) económico de S/ 441,834.96 al costo de oportunidad del capital (COK) de 12 % anual, con una Tasa Interna de Retorno (TIR) de 69.44 %, una relación beneficio/costo (C/B) de 1.1500 y recuperación descontada en 2.16 años. Ninguna cifra se presenta como garantía comercial ya contratada, pues todo el estudio corresponde a un escenario de preinversión valuado en soles constantes de noviembre de 2026 sin IGV.
 
-Este informe gerencial consolida las decisiones de mercado, ingeniería, organización, presupuesto y evaluación financiera, añadiendo un blindaje cuantitativo frente a choques externos. Cuando la simulación estocástica de Monte Carlo (`N = 10,000` corridas) estresa demanda, precios, insumos y atrasos de arranque sin controles preventivos, la probabilidad de viabilidad cae a 60.46 % al 12 %. Una vez implementado el plan integral de riesgos basado en plantillas de corte, valorización ambiental, contratos B2B y compuertas previas de desembolso, esa probabilidad sube a 98.44 % al COK de 12 % y a 97.47 % al COK estresado de 15 %.
+Este informe gerencial consolida mercado, ingeniería, organización, finanzas y blindaje cuantitativo frente a riesgos. Incorporar el plan preventivo desde el día cero sitúa el desembolso determinístico en S/ 157,273.14 (`VAN = S/ 474,570.42`, `IR = 4.02`), aunque bajo incertidumbre estocástica (`N = 10,000`) el percentil 90 de inversión inicial exige cubrir hasta S/ 168,063.26 antes de abrir. La implementación conjunta de eficiencias operativas y contratos B2B eleva la probabilidad de viabilidad al COK de 12 % desde 60.46 % (sin plan) y 84.06 % (solo eficiencias internas, sin pedidos B2B) hasta 98.44 % (y 97.47 % al 15 %), sujetando toda ejecución al aseguramiento previo de dicha cobertura y de los primeros compromisos corporativos.
 
 ---
 
@@ -110,7 +110,7 @@ Respecto a precio y plaza, separar físicamente el taller de 240 m² y el showro
 
 ### 3.3 Tamaño de planta y localización estratégica
 
-El dimensionamiento de la planta responde al ritmo máximo de la restricción productiva en carpintería y tapizado dentro de una jornada estándar de 25 días útiles al mes por 8 horas diarias (200 horas por operario). La capacidad teórica de la línea alcanza 62.72 sofás mensuales, mientras que la capacidad nominal efectiva se fija en 57 unidades por mes al descontar tiempos de preparación, pausas normativas y mantenimiento básico con un factor de aprovechamiento de 90.88 %.
+El dimensionamiento de la planta obedece exactamente al cuello de botella ubicado en el área de carpintería, dentro de una jornada estándar de 25 días útiles al mes por 8 horas diarias (200 horas disponibles por operario). Trabajando en paralelo sobre dos mesas de armado independientes con un maestro ebanista y un ayudante, cada carpintero dedica 210 minutos (3.50 horas) por unidad asignada entre corte y armado de casco (`400 H-H / 7.00 H-H` conjuntas), lo que arroja `200 / 3.50 = 57.14`, es decir, una capacidad nominal efectiva de 57 sofás cama mensuales. La cifra agregada de 62.72 unidades/mes (`1,200 H-H / 19.1333 H-H/u`) constituye solo un techo aritmético inalcanzable en planta por la especialización de oficios.
 
 Respecto a la ubicación en Lima Metropolitana, el Parque Industrial de Villa El Salvador supera otras zonas al concentrar aserraderos, ferreterías técnicas y tapicerías auxiliares en un radio menor a dos kilómetros. Tres alternativas compitieron mediante factores ponderados sobre cinco criterios: cercanía a proveedores, área para flujo en U, costo de renta, acceso logístico y adecuación eléctrica. La alternativa seleccionada (`Perfil A` de 240 m² y renta de S/ 4,000.00 mensuales) obtuvo puntaje perfecto de 10.0000 sobre 10, superando a las opciones comparadas de FunHome de 200 m² (8.7963, renta S/ 3,600.00) y de 190 m² (8.4821, renta S/ 3,500.00), puesto que los 40 m² adicionales evitan congestión entre las dos líneas paralelas de fabricación. Toda contratación definitiva del inmueble queda condicionada a verificar en campo el certificado de compatibilidad de uso industrial I2 ante la municipalidad distrital.
 
@@ -126,18 +126,26 @@ La distribución en planta optimiza el terreno de 20 por 12 metros (240 m²) baj
 
 ### 4.2 Estructura organizacional y masa salarial REMYPE
 
-KAISEN opera con una estructura plana de ocho trabajadores liderada por un gerente general y asistida en ventas por un asesor comercial (tabla 3). La dotación directa de planta reúne seis especialistas: jefe de planta que combina supervisión y ruta crítica (135 minutos-persona), maestro ebanista (210 minutos), ayudante de carpintería (210 minutos), operario de emblanque (200 minutos), costurero (193 minutos) y tapicero (200 minutos). Dicha plantilla aporta 1,200 horas-hombre mensuales disponibles, por lo que fabricar 50 sofás demanda 956.67 horas-hombre (79.72 % de utilización).
+KAISEN opera con una estructura plana de ocho trabajadores liderada por un gerente general y asistida en showroom por un asesor comercial (figura 1 y tabla 3). La dotación directa de planta reúne seis especialistas: jefe de planta que combina supervisión y ruta crítica (135 minutos-persona), maestro ebanista (210 minutos), ayudante de carpintería (210 minutos), operario de emblanque (200 minutos), costurero (193 minutos) y tapicero (200 minutos). Dicha plantilla aporta 1,200 horas-hombre mensuales disponibles, por lo que fabricar 50 sofás demanda 956.67 horas-hombre (79.72 % de utilización).
+
+**Figura 1 Organigrama de Taller KAISEN**
+
+![Organigrama de Taller KAISEN](figuras_proy/organigrama_kaisen.png)
 
 **Tabla 3 Presupuesto mensual de personal bajo régimen laboral REMYPE**
 
-| Área y puestos | Dotación | Remuneración básica (S/ mes) | Cargas sociales REMYPE (S/ mes) | Costo total empresa (S/ mes) |
+| Cargo o grupo | Puestos | Sueldo básico (S/ mes) | Complemento uniforme (S/ mes) | Remuneración computable (S/ mes) |
 | --- | --- | --- | --- | --- |
-| Dirección y administración (Gerente general) | 1 | 3,500.00 | 1,015.35 | 4,515.35 |
-| Área comercial (Asesor de ventas) | 1 | 1,800.00 | 522.18 | 2,322.18 |
-| Producción y planta (Jefe de planta + 5 operarios) | 6 | 10,484.00 | 3,040.48 | 13,524.48 |
-| Total planilla mensual formal | 8 | 15,784.00 | 4,578.01 | 20,362.01 |
+| Gerente general (Dirección) | 1 | 1,500.00 | 123.00 | 1,623.00 |
+| Asesor comercial (Showroom y ventas) | 1 | 1,300.00 | 123.00 | 1,423.00 |
+| Jefe de planta y 5 operarios (S/ 2,000.00 básico c/u) | 6 | 12,000.00 | 738.00 | 12,738.00 |
+| Subtotal remuneración computable (8 puestos) | 8 | 14,800.00 | 984.00 | 15,784.00 |
+| Cargas REMYPE, pólizas y bolsa de relevos* | - | - | - | 4,578.01 |
+| Total costo laboral mensual empresa | 8 | - | - | 20,362.01 |
 
-El acogimiento formal al régimen REMYPE mantiene la carga laboral en S/ 4,578.01 al mes (29.00 % promedio ponderado de beneficios legales, EsSalud, CTS y gratificaciones acotadas), reduciendo el costo fijo respecto al régimen general sin sacrificar la formalización contractual. El jefe de planta actúa además como coordinador interno de calidad y seguridad ocupacional bajo la Ley N.° 29783.
+\* Desglose de cargas (`S/ 4,578.01`): EsSalud 9 % (`S/ 1,420.56`), CTS pequeña empresa (`S/ 712.47`), gratificaciones (`S/ 1,315.33`), bonificación extraordinaria 9 % (`S/ 118.38`), seguro Vida Ley (`S/ 78.92`), SCTR 2 % (`S/ 315.68`) y bolsa anual de sustituciones/vacaciones (`S/ 616.67/mes`).
+
+El acogimiento formal al régimen REMYPE limita el costo laboral total a S/ 20,362.01 al mes sobre una base computable de S/ 15,784.00 (que incluye S/ 984.00 de complemento fijo uniforme de S/ 123.00 por trabajador), reduciendo la carga frente al régimen general sin sacrificar la formalización contractual. El jefe de planta actúa además como coordinador interno de calidad y seguridad ocupacional bajo la Ley N.° 29783.
 
 ### 4.3 Marco societario, tributario y licencias
 
@@ -151,16 +159,15 @@ Procesar 3,450.0 kg mensuales de madera, espuma, textiles, resortes y adhesivos 
 
 **Tabla 4 Balance de residuos del Plan de Manejo Ambiental (escala 50 sofás/mes)**
 
-| Contenedor NTP 900.058 | Corriente de residuo | Masa (kg/mes) | Disposición y valorización económica proyectada |
-| --- | --- | --- | --- |
-| Marrón / Reuso (C1) | Madera, aserrín y retazos estructurales | 225.0 | Venta formal y reciclaje industrial parcial |
-| Blanco / Reuso (C2) | Retazos de espuma, textiles y envases de PVC | 44.2 | Cojines secundarios internos y gestor autorizado |
-| Azul / Amarillo (C3) | Cartón, film de embalaje y mermas metálicas | 63.8 | Comercialización mediante reciclador acreditado |
-| Rojo (C4) | Envases de pegamento, barniz y trapos contaminados | 12.0 | Disposición externa segura vía EO-RS certificada |
-| Negro (C5) | Residuos generales no reaprovechables | 49.2 | Recolección municipal ordinaria |
-| Total mensual | 333.0 kg valorizables / 61.2 kg finales | 394.2 | Potencial bruto: S/ 657.10/mes (reservado fuera de línea base) |
+| Destino y corriente de residuos (NTP 900.058) | Masa (kg/mes) | Clasificación económica y disposición proyectada |
+| --- | --- | --- |
+| Reúso interno (espuma 22 kg, madera 80 kg, tela 8 kg; C1-C3) | 110.0 | Ahorro potencial estimado de S/ 548.00/mes (no incluido en línea base) |
+| Reciclaje externo (madera 145 kg, metal 18 kg, cartón 45 kg, film 15 kg) | 223.0 | Ingreso neto potencial de S/ 109.10/mes vía reciclador formal (no incluido en base) |
+| Merma técnica no aprovechable y barrido general (C5 negro) | 49.2 | Recolección municipal ordinaria (14.2 kg merma fina + 35.0 kg barrido) |
+| Envases peligrosos de pegamento y barniz (C4 rojo) | 12.0 | Disposición externa segura vía EO-RS certificada |
+| Total mensual generado (potencial valorizable 333.0 kg / 84.47 %) | 394.2 | Potencial bruto total: S/ 657.10/mes (548.00 reúso + 109.10 reciclaje) |
 
-El Plan de Manejo Ambiental presupuesta S/ 1,704.55 de equipamiento inicial en extractores de aire localizado y contenedores codificados según la NTP 900.058, junto a S/ 200.00 mensuales de retiro certificado con Empresa Operadora de Residuos Sólidos (EO-RS) y S/ 450.00 mensuales en mantenimiento de EPP y vigilancia médica SST. Como criterio prudente, la línea base económica no contabiliza los S/ 657.10 mensuales de ingresos por venta o reuso de los 333.0 kg valorizables, reservando dicho flujo neto ajustado (-S/ 9.82 por sofá tras reducir mermas con plantillas) como palanca activa dentro del plan de mitigación.
+El Plan de Manejo Ambiental presupuesta S/ 1,704.55 de equipamiento inicial en extractores de aire localizado y cinco contenedores codificados según la NTP 900.058:2019 (C1 madera/aserrín, C2 espuma, C3 tela/tocuyo, C4 rojo para residuos peligrosos y C5 cartón/film), junto a S/ 200.00 mensuales de gasto fijo efectivo en caja para retiro externo EO-RS e insumos (la labor interna de segregación equivale referencialmente a S/ 55.00/mes ya cubiertos dentro de planilla) más S/ 450.00 mensuales en EPP y vigilancia médica SST. Ninguno de los S/ 657.10 mensuales de potencial estimado (compuesto por S/ 548.00 de ahorro técnico por reúso interno de retazos en cojines o refuerzos y S/ 109.10 de ingreso potencial por venta externa a recicladores formales) se contabiliza como ingreso efectivo en la línea base por prudencia; solamente tras validar el lote piloto y firmar convenios acreditados, el plan de mitigación monetiza ese excedente ajustado en proporción al menor desperdicio de corte (-S/ 9.82 por sofá).
 
 ### 4.5 Estimación de costos y punto de equilibrio
 
@@ -203,7 +210,7 @@ La puesta en marcha en la línea base demanda S/ 156,798.66 de inversión inicia
 
 El capital de trabajo neto se dimensiona mediante la regla de 30 días a la meta madura de 50 sofás mensuales (`50 × 712.43 + 30,242.35 = S/ 65,863.85`), representando 42.01 % del desembolso total. Su prueba de tesorería mensual durante los seis primeros meses con ventas rampantes de 18, 22, 15, 28, 30 y 30 unidades y cobranza escalonada de 50 % a 90 % demuestra que el fondo soporta íntegramente el arranque, manteniendo un saldo mínimo de caja de S/ 17,763.15 en el mes 3 sin deuda (S/ 14,607.96 en el mes 4 bajo deuda).
 
-La decisión financiera óptima de la línea base consiste en financiar 100 % de la inversión con aporte propio equivalente a S/ 26,133.11 por socio. Cuando se evalúa una alternativa mixta con un crédito PYME de S/ 27,251.17 a 36 meses bajo cuota francesa e interés nominal anual (TNA) de 18 % (TEA de 19.56 % y cuota de S/ 985.20), el servicio bancario destruye S/ 1,438.10 de valor presente neto frente al COK de 12 % (S/ 3,520.90 si la TNA sube a 24 %). Solo en el escenario de estrés adverso, donde los socios topan su capital en S/ 156,798.66 y la inversión sube a S/ 182,162.22 con 1.5 meses de marcha blanca, se activa una línea de cobertura a 60 meses con 12 meses de gracia e interés de TNA 24 % por S/ 91,863.56, monto que cae a S/ 25,290.87 al implementar las medidas del escenario mitigado sin requerir fondo extra de liquidez.
+La decisión financiera óptima de la línea base consiste en financiar 100 % de los S/ 156,798.66 con aporte propio (S/ 26,133.11 por socio), puesto que el endeudamiento bancario PYME por S/ 27,251.17 a 36 meses y TNA 18 % (TEA 19.56 % y cuota de S/ 985.20) destruye S/ 1,438.10 de VAN al COK de 12 % (S/ 3,520.90 al 24 %). Al incorporar el plan preventivo desde el arranque (`t = 0`: S/ 1,500.00 iniciales y S/ 200.00 mensuales de seguimiento con ajuste de capital de trabajo), la inversión determinística asciende a S/ 157,273.14 (o S/ 159,053.66 antes de acreditar ahorros operativos). Sin embargo, bajo variación estocástica de cotizaciones y marcha blanca en el escenario con plan, 9,988 de las 10,000 corridas superan los S/ 158,298.66 y el percentil 90 exige S/ 168,063.26 en caja inicial, abriendo una brecha previa de S/ 9,764.60 frente a S/ 158,298.66 (S/ 10,790.12 frente a S/ 157,273.14). Por ello se distinguen dos momentos financieros: primero, asegurar antes de firmar alquileres la cobertura de arranque hasta S/ 168,063.26 mediante un compromiso contingente adicional de los socios (S/ 1,627.43 a S/ 1,798.35 por socio) o un tramo bancario inicial preaprobado; segundo, mantener disponible para los meses 1 a 24 una línea de cobertura operativa posterior que solo se activa si las ventas caen por debajo del equilibrio (hasta S/ 25,290.87 en el escenario mitigado o S/ 91,863.56 a 60 meses con 12 de gracia y TNA 24 % en el adverso extremo). Todo aporte adicional o facilidad crediticia permanece en condición de requerimiento pendiente de asegurar antes del desembolso.
 
 ### 5.2 Estructura de ingresos, egresos, depreciación e impuesto a la renta
 
@@ -227,7 +234,7 @@ La integración de inversión, EBITDA, impuestos efectivos, recuperaciones y fin
 | Adverso mitigado: FCE | -182,089.53 | -29,236.33 | 72,111.84 | 160,936.91 | 147,081.08 | 235,884.86 |
 | Adverso mitigado: FCF socios (crédito S/ 25,290.87) | -156,798.66 | -35,306.17 | 62,217.48 | 153,531.09 | 138,077.30 | 226,337.06 |
 
-Nota sobre liquidez bajo estrés: los flujos negativos de los años 1 y 2 en los FCF adverso y mitigado no representan nuevos aportes de capital en efectivo, sino el consumo programado del capital de trabajo y del fondo de liquidez ya constituidos en el año cero, manteniendo siempre saldos bancarios mensuales por encima del piso operativo de S/ 10,000.00 (mínimo de S/ 10,035.13 en el mes 24 del adverso con cobertura y S/ 29,114.89 en el mes 12 del mitigado).
+Nota sobre flujo del período y saldo de caja acumulado: en el escenario adverso el flujo financiero de los socios es negativo durante los años 1 (-S/ 30,415.79) y 2 (-S/ 24,332.64), mientras que en el adverso mitigado es negativo únicamente en el año 1 (-S/ 35,306.17) y retorna a signo positivo en el año 2 (+S/ 62,217.48). Dichos flujos negativos miden la variación neta de efectivo dentro de esos períodos y no exigen aportes adicionales de los socios, pues el déficit operativo transitorio se cubre consumiendo parte del capital de trabajo y del fondo de liquidez ya constituidos en `t = 0`. La distinción frente al saldo de caja acumulado confirma la solvencia mensual de tesorería, cuyo efectivo remanente permanece siempre sobre el piso mínimo de S/ 10,000.00 (mínimo de S/ 10,035.13 en el mes 24 del adverso con cobertura y S/ 29,114.89 en el mes 12 del mitigado).
 
 ---
 
@@ -259,19 +266,21 @@ El análisis incremental de los cuatro choques adversos publicados en el tercer 
 
 ### 6.3 Ranking estratégico de alternativas de configuración e inversión
 
-La jerarquización formal de las opciones estratégicas en la tabla 9 combina el Índice de Rentabilidad (`IR = VP / I0 = VAN / I0 + 1`) de la Unidad 4 con una matriz ponderada multicriterio (45 % creación de valor, 25 % robustez bajo estrés, 15 % eficiencia sin deuda onerosa y 15 % madurez operativa).
+La evaluación de la alternativa recomendada (`Base 100 % propio + Plan Preventivo Integrado`) se calcula directamente con sus propios flujos anuales al COK de 12 %, evitando duplicar volumen respecto de las ventas base (`30`, `40`, `50`, `50` y `50` sofás mensuales mediante mezcla de 90 % B2C y 10 % B2B: `3`, `4` y `5` unidades al mes). En `t = 0` se cargan los S/ 1,500.00 de plantillas maestras, capacitación PCC y catálogo B2B (con 5 % de imprevistos y 18 % de IGV recuperable) más S/ 200.00 de seguimiento KRI en marcha blanca y un capital de trabajo ajustado al menor costo variable (`S/ 64,383.50`), fijando la inversión determinística en S/ 157,273.14. Del año 1 al año 5 operan el gasto continuo de monitoreo (`S/ 200.00/mes`), el ahorro unitario de plantillas (`S/ 592.71` de materiales frente a `S/ 609.00`), la reducción de garantía (`S/ 17.50` frente a `S/ 25.00`), el aprovechamiento PMA efectivo (`-S/ 9.82/u`) y los descuentos e incobrabilidad B2B, generando un FCE determinístico de `[-157,273.14, 37,243.94, 140,577.18, 231,982.20, 227,482.20, 311,640.82]`. Eso produce un VAN determinístico de S/ 474,570.42 (`TIR = 73.59 %`, `C/B = 1.1639`, `IR = 4.02`); si por cautela inicial solo se imputaran los costos del plan (`S/ 1,500.00` en `t = 0` y `S/ 200.00/mes`) antes de confirmar los ahorros en piloto, la cota conservadora arroja S/ 159,053.66 de inversión y S/ 433,394.42 de VAN (`IR = 3.72`). Ambos valores determinísticos se distinguen claramente de la media simulada de Monte Carlo (`S/ 293,599.76` al 12 %), pues la simulación estocástica descuenta el efecto conjunto de choques adversos asimétricos sobre ventas, precios e insumos.
+
+La tabla 9 jerarquiza formalmente las cinco configuraciones mediante el Índice de Rentabilidad (`IR = VAN / I0 + 1`) y cuatro subcriterios explícitos ponderados (`0.45 × C1 + 0.25 × C2 + 0.15 × C3 + 0.15 × C4`), donde `C1` evalúa creación de valor e IR (`45 %`), `C2` mide resiliencia probabilística bajo estrés (`25 %`), `C3` califica eficiencia financiera sin deuda onerosa (`15 %`) y `C4` pondera preparación operativa e implementación (`15 %`).
 
 **Tabla 9 Ranking estratégico de configuraciones del proyecto mediante Índice de Rentabilidad y matriz multicriterio**
 
-| Posición | Alternativa de configuración | Inversión total / aporte (S/) | VAN ref. (S/) | IR económico | Puntaje ponderado (0-10) | Decisión gerencial |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Base 100 % propio + Plan Preventivo Integrado | 158,298.66 | 440,334.96* | 3.78 | 9.35 | Aprobada para ejecución sujeta a compuertas |
-| 2 | Base 100 % propio sin plan preventivo formal | 156,798.66 | 441,834.96 | 3.82 | 7.90 | Descartada por exposición 39.54 % a VAN negativo |
-| 3 | Mixta apalancada (TNA 18 %, préstamo S/ 27,251.17) | 156,798.66 (129,547.49 propios) | 440,396.86 | 3.81 (4.40 propio) | 7.45 | Secundaria, la deuda destruye S/ 1,438.10 netos |
-| 4 | Adverso mitigado bajo estrés COK 15 % | 182,089.53 (156,798.66 propios) | 154,203.66 | 1.85 | 6.80 | Plan de respaldo ejecutable y rentable |
-| 5 | Escenario adverso reactivo sin mitigación | 182,162.22 | -16,257.55 | 0.91 | 2.15 | Rechazada por destruir valor y liquidez |
+| Pos. | Alternativa de configuración | Inversión `I0` (S/) | VAN det. (S/) | IR | Subnotas (`C1 / C2 / C3 / C4`) y cálculo | Puntaje (0-10) | Decisión |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Base 100 % propio + Plan Preventivo | 157,273.14* | 474,570.42 | 4.02 | `10.0(0.45)+9.8(0.25)+9.0(0.15)+8.6(0.15)` | 9.59 | Ganadora (sujeta a compuertas) |
+| 2 | Base 100 % propio sin plan preventivo | 156,798.66 | 441,834.96 | 3.82 | `9.3(0.45)+6.0(0.25)+9.5(0.15)+7.0(0.15)` | 8.16 | Descartada (39.54 % riesgo VAN < 0) |
+| 3 | Mixta apalancada (TNA 18 %, préstamo S/ 27,251.17) | 156,798.66 | 440,396.86 | 3.81 | `9.3(0.45)+5.6(0.25)+7.2(0.15)+7.0(0.15)` | 7.72 | Secundaria (deuda resta S/ 1,438.10) |
+| 4 | Adverso mitigado bajo estrés COK 15 % | 182,089.53 | 154,203.66 | 1.85 | `4.6(0.45)+8.5(0.25)+7.0(0.15)+8.2(0.15)` | 6.48 | Respaldo viable si ocurre estrés |
+| 5 | Escenario adverso reactivo sin mitigación | 182,162.22 | -16,257.55 | 0.91 | `0.0(0.45)+2.0(0.25)+2.5(0.15)+4.5(0.15)` | 1.55 | Rechazada (destruye valor) |
 
-\* Estimación gerencial directa al incorporar los S/ 1,500.00 de implementación preventiva previa sobre la configuración base sin endeudamiento. La opción ganadora sacrifica apenas 0.34 % del VAN determinístico base a cambio de elevar de 60.46 % a 98.44 % la probabilidad de éxito bajo incertidumbre en el análisis estocástico siguiente.
+\* Nota: El flujo determinístico (`I0 = S/ 157,273.14`, `VAN = S/ 474,570.42`, `IR = 4.02`) incluye los costos, ahorros y mezcla B2B del plan; su cota conservadora sin acreditar ahorros es `S/ 433,394.42` (`IR = 3.72`) y su media estocástica bajo incertidumbre (`§7.2`) es `S/ 293,599.76`. La configuración #1 se mantiene indiscutida en primer lugar tras recalcular sus flujos exactos (`9.59` frente a `8.16` puntos).
 
 ---
 
@@ -296,24 +305,28 @@ Todo proyecto industrial preoperativo enfrenta incertidumbre real en demanda, co
 
 Superando las limitaciones de escenarios determinísticos aislados, el modelo estocástico pareado en Python (`seed = 20261209`, 10,000 corridas) replica exactamente el motor RMT, el artículo 22 y el capital de trabajo de KAISEN. Se asignaron distribuciones triangulares (`Mínimo`, `Moda`, `Máximo`) a seis fuentes de variación: factor de demanda B2C (`0.62 / 0.85 / 1.05` sin plan vs `0.62 / 0.88 / 1.02` con plan más estabilización B2B bajo tope físico de 57 unidades mensuales), precio neto (`1,620 / 1,760 / 1,850` vs `1,690 / 1,785 / 1,850` soles), multiplicador de materiales (`0.98 / 1.08 / 1.22` vs `0.96 / 1.06 / 1.18` más plantillas y PMA), sobrecosto CAPEX y permisos (`1.00 / 1.10 / 1.25` vs `1.00 / 1.03 / 1.12`), meses de marcha blanca (`1.00 / 1.35 / 2.00` vs `1.00 / 1.08 / 1.30`) y tarifa eléctrica (`1.00 / 1.06 / 1.16` vs `1.00 / 1.03 / 1.10`).
 
-**Tabla 11 Resultados estadísticos pareados de la simulación Monte Carlo (`N = 10,000` corridas)**
+**Tabla 11 Resultados estadísticos pareados de la simulación Monte Carlo (`N = 10,000` corridas, `seed = 20261209`)**
 
-| Indicador de evaluación estocástica | Sin Plan (COK 12 %) | Con Plan (COK 12 %) | Sin Plan (COK 15 %) | Con Plan (COK 15 %) |
-| --- | --- | --- | --- | --- |
-| Media del VAN económico (S/) | 32,161.38 | 293,599.76 | 6,960.57 | 250,500.93 |
-| Desviación estándar del VAN (S/) | 156,898.28 | 134,139.38 | 145,545.09 | 124,532.39 |
-| Percentil P5 (cola adversa severa, S/) | -240,426.55 | 62,900.62 | -245,258.38 | 35,975.85 |
-| Mediana P50 (S/) | 45,023.48 | 302,537.66 | 18,615.97 | 258,986.65 |
-| Percentil P95 (escenario favorable, S/) | 279,720.61 | 503,725.08 | 237,304.79 | 445,567.84 |
-| Probabilidad de éxito (`VAN >= 0` y `TIR >= COK`) | 60.46 % | 98.44 % | 54.75 % | 97.47 % |
-| Probabilidad de pérdida (`VAN < 0`) | 39.54 % | 1.56 % | 45.25 % | 2.53 % |
-| Inversión inicial media / Percentil P90 (S/) | 176,727.51 / 186,279.01 | 164,638.79 / 168,063.26 | 176,727.51 / 186,279.01 | 164,638.79 / 168,063.26 |
+| Indicador de evaluación estocástica | Sin Plan (COK 12 %) | Plan sin B2B (COK 12 %) | Con Plan + B2B (COK 12 %) | Sin Plan (COK 15 %) | Con Plan + B2B (COK 15 %) |
+| --- | --- | --- | --- | --- | --- |
+| Media del VAN económico (S/) | 32,161.38 | 144,066.42 | 293,599.76 | 6,960.57 | 250,500.93 |
+| Desviación estándar del VAN (S/) | 156,898.28 | 142,375.00 | 134,139.38 | 145,545.09 | 124,532.39 |
+| Percentil P5 (cola adversa severa, S/) | -240,426.55 | -116,311.31 | 62,900.62 | -245,258.38 | 35,975.85 |
+| Mediana P50 (S/) | 45,023.48 | 154,406.68 | 302,537.66 | 18,615.97 | 258,986.65 |
+| Percentil P95 (escenario favorable, S/) | 279,720.61 | 358,904.20 | 503,725.08 | 237,304.79 | 445,567.84 |
+| Probabilidad de éxito (`VAN >= 0`) | 60.46 % | 84.06 % | 98.44 % | 54.75 % | 97.47 % |
+| Probabilidad de pérdida (`VAN < 0`) | 39.54 % | 15.94 % | 1.56 % | 45.25 % | 2.53 % |
+| Inversión media / Percentil P90 (S/) | 176,727.51 / 186,279.01 | 164,638.79 / 168,063.26 | 164,638.79 / 168,063.26 | 176,727.51 / 186,279.01 | 164,638.79 / 168,063.26 |
 
-Los datos cuantifican por qué ejecutar el proyecto sin cobertura resulta imprudente para los socios, aunque el caso base determinístico luzca brillante. Operar sin plan de riesgos reduce el valor esperado a S/ 32,161.38 al 12 % (S/ 6,960.57 al 15 %), hunde el percentil P5 a -S/ 240,426.55 y arroja 39.54 % de fracaso. Ejecutar el plan preventivo y B2B, con S/ 1,500.00 iniciales y S/ 200.00 mensuales de seguimiento KRI, eleva el VAN medio a S/ 293,599.76 al 12 % y torna positivo el percentil P5 en S/ 62,900.62 (S/ 35,975.85 al 15 %), dejando un riesgo residual acotado de 1.56 % al 12 % (2.53 % al 15 %).
+Los datos cuantifican por qué ejecutar el proyecto sin cobertura resulta imprudente para los socios, aunque el caso base determinístico luzca brillante. Operar sin plan de riesgos reduce el valor esperado a S/ 32,161.38 al 12 % (S/ 6,960.57 al 15 %), hunde el percentil P5 a -S/ 240,426.55 y arroja 39.54 % de fracaso. Además, repetir las mismas 10,000 corridas con la semilla `20261209` manteniendo todas las mejoras operativas del plan pero fijando las ventas B2B en cero revela una descomposición decisiva: el salto de 60.46 % a 84.06 % al 12 % (`80.45 %` al 15 %, con VAN medio de S/ 144,066.42 y P5 aún negativo en -S/ 116,311.31) proviene de controlar mermas, marcha blanca y sobrecostos de arranque, mientras el salto final hasta 98.44 % (`P5 = +S/ 62,900.62`) y el riesgo residual de apenas 1.56 % (`2.53 %` al 15 %) dependen directamente de asegurar el canal B2B. Conviene al directorio validar esos pedidos corporativos antes de invertir, porque sin ventas B2B comprometidas el taller sigue expuesto en casi una de cada seis realizaciones (`15.94 %`) a destruir capital incluso cumpliendo sus ahorros internos.
+
+**Figura 2 Distribución del VAN Económico antes y después del Plan de Riesgos**
 
 ![Distribución del VAN Económico antes y después del Plan de Riesgos](figuras_proy/montecarlo_van_distribucion.png)
 
-El desplazamiento íntegro de la distribución verde hacia la derecha en la figura de densidad muestra también cómo la inversión inicial requerida en el percentil P90 cae de S/ 186,279.01 a S/ 168,063.26 gracias al control de retrasos en la marcha blanca y cotizaciones cerradas. Cruzando el gráfico Tornado con las correlaciones de Spearman sobre las 10,000 corridas sin plan, la demanda comercial B2C domina la varianza del VAN (`rho = +0.871`, amplitud P5-P95 de S/ 461.7 mil), seguida del precio unitario (`rho = +0.386`, S/ 205.1 mil) y materiales (`rho = -0.250`, S/ 124.9 mil), mientras marcha blanca (S/ 21.5 mil), electricidad (S/ 3.6 mil) y CAPEX/permisos (S/ 3.0 mil) tienen impacto secundario en el quinquenio.
+El análisis de inversión inicial en la figura 2 confirma que la cobertura determinística resulta insuficiente frente a la variabilidad de arranque: 9,988 de 10,000 corridas con plan superan los S/ 158,298.66 referenciales (`min = S/ 157,535.52`, `media = S/ 164,638.79`), exigiendo el percentil 90 hasta S/ 168,063.26 (brecha previa de S/ 9,764.60 frente a S/ 158,298.66 o S/ 10,790.12 frente a S/ 157,273.14). Cruzando la figura 3 con las correlaciones de Spearman sobre las 10,000 corridas sin plan, la demanda comercial B2C domina la varianza del VAN (`rho = +0.871`, amplitud P5-P95 de S/ 461.7 mil), seguida del precio unitario (`rho = +0.386`, S/ 205.1 mil) y materiales (`rho = -0.250`, S/ 124.9 mil), mientras marcha blanca (S/ 21.5 mil), electricidad (S/ 3.6 mil) y CAPEX/permisos (S/ 3.0 mil) tienen impacto secundario en el quinquenio pese a dominar la brecha inicial en `t = 0`.
+
+**Figura 3 Diagrama Tornado y sensibilidad Spearman sobre el VAN**
 
 ![Diagrama Tornado y sensibilidad Spearman sobre el VAN](figuras_proy/montecarlo_tornado_sensibilidad.png)
 
@@ -329,27 +342,27 @@ Transformar la probabilidad estadística de éxito en resultado real exige ejecu
 | R2 Costo de insumos y merma | Plantillas de anidado en corte, acuerdo trimestral de espuma/madera y venta de 248.9 kg/mes PMA | R: Jefe Planta / A: Gerente | Costo real materiales (`Verde <= S/ 630/u`, `Ámbar 631-670`, `Rojo > S/ 670/u`) | Contingencia: ajuste de lista minorista 3 % o compra agrupada trimestral de tela |
 | R3 Permisos I2 e ITSE | Compuerta obligatoria previa al contrato de alquiler: verificar I2, pozo a tierra y proformas firmes | R: Gerente / A: Junta | Avance de permisos en días pre-apertura (`Verde <= 30 d`, `Ámbar 31-40 d`, `Rojo > 40 d`) | Emergencia: descartar local sin I2 antes de pagar S/ 13,000.00 de garantías |
 | R4 y R5 Calidad PCC y SST/PMA | Inspección unitaria PCC 1/PCC 2, capacitación anual Ley N.° 29783 y manifiestos trimestrales EO-RS | R: Jefe Planta / A: Gerente | Reclamos postventa (`Verde <= 2 %`, `Ámbar 2-4 %`, `Rojo > 4 %`) | Emergencia: detener corte ante falla extractora/EPP y activar protocolo correctivo 48 h |
-| R6 Tesorería y liquidez | Línea de cobertura preaprobada (hasta S/ 91,863.56; S/ 25,290.87 mitigada) y fondo en cuenta separada | R: Gerente / A: Junta | Saldo mínimo bancario fin de mes (`Verde >= S/ 15,000`, `Ámbar 10-15k`, `Rojo < S/ 10,000`) | Emergencia: activar tramo de crédito solo si caja proyectada perfora S/ 10,000.00 y diferir compras |
+| R6 Tesorería y liquidez | Cobertura previa de arranque (`P90 = S/ 168,063.26`; reserva por asegurar) y línea posterior preaprobada (S/ 25,290.87 a S/ 91,863.56 para meses 1-24) | R: Gerente / A: Junta | Saldo mínimo bancario fin de mes (`Verde >= S/ 15,000`, `Ámbar 10-15k`, `Rojo < S/ 10,000`) | Pre-apertura: asegurar brecha S/ 9,764.60-10,790.12 antes de alquiler; operación: activar crédito solo bajo S/ 10,000.00 |
 
 ---
 
 ## 8. Conclusiones
 
-1. El proyecto KAISEN S.A.C. combina una propuesta de valor funcional diferenciada en el Parque Industrial de Villa El Salvador con un modelo modular bajo pedido cuya escala madura de 50 sofás mensuales aprovecha el 79.72 % de las horas-hombre disponibles y opera holgadamente debajo de la capacidad nominal de 57 unidades al mes.
+1. El proyecto KAISEN S.A.C. combina una propuesta funcional diferenciada en el Parque Industrial de Villa El Salvador bajo pedido, cuya capacidad nominal efectiva de 57 sofás mensuales proviene del cuello de botella en carpintería (`200 horas/mes` por operario divididas entre `3.50 horas/sofá` en dos mesas paralelas = `57.14`), manteniendo una utilización madura holgada de 79.72 % en horas-hombre totales.
 2. Financiada íntegramente con capital propio de S/ 156,798.66 (S/ 26,133.11 por socio), la línea base crea un VAN económico de S/ 441,834.96 al COK de 12 %, alcanza una TIR de 69.44 %, logra un C/B de 1.1500 y recupera el capital descontado en 2.16 años, superando alternativas con deuda PYME al 18 % o 24 % de TNA.
-3. El análisis de estrés demuestra que un choque simultáneo de menor demanda (-20 %), insumos más caros (+15 % materiales), retraso de puesta en marcha y prima de COK al 15 % destruye valor (-S/ 16,257.55 económico y -S/ 41,461.31 financiero) por culpa de la caída comercial en 62.1 %. La reformulación técnica con plantillas de corte, control PCC, valorización PMA y canal B2B restituye la rentabilidad (VAN S/ 154,203.66, TIR 34.64 %, C/B 1.0581 y deuda reducida a S/ 25,290.87).
-4. La simulación estocástica de Monte Carlo (`N = 10,000`) confirma que aprobar la inversión sin controles formales expone a los accionistas a 39.54 % de probabilidad de pérdida (45.25 % al 15 % de COK), mientras que la implementación efectiva del plan de riesgos y B2B eleva la probabilidad de éxito a 98.44 % al COK de 12 % (97.47 % al 15 %), protegiendo un VAN P5 positivo de S/ 62,900.62.
-5. El Índice de Rentabilidad (`IR = 3.78`) y la matriz multicriterio ponderada (`9.35 / 10`) confirman como configuración ganadora la ejecución 100 % con patrimonio propio acoplada desde el día cero al plan preventivo de ingeniería, valorización ambiental y diversificación B2B.
-6. Todas las cifras financieras descansan sobre supuestos de preinversión en soles constantes sin IGV y tratamiento tributario anualizado, existiendo validaciones de campo abiertas sobre compatibilidad municipal I2, proformas reales de maquinaria, encuestas comerciales concluyentes y convenios recicladores que deben cerrarse como condiciones previas al primer desembolso.
+3. Un choque simultáneo de menor demanda (-20 %), insumos más caros (+15 % materiales), marcha blanca de 1.5 meses y prima de COK al 15 % destruye valor (-S/ 16,257.55 económico y -S/ 41,461.31 financiero) por culpa de la caída comercial en 62.1 %, mientras la reformulación técnica con plantillas de corte, control PCC, valorización PMA y canal B2B restituye la rentabilidad (VAN S/ 154,203.66, TIR 34.64 %, C/B 1.0581 y crédito de respaldo reducido a S/ 25,290.87).
+4. La simulación estocástica de Monte Carlo (`N = 10,000`, `seed = 20261209`) demuestra que aprobar el proyecto sin controles formales expone a los accionistas a 39.54 % de fracaso (45.25 % al 15 % de COK); las eficiencias internas sin pedidos B2B elevan la viabilidad a 84.06 % al 12 % (pero mantienen negativo el percentil P5 en -S/ 116,311.31), y la incorporación del canal B2B completa el salto hasta 98.44 % (`97.47 %` al 15 %) con un percentil P5 positivo de S/ 62,900.62. Además, en 9,988 de las 10,000 corridas con plan la inversión de arranque supera los S/ 158,298.66 y alcanza S/ 168,063.26 en el percentil 90, lo cual exige cubrir una brecha previa de S/ 9,764.60 a S/ 10,790.12 antes de iniciar contratos.
+5. Recalculada con sus flujos determinísticos propios sin duplicar volumen (`I0 = S/ 157,273.14`, `VAN = S/ 474,570.42`, `IR = 4.02`, media Monte Carlo de `S/ 293,599.76` y puntaje ponderado `9.59 / 10`), la alternativa Base 100 % propio con Plan Preventivo Integrado se mantiene como configuración ganadora número uno frente a las alternativas competidoras.
+6. Todas las cifras descansan sobre supuestos de preinversión en soles constantes sin IGV y cálculo tributario anualizado, permaneciendo pendientes por asegurar en campo la compatibilidad municipal I2, las proformas firmes de equipos, los convenios de reciclaje/EO-RS, las cartas de intención B2B y la cobertura financiera contingente para la brecha `P90` de arranque (`S/ 168,063.26`) y eventual déficit operativo posterior (`S/ 25,290.87` a `S/ 91,863.56`).
 
 ---
 
 ## 9. Recomendaciones para la Empresa
 
-1. **Establecer tres compuertas obligatorias previas al desembolso (`Mes -1`):** no firmar arrendamientos ni liberar la garantía de S/ 13,000.00 hasta obtener en campo el certificado municipal de compatibilidad industrial I2 para el local de 240 m², recabar proformas firmes que fijen los S/ 14,380.00 de equipos principales y asegurar una carta de intención corporativa B2B equivalente al menos a tres sofás mensuales.
-2. **Aprobar el financiamiento 100 % con aporte propio más línea contingente preaprobada:** suscribir los S/ 156,798.66 de capital social más S/ 1,500.00 para implementación preventiva inmediata (plantillas maestras, listas PCC y catálogo B2B), negociando en paralelo una línea bancaria contingente preaprobada sin desembolso automático hasta verificar si las ventas reales del trimestre uno perforan el umbral de 29 unidades al mes.
-3. **Ejecutar el lote piloto de cinco unidades como prueba técnica y ambiental:** verificar los consumos de madera, espuma y tela para fijar el ahorro mínimo objetivo de S/ 18.73 por unidad, validar los tiempos estándar de carpintería paralela (420 minutos-persona combinados) y suscribir simultáneamente los contratos con reciclador formal y EO-RS para capturar el flujo neto PMA (-S/ 9.82 por sofá).
-4. **Instalar el tablero mensual KRI bajo control directo del directorio:** monitorear semanalmente pedidos B2C y B2B, costo unitario de insumos y saldo bancario en cuenta separada frente al piso rojo de S/ 10,000.00, ejecutando los gatillos de reajuste comercial o crédito contingente antes de acumular pérdidas operativas, además de modelar en tesorería mensual real el arrastre de IGV y pagos a cuenta tributarios desde el primer mes de operación.
+1. **Establecer cuatro compuertas previas obligatorias antes de firmar arrendamientos (`Mes -1`):** no liberar la garantía de S/ 13,000.00 ni comprometer obra hasta obtener compatibilidad industrial I2 para el local de 240 m², recabar proformas firmes de los S/ 14,380.00 de maquinaria, firmar al menos una carta de intención corporativa B2B equivalente a tres sofás mensuales (indispensable para pasar de 84.06 % a 98.44 % de probabilidad de éxito) y asegurar formalmente la cobertura previa de arranque hasta el percentil 90 (`S/ 168,063.26`), ya sea mediante aporte contingente adicional de socios (S/ 1,627.43 a S/ 1,798.35 por socio) o tramo inicial preaprobado.
+2. **Separar la cobertura de apertura de la línea contingente por ventas bajas:** suscribir el aporte propio base (`S/ 157,273.14` con plan preventivo o cota de `S/ 159,053.66` sin ahorros acreditados, más la reserva de brecha hasta `S/ 168,063.26`) para cubrir el momento cero, y mantener negociada aparte una línea bancaria contingente preaprobada (S/ 25,290.87 en escenario mitigado hasta S/ 91,863.56 en adverso extremo) utilizable solo si durante los meses 1 a 24 la tesorería perfora el piso de S/ 10,000.00.
+3. **Ejecutar el lote piloto de cinco unidades como prueba técnica y ambiental:** confirmar en taller la merma reducida de materiales (`S/ 592.71/u` en base), validar los tiempos estándar de carpintería paralela (3.50 horas por carpintero y unidad) y suscribir simultáneamente los contratos con reciclador formal y EO-RS para convertir el potencial estimado de S/ 657.10 mensuales (S/ 548.00 reúso + S/ 109.10 reciclaje) en ahorro real certificado (`-S/ 9.82/u`).
+4. **Instalar el tablero mensual KRI bajo control directo del directorio:** monitorear cada semana los pedidos B2C y B2B, el costo unitario de insumos y el saldo bancario acumulado en cuenta separada frente al umbral rojo de S/ 10,000.00, además de modelar en caja mensual real el arrastre del IGV y los pagos a cuenta tributarios desde el primer mes operativo.
 
 ---
 
@@ -391,9 +404,17 @@ Universidad Tecnológica del Perú. (2026). *Formulación y Evaluación de Proye
 
 ### Anexo A: Diagramas de Ingeniería DOP, DAP y Layout de Planta
 
+Los diagramas técnicos de ingeniería reutilizan directamente en formato íntegro las figuras 2, 3 y 4 del Word vigente del APF2, adaptando su numeración secuencial al informe final (figuras 4, 5 y 6).
+
+**Figura 4 Diagrama de Operaciones del Proceso (DOP) de Taller KAISEN**
+
 ![Diagrama de Operaciones del Proceso (DOP) del taller KAISEN](figuras/dop_kaisen.png)
 
+**Figura 5 Diagrama de Actividades del Proceso (DAP) de Taller KAISEN**
+
 ![Diagrama de Actividades del Proceso (DAP) del taller KAISEN](figuras/dap_kaisen.png)
+
+**Figura 6 Distribución de Planta (Layout en U, 240 m²) de Taller KAISEN**
 
 ![Distribución de Planta en U (Layout) para 240 m² del taller KAISEN](figuras/Taller_KAISEN_Distribucion_de_Planta_CORREGIDO.svg)
 

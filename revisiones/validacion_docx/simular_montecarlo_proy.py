@@ -231,7 +231,37 @@ def verificar_deterministico() -> dict[str, dict]:
     return {"base": base, "adverso": adverso, "mitigado": mitigado}
 
 
-def correr_escenario_mc(u: np.ndarray, *, con_plan: bool, cok: float) -> dict:
+def verificar_alternativa_plan() -> dict:
+    """Evaluar deterministicamente la alternativa Base + Plan Preventivo Integrado sin duplicar demanda."""
+    ahorro_plant = 1.0 - (18.73 / 700.35)
+    mat_plan = BASE_MAT * ahorro_plant
+    con_plan_mix_base = eval_kaisen_fce(
+        demanda_anual=0.90 * BASE_DEMANDA_ANUAL,
+        b2b_anual=np.array([36.0, 48.0, 60.0, 60.0, 60.0]),
+        mat_u=mat_plan,
+        com_gar_inc=85.50,
+        pma_ahorro_u=9.82,
+        cf_caja_m=BASE_CF_CAJA_M + 200.00,
+        impl_extra=1500.00,
+        cok=0.12,
+    )
+    con_plan_mix_base["ir"] = float(con_plan_mix_base["van"] / con_plan_mix_base["inv_inicial"] + 1.0)
+
+    solo_costos_plan = eval_kaisen_fce(
+        demanda_anual=BASE_DEMANDA_ANUAL,
+        cf_caja_m=BASE_CF_CAJA_M + 200.00,
+        impl_extra=1500.00,
+        cok=0.12,
+    )
+    solo_costos_plan["ir"] = float(solo_costos_plan["van"] / solo_costos_plan["inv_inicial"] + 1.0)
+
+    return {
+        "con_plan_mix_base": con_plan_mix_base,
+        "solo_costos_plan": solo_costos_plan,
+    }
+
+
+def correr_escenario_mc(u: np.ndarray, *, con_plan: bool, cok: float, sin_b2b: bool = False) -> dict:
     """Correr N iteraciones pareadas (mismas u) para Sin Plan vs Con Plan."""
     n = u.shape[0]
     cap_anual_max = np.full(5, 684.0)  # Capacidad nominal 57 sofas/mes x 12 meses (APF1 y APF2)
@@ -261,7 +291,7 @@ def correr_escenario_mc(u: np.ndarray, *, con_plan: bool, cok: float) -> dict:
         pma_u = 9.82
         impl_extra = 1500.00  # Plantillas, capacitacion PCC y catalogo B2B (APF3 Tabla 27)
         monitoreo_m = 200.00  # Costo operativo continuo de seguimiento KRI, muestreos PCC y renovacion de convenios
-        b2b_base = np.array([36.0, 48.0, 60.0, 60.0, 60.0])
+        b2b_base = np.zeros(5, dtype=float) if sin_b2b else np.array([36.0, 48.0, 60.0, 60.0, 60.0])
 
     vans = np.empty(n, dtype=float)
     inv0s = np.empty(n, dtype=float)
@@ -678,10 +708,29 @@ def main() -> None:
     n = 10000
     u = rng.random((n, 6))
 
+    alt_plan = verificar_alternativa_plan()
     sin_12 = correr_escenario_mc(u, con_plan=False, cok=0.12)
     con_12 = correr_escenario_mc(u, con_plan=True, cok=0.12)
     sin_15 = correr_escenario_mc(u, con_plan=False, cok=0.15)
     con_15 = correr_escenario_mc(u, con_plan=True, cok=0.15)
+    con_sin_b2b_12 = correr_escenario_mc(u, con_plan=True, cok=0.12, sin_b2b=True)
+    con_sin_b2b_15 = correr_escenario_mc(u, con_plan=True, cok=0.15, sin_b2b=True)
+
+    inv_con = con_12["arrays"]["inv0s"]
+    i0_det_mix = alt_plan["con_plan_mix_base"]["inv_inicial"]
+    i0_det_cota = alt_plan["solo_costos_plan"]["inv_inicial"]
+    cobertura = {
+        "referencia_anterior_158298_66": 158298.66,
+        "corridas_sobre_158298_66": int(np.sum(inv_con > 158298.66)),
+        "corridas_sobre_i0_det_mix": int(np.sum(inv_con > i0_det_mix)),
+        "inv_min_con_plan": float(np.min(inv_con)),
+        "inv_mean_con_plan": float(np.mean(inv_con)),
+        "inv_p90_con_plan": float(np.percentile(inv_con, 90)),
+        "inv_max_con_plan": float(np.max(inv_con)),
+        "brecha_p90_vs_158298_66": float(np.percentile(inv_con, 90) - 158298.66),
+        "brecha_p90_vs_i0_det_mix": float(np.percentile(inv_con, 90) - i0_det_mix),
+        "brecha_p90_vs_i0_cota_costos": float(np.percentile(inv_con, 90) - i0_det_cota),
+    }
 
     extra = calcular_tornado_y_muestras(u, sin_12, con_12)
     render_distribucion_png(sin_12, con_12)
@@ -694,11 +743,15 @@ def main() -> None:
         "seed": 20261209,
         "iteraciones": n,
         "verificacion_apf3": det,
+        "alternativa_recomendada_deterministica": alt_plan,
+        "cobertura_arranque": cobertura,
         "escenarios": {
             "sin_plan_12": _strip(sin_12),
             "con_plan_12": _strip(con_12),
             "sin_plan_15": _strip(sin_15),
             "con_plan_15": _strip(con_15),
+            "con_plan_sin_b2b_12": _strip(con_sin_b2b_12),
+            "con_plan_sin_b2b_15": _strip(con_sin_b2b_15),
         },
         "sensibilidad": extra,
     }
